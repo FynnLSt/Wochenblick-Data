@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "id": "b4e5dbde-302f-498b-9f2e-4c7fdd768237",
+  "store": "ALDI Süd",
+  "status": "completed",
+  "start": "2026-11-30",
+  "end": "2026-12-05",
+  "checkedAt": "2026-12-03T12:40:47.062Z",
+  "message": "Geprüft wurden die offiziellen Frischeangebote vom 30.11.–05.12. für den Markt in der Karolinenstraße 90 in Fürth. Clementinen sind wegen abweichender Angaben in zwei offiziellen Übersichten ausgenommen. Marken-, Eigenmarken- und weitere Sonderaktionen wurden nicht vollständig geprüft.",
+  "offers": [
+    {
+      "store": "ALDI Süd",
+      "name": "ALDIamo Äpfel",
+      "price": 1.99,
+      "oldPrice": 2.29,
+      "size": "je kg",
+      "baseText": "1,99 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "Lose Ware.",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Natur Lieblinge Datteltomaten",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "3,78 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Natur Lieblinge Salatherzen Mini Romana",
+      "price": 0.75,
+      "oldPrice": 0.89,
+      "size": "2 Stück",
+      "baseText": "",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Natur Lieblinge Spitzpaprika rot",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "3,98 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Natur Lieblinge Maronen",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "4,98 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Granatapfel",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Birnen",
+      "price": 2.19,
+      "oldPrice": null,
+      "size": "600 g",
+      "baseText": "3,65 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Fairtrade Bananen",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "1,89 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "Lose Ware.",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Zucchini",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "1,39 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "Lose Ware.",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Zespri Kiwi SunGold",
+      "price": 0.59,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Avocado",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "2 Stück, 300 g",
+      "baseText": "5,97 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Naturland Orangen",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "1,99 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Nur Nur Natur Bio Naturland Karotten",
+      "price": 1.11,
+      "oldPrice": 1.69,
+      "size": "1 kg",
+      "baseText": "1,11 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Rinder-Hackfleisch, fettreduziert",
+      "price": 4.99,
+      "oldPrice": 6.49,
+      "size": "400 g",
+      "baseText": "12,48 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Schweine-Wintersteak mariniert, Paprika",
+      "price": 5.29,
+      "oldPrice": 6.29,
+      "size": "600 g",
+      "baseText": "8,82 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Schweine-Wintersteak mariniert, Kräuter",
+      "price": 5.29,
+      "oldPrice": 6.29,
+      "size": "600 g",
+      "baseText": "8,82 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Schnitzel vom Schwein",
+      "price": 3.33,
+      "oldPrice": 4.49,
+      "size": "500 g",
+      "baseText": "6,66 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Schweine-Minutensteaks",
+      "price": 2.79,
+      "oldPrice": 3.45,
+      "size": "400 g",
+      "baseText": "6,98 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Hähnchen-Unterkeule XXL",
+      "price": 4.39,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "4,39 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Puten-Minifilet",
+      "price": 4.59,
+      "oldPrice": 5.59,
+      "size": "400 g",
+      "baseText": "11,48 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Hähnchen-Ofenschale Hollandaise-Brokkoli",
+      "price": 3.99,
+      "oldPrice": 4.99,
+      "size": "450 g",
+      "baseText": "8,87 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Fleisch & Wurst",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Hähnchen-Ofenschale Paprika-Rahm",
+      "price": 3.99,
+      "oldPrice": 4.99,
+      "size": "450 g",
+      "baseText": "8,87 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+      "categories": [
+        "Fleisch & Wurst",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    }
+  ],
+  "removeIds": []
+}
