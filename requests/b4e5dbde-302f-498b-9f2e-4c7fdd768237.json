@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "b4e5dbde-302f-498b-9f2e-4c7fdd768237",
+  "store": "ALDI Süd",
+  "slug": "aldi-sued",
+  "scope": "store",
+  "reason": "Fehlendes Angebot",
+  "description": "Automatische Qualitätsprüfung: Angebotsabdeckung nicht bestätigt. Bitte offiziellen regionalen Prospekt vollständig abgleichen.",
+  "start": "2026-11-30",
+  "end": "2026-12-05",
+  "createdAt": "2026-12-03T13:32:59.810469+01:00",
+  "product": null
+}
