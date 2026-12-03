@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "id": "2b6c382d-c3a2-4c53-86c2-53c257f22d84",
+  "store": "REWE",
+  "status": "completed",
+  "start": "2026-11-30",
+  "end": "2026-12-05",
+  "checkedAt": "2026-12-03T12:42:15.059Z",
+  "message": "Geprüft wurden die datierten Top-Angebote und ausgewählte Angebots-Highlights des Marktes Kaiserstraße 22 für den 30.11.–05.12. Öffentliches REWE Bonus Guthaben bleibt als Zusatzbedingung ausgewiesen, der Preis ist der Kassenpreis. Der eingebettete Prospekt war nicht verfügbar. Die Prüfung deckt die ausgewiesenen Positionen ab.",
+  "offers": [
+    {
+      "store": "REWE",
+      "name": "Red Bull Energy Drink",
+      "price": 0.99,
+      "oldPrice": 1.49,
+      "size": "250 ml",
+      "baseText": "3,96 €/l",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "Koffeinhaltig, zzgl. 0,25 € Pfand.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Barilla Pesto Rosso",
+      "price": 1.69,
+      "oldPrice": 3.49,
+      "size": "200 g",
+      "baseText": "8,45 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "0,20 € öffentlich beworbenes REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Youcook Internationales Fertiggericht",
+      "price": 3.79,
+      "oldPrice": null,
+      "size": "420 g",
+      "baseText": "9,02 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "0,20 € öffentlich beworbenes REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Ferrero Rocher",
+      "price": 2.99,
+      "oldPrice": 4.79,
+      "size": "200 g",
+      "baseText": "14,95 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "0,20 € öffentlich beworbenes REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Melitta Auslese Kaffee",
+      "price": 5.49,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "10,98 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "0,50 € öffentlich beworbenes REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Dr. Oetker Die Ofenfrische Vier Käse",
+      "price": 1.79,
+      "oldPrice": 3.69,
+      "size": "410 g",
+      "baseText": "4,37 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Coca-Cola",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "2 l",
+      "baseText": "0,75 €/l",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "Teilweise koffeinhaltig, zzgl. 0,25 € Pfand.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Storck Knoppers",
+      "price": 1.69,
+      "oldPrice": 2.49,
+      "size": "8 × 25 g",
+      "baseText": "8,45 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "0,20 € öffentlich beworbenes REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Leerdammer Käsescheiben",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "140 g",
+      "baseText": "9,93 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Nutella",
+      "price": 2.49,
+      "oldPrice": 3.99,
+      "size": "450 g",
+      "baseText": "5,53 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "0,20 € öffentlich beworbenes REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Lindt Weihnachtsmann",
+      "price": 1.99,
+      "oldPrice": 3.69,
+      "size": "70 g",
+      "baseText": "28,43 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Dr. Oetker Pizza Tradizionale Salame Romano",
+      "price": 1.79,
+      "oldPrice": 3.69,
+      "size": "385 g",
+      "baseText": "4,65 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Barilla Pasta Sauce Basilico",
+      "price": 1.69,
+      "oldPrice": 2.99,
+      "size": "400 g",
+      "baseText": "4,23 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Duplo",
+      "price": 1.99,
+      "oldPrice": 3.29,
+      "size": "10 × 18,2 g",
+      "baseText": "10,93 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Kinder Riegel",
+      "price": 1.99,
+      "oldPrice": 3.29,
+      "size": "10 × 21 g",
+      "baseText": "9,48 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    }
+  ],
+  "removeIds": []
+}
