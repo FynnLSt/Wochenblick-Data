@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "id": "e7e59f48-a053-44e7-9305-0d1ee78a53f1",
+  "store": "Kaufland",
+  "status": "completed",
+  "start": "2026-11-30",
+  "end": "2026-12-05",
+  "checkedAt": "2026-12-03T12:40:47.062Z",
+  "message": "Geprüft wurden die Lebensmittel-Knüller der Filiale Nürnberg-Eberhardshof (Fürther Straße 187) für den 30.11.–05.12., einschließlich öffentlich ausgewiesener XTRA-Preise. Der vollständige Prospekt und der App-Bestand konnten nicht positionsweise miteinander abgeglichen werden. Die Einträge sind verifizierte Ergänzungen.",
+  "offers": [
+    {
+      "store": "Kaufland",
+      "name": "Tafeläpfel",
+      "price": 1.99,
+      "oldPrice": 3.79,
+      "size": "2 kg",
+      "baseText": "1,00 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "Aus Deutschland oder Italien.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Spitzpaprika rot",
+      "price": 1.79,
+      "oldPrice": 2.49,
+      "size": "500 g",
+      "baseText": "3,58 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Speisekartoffeln",
+      "price": 1.89,
+      "oldPrice": 2.79,
+      "size": "2,5 kg",
+      "baseText": "0,76 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-PURLAND Hähnchen-Oberkeulenfleisch Pollo Fino",
+      "price": 2.99,
+      "oldPrice": 3.99,
+      "size": "500 g",
+      "baseText": "5,98 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Ferdi Fuchs Mini-Würstchen",
+      "price": 1.11,
+      "oldPrice": null,
+      "size": "48–130 g",
+      "baseText": "8,54–23,13 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Frosta Fertiggericht",
+      "price": 2.29,
+      "oldPrice": 2.59,
+      "size": "450–500 g",
+      "baseText": "4,58–5,09 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Dr. Oetker Die Ofenfrische oder Pizza Tradizionale",
+      "price": 1.79,
+      "oldPrice": 3.69,
+      "size": "385–415 g",
+      "baseText": "4,32–4,65 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Ehrmann Almighurt",
+      "price": 0.29,
+      "oldPrice": 0.89,
+      "size": "150 g",
+      "baseText": "1,94 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Müller Milchreis, Kokosmilch-Reis oder Grießpudding",
+      "price": 0.44,
+      "oldPrice": null,
+      "size": "160–200 g",
+      "baseText": "2,20–2,75 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Müller Müllermilch",
+      "price": 0.69,
+      "oldPrice": null,
+      "size": "400 ml",
+      "baseText": "1,73 €/l",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte",
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Kerrygold Extra",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "5,96 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Kerrygold Butter",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "200–250 g",
+      "baseText": "5,96–7,45 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Oatly Haferdrink Barista",
+      "price": 1.66,
+      "oldPrice": 1.79,
+      "size": "1 l",
+      "baseText": "1,66 €/l",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Zusätzlich angezeigter Vergleichspreis 2,55 €.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Pflanzliche Alternativen",
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Classic Mini-Mozzarella 45 % Fett i. Tr.",
+      "price": 0.99,
+      "oldPrice": 1.29,
+      "size": "245 g",
+      "baseText": "7,92 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "125 g Abtropfgewicht.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Classic Hirtenkäse 45 % Fett i. Tr.",
+      "price": 1.19,
+      "oldPrice": 1.59,
+      "size": "250 g",
+      "baseText": "4,76 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Rougette Grill- oder Ofenkäse",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "180 g",
+      "baseText": "13,84 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Philadelphia Frischkäsezubereitung",
+      "price": 0.99,
+      "oldPrice": 1.11,
+      "size": "100–195 g",
+      "baseText": "5,08–9,90 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Rama pflanzliches Streichfett",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "400–450 g",
+      "baseText": "2,87–3,23 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Pflanzliche Alternativen",
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Oro di Parma Tomaten, Pizzasauce oder Tomatenmark",
+      "price": 1.11,
+      "oldPrice": 1.29,
+      "size": "200 g oder 400 g",
+      "baseText": "2,78–5,55 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Corny Riegel",
+      "price": 1.79,
+      "oldPrice": 2.39,
+      "size": "96–150 g",
+      "baseText": "11,94–18,65 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Jacobs Krönung oder Origins oder Café Hag Kaffee",
+      "price": 4.99,
+      "oldPrice": 9.99,
+      "size": "450–500 g",
+      "baseText": "9,98–11,09 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Chio Chips",
+      "price": 0.99,
+      "oldPrice": 1.99,
+      "size": "150 g",
+      "baseText": "6,60 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Ferrero Küsschen",
+      "price": 2.79,
+      "oldPrice": 3.99,
+      "size": "172–178 g",
+      "baseText": "15,68–16,23 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Toffifee Haselnuss in Caramel",
+      "price": 0.99,
+      "oldPrice": 1.49,
+      "size": "125 g",
+      "baseText": "7,92 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Ferrero Collection",
+      "price": 4.44,
+      "oldPrice": 5.69,
+      "size": "172 g",
+      "baseText": "25,82 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Knoppers Waffelschnitte",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "9,95 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Knoppers Minis",
+      "price": 1.99,
+      "oldPrice": 2.49,
+      "size": "200 g",
+      "baseText": "9,95 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Knoppers Goodies",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "180 g",
+      "baseText": "11,06 €/kg",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Coca-Cola oder Fanta",
+      "price": 1.29,
+      "oldPrice": 2.29,
+      "size": "2 l",
+      "baseText": "0,65 €/l",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Gerolsteiner Mineralwasser",
+      "price": 0.79,
+      "oldPrice": null,
+      "size": "1,5 l",
+      "baseText": "0,53 €/l",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Freixenet Schaumwein",
+      "price": 3.88,
+      "oldPrice": 6.79,
+      "size": "750 ml",
+      "baseText": "5,18 €/l",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Lillet Weinaperitif",
+      "price": 9.99,
+      "oldPrice": null,
+      "size": "750 ml",
+      "baseText": "13,32 €/l",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Mönchshof Bier- und Biermischspezialitäten",
+      "price": 12.99,
+      "oldPrice": null,
+      "size": "20 × 0,5 l",
+      "baseText": "1,30 €/l",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Veltins Pilsener",
+      "price": 9.99,
+      "oldPrice": 10.99,
+      "size": "20 × 0,5 l",
+      "baseText": "1,00 €/l",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    }
+  ],
+  "removeIds": []
+}
