@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "5dff2e1a-893b-4d22-916d-28c619f47d36",
+  "store": "EDEKA",
+  "slug": "edeka",
+  "scope": "store",
+  "reason": "Falscher Preis",
+  "description": "",
+  "start": "2026-12-07",
+  "end": "2026-12-12",
+  "createdAt": "2026-12-06T00:02:39.056221+01:00",
+  "product": null
+}
