@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "10ca32db-fc14-49b7-8ea9-4645acbd5f24",
+  "store": "ALDI Süd",
+  "slug": "aldi-sued",
+  "scope": "store",
+  "reason": "Sonstiges",
+  "description": "",
+  "start": "2026-12-07",
+  "end": "2026-12-12",
+  "createdAt": "2026-12-06T00:02:07.994455+01:00",
+  "product": null
+}
