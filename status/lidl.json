@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "store": "Lidl",
   "ok": true,
-  "count": 32,
-  "updatedAt": "2026-12-03T13:32:26.238791+01:00",
+  "count": 44,
+  "updatedAt": "2026-12-05T23:59:25.210902+01:00",
   "methods": [
     "structured/browser"
   ],
   "coverage": "partial",
-  "structuredCount": 32,
+  "structuredCount": 44,
   "pdfCount": 0
 }
