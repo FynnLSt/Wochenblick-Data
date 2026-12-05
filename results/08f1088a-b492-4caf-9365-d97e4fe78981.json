@@ -1,0 +1,1617 @@
+{
+  "schemaVersion": 1,
+  "id": "08f1088a-b492-4caf-9365-d97e4fe78981",
+  "store": "Lidl",
+  "start": "2026-12-07",
+  "end": "2026-12-12",
+  "checkedAt": "2026-12-05T23:10:42.813Z",
+  "status": "completed",
+  "message": "Geprüft wurden ausgewählte Lebensmittel aus dem offiziellen Lidl-Aktionsprospekt für die Filialwoche 07.12.–12.12. in Fürth, Fronmüllerstraße 12. Wochenangebote und Prospektaktionen ab Donnerstag und Freitag sind getrennt datiert. Öffentlich ausgeschriebene Lidl Plus Preise sind enthalten. Dauersortiment, personalisierte Coupons und mehrdeutige Positionen blieben ausgenommen. Der App-Bestand lag nicht für einen vollständigen Abgleich vor.",
+  "offers": [
+    {
+      "store": "Lidl",
+      "name": "Brokkoli",
+      "price": 1.11,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "2,22 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 2.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Salat-Mix",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "125 g",
+      "baseText": "7,92 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 2.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Zitronen",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "750 g",
+      "baseText": "1,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 2.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Bio Orangen",
+      "price": 1.79,
+      "oldPrice": 1.99,
+      "size": "1 kg",
+      "baseText": "1,79 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Zusätzlich angezeigter Vergleichspreis 2,39 €. Prospektseite 3.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Bio Möhren",
+      "price": 1.11,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "1,11 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 3.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Mango",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 3.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Cherrystrauchtomaten",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "6,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 3.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Fairtrade Passionsfrüchte",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "3 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 3.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Deluxe Maronen-Walnuss-Baguette",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "4,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 10.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Brot & Backwaren"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Mini-Käsekuchen",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "2 × 130 g",
+      "baseText": "9,58 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 10.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Hackfleisch gemischt",
+      "price": 6.99,
+      "oldPrice": null,
+      "size": "1,2 kg",
+      "baseText": "5,83 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "70 % Schwein, 30 % Rind. Prospektseite 10.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Norwegische Lachsseite",
+      "price": 13.29,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "13,29 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Haut, aufgetaut. Ca. 1 kg. Prospektseite 10.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Hähnchen-Minutenschnitzel",
+      "price": 8.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "8,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 10.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Schweine-Schnitzel",
+      "price": 3.99,
+      "oldPrice": 5.39,
+      "size": "600 g",
+      "baseText": "6,65 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Prospektseite 10.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Griechische Spinattasche",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Brot & Backwaren"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Schinken-Käse-Croissant",
+      "price": 1.58,
+      "oldPrice": 2.37,
+      "size": "3 Stück",
+      "baseText": "0,53 €/Stück",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Aktionspreis bei drei Stück. Prospektseite 11.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Nuss-Nougat-Croissant",
+      "price": 1.5,
+      "oldPrice": 2.25,
+      "size": "3 Stück",
+      "baseText": "0,50 €/Stück",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Aktionspreis bei drei Stück. Prospektseite 11.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Quarkbällchen",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "6 × 28 g",
+      "baseText": "8,87 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Puten-Minifilets",
+      "price": 7.99,
+      "oldPrice": null,
+      "size": "800 g",
+      "baseText": "9,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Hähnchengulasch",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "9,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Schweine-Minutensteaks",
+      "price": 4.79,
+      "oldPrice": null,
+      "size": "800 g",
+      "baseText": "5,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Rindergulasch",
+      "price": 13.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "13,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Markus Molitor M Riesling Mosel",
+      "price": 8.99,
+      "oldPrice": 11.99,
+      "size": "750 ml",
+      "baseText": "11,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Feinherb. Prospektseite 11.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Metaxa 12 Stars",
+      "price": 24.99,
+      "oldPrice": 32.99,
+      "size": "700 ml",
+      "baseText": "35,70 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Dr. Oetker Die Ofenfrische oder Tradizionale",
+      "price": 1.69,
+      "oldPrice": 1.77,
+      "size": "350–435 g",
+      "baseText": "3,89–4,83 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Zusätzlich angezeigter Vergleichspreis 3,69 €. Prospektseite 12.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Milka Schokolade",
+      "price": 0.75,
+      "oldPrice": 1.99,
+      "size": "87–100 g",
+      "baseText": "7,50–8,62 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Prospektseite 12.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Meggle Streichzart oder Feine Butter",
+      "price": 0.95,
+      "oldPrice": 2.79,
+      "size": "250 g",
+      "baseText": "3,80 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 12.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Valensina Saft",
+      "price": 1.29,
+      "oldPrice": 2.49,
+      "size": "1 l",
+      "baseText": "1,29 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 0,25 € Pfand. Prospektseite 12.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Youcook Fertiggericht",
+      "price": 3.79,
+      "oldPrice": 4.79,
+      "size": "350–420 g",
+      "baseText": "9,02–10,83 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Herta Schinken",
+      "price": 1.49,
+      "oldPrice": 2.59,
+      "size": "100 g",
+      "baseText": "14,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Alesto Cashewkerne",
+      "price": 1.89,
+      "oldPrice": 2.49,
+      "size": "200 g",
+      "baseText": "9,45 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Naturbelassen. Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Pick Up!",
+      "price": 3.29,
+      "oldPrice": 3.49,
+      "size": "11 × 28 g",
+      "baseText": "10,68 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "BiFi",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "100–135 g",
+      "baseText": "14,74–19,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Chio Tortillas XXL",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "8,95 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Volvic Touch oder Tee",
+      "price": 1.19,
+      "oldPrice": 1.89,
+      "size": "1,5 l",
+      "baseText": "0,79 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 0,25 € Pfand. Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Chio Dip!",
+      "price": 1.49,
+      "oldPrice": 2.49,
+      "size": "200 ml",
+      "baseText": "7,45 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Sweet Corner Fruchtgummi",
+      "price": 0.95,
+      "oldPrice": 1.19,
+      "size": "300 g",
+      "baseText": "3,17 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Coca-Cola oder Fanta",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "6 × 330 ml",
+      "baseText": "2,02 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 1,50 € Pfand. Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Schwip Schwap oder 7Up",
+      "price": 0.88,
+      "oldPrice": null,
+      "size": "1,25 l",
+      "baseText": "0,70 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 0,25 € Pfand. Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Beck’s Pils",
+      "price": 0.79,
+      "oldPrice": 1.09,
+      "size": "500 ml",
+      "baseText": "1,58 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Zzgl. 0,25 € Pfand. Prospektseite 13.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Arla Buko Frischkäse",
+      "price": 1.49,
+      "oldPrice": 2.85,
+      "size": "300 g",
+      "baseText": "4,97 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Meica Curry King",
+      "price": 1.79,
+      "oldPrice": 2.69,
+      "size": "220 g",
+      "baseText": "8,14 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Müller Müllermilch",
+      "price": 0.79,
+      "oldPrice": 1.49,
+      "size": "500 ml",
+      "baseText": "1,58 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte",
+        "Getränke"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Nautica Norwegischer Räucherlachs XXL",
+      "price": 4.19,
+      "oldPrice": null,
+      "size": "220 g",
+      "baseText": "19,05 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Trumpf Edle Tropfen",
+      "price": 1.99,
+      "oldPrice": 2.79,
+      "size": "100 g",
+      "baseText": "19,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "7Days Mini-Croissants Kakao",
+      "price": 1.79,
+      "oldPrice": 2.99,
+      "size": "185 g",
+      "baseText": "9,68 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Duplo",
+      "price": 2.79,
+      "oldPrice": 3.29,
+      "size": "182 g",
+      "baseText": "15,33 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Kinder Bueno",
+      "price": 2.49,
+      "oldPrice": 3.29,
+      "size": "117–129 g",
+      "baseText": "19,30–21,28 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Milka Kekse oder Küchlein",
+      "price": 1.99,
+      "oldPrice": 2.99,
+      "size": "132–185 g",
+      "baseText": "10,76–15,08 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Teekanne Wintertee",
+      "price": 1.69,
+      "oldPrice": 2.69,
+      "size": "20 × 2,5 g oder 18 × 2,25 g",
+      "baseText": "33,80–41,73 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Surig Essigspray Limette",
+      "price": 1.59,
+      "oldPrice": 1.99,
+      "size": "500 ml",
+      "baseText": "3,18 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 14.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Kiwi lose",
+      "price": 0.24,
+      "oldPrice": 0.44,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 70.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Braune Kulturchampignons",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "4,98 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 70.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Cocktailstrauchtomaten",
+      "price": 1.49,
+      "oldPrice": 1.79,
+      "size": "500 g",
+      "baseText": "2,98 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Zusätzlich angezeigter Vergleichspreis 1,99 €. Prospektseite 70.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Mandarinen oder Clementinen mit Blatt",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "2,49 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 70.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Deluxe Lammhüfte",
+      "price": 27.99,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "27,99 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Beispielpackung 246 g für 6,89 €. Prospektseite 71.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Schweine-Gyros",
+      "price": 4.49,
+      "oldPrice": null,
+      "size": "800 g",
+      "baseText": "5,61 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 71.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Deluxe Kalbs-Medaillons",
+      "price": 5.99,
+      "oldPrice": null,
+      "size": "240 g",
+      "baseText": "24,96 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 71.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Schweine-Nackenkoteletts",
+      "price": 4.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "4,99 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 71.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Deluxe Hamburger",
+      "price": 6.99,
+      "oldPrice": null,
+      "size": "6 × 110 g",
+      "baseText": "10,59 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 71.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Nestler Wachtelbrüste oder -keulen",
+      "price": 4.49,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "22,45 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 71.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Putenschnitzel Metaxa",
+      "price": 4.49,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "8,98 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 71.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Primitivo di Manduria DOC",
+      "price": 3.99,
+      "oldPrice": 4.99,
+      "size": "750 ml",
+      "baseText": "5,32 €/l",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Prospektseite 71.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Putenhackfleisch gewürzt",
+      "price": 5.49,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "5,49 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 71.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Hähnchen Kebab",
+      "price": 5.99,
+      "oldPrice": null,
+      "size": "800 g",
+      "baseText": "7,49 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 71.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Iglo Schlemmer-Filet",
+      "price": 3.49,
+      "oldPrice": 5.79,
+      "size": "380 g",
+      "baseText": "9,18 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fisch & Meeresfrüchte"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Dovgan Torte",
+      "price": 8.99,
+      "oldPrice": 9.99,
+      "size": "1 kg",
+      "baseText": "8,99 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Süße Snacks",
+        "Brot & Backwaren"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Iglo Rahm-Spinat",
+      "price": 1.79,
+      "oldPrice": 3.49,
+      "size": "750 g",
+      "baseText": "2,39 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Gemüse"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Arla Kærgården XXL",
+      "price": 1.99,
+      "oldPrice": 2.29,
+      "size": "400 g",
+      "baseText": "4,98 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. UVP 3,19 €. Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "M&M’s",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "330 g",
+      "baseText": "12,09 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Rougette Ofenkäse",
+      "price": 3.99,
+      "oldPrice": 5.99,
+      "size": "320 g",
+      "baseText": "12,47 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "De Beukelaer Prinzenrolle",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "450 g",
+      "baseText": "3,76 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "funny-frisch Kessel Chips",
+      "price": 1.49,
+      "oldPrice": 2.49,
+      "size": "120 g",
+      "baseText": "12,42 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Rama Cremefine",
+      "price": 0.99,
+      "oldPrice": 1.49,
+      "size": "250 ml",
+      "baseText": "3,96 €/l",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Dallmayr Prodomo",
+      "price": 6.49,
+      "oldPrice": 9.99,
+      "size": "500 g",
+      "baseText": "12,98 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Milbona Haltbare Vollmilch 3,5 %",
+      "price": 9.5,
+      "oldPrice": 11.4,
+      "size": "12 × 1 l",
+      "baseText": "",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Aktionspreis bei zwölf Packungen. Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte",
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Alesto Nuts Royal",
+      "price": 1.95,
+      "oldPrice": 2.79,
+      "size": "200 g",
+      "baseText": "9,75 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Lidl Plus. Es gelten die Angebots- und Couponbedingungen der App. Prospektseite 73.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Lidl",
+      "name": "Knack & Back Croissants oder Sonntagsbrötchen",
+      "price": 1.49,
+      "oldPrice": 2.69,
+      "size": "240–400 g",
+      "baseText": "3,73–6,21 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 74.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Bürger Schwäbische Beilagen",
+      "price": 2.49,
+      "oldPrice": 4.49,
+      "size": "1 kg",
+      "baseText": "2,49 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 74.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Saint Albray, Saint Agur oder Chavroux",
+      "price": 2.29,
+      "oldPrice": 3.49,
+      "size": "125–180 g",
+      "baseText": "12,72–18,32 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 74.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Maggi Guten Appetit Kids Suppen",
+      "price": 0.59,
+      "oldPrice": 1.09,
+      "size": "53–69 g",
+      "baseText": "8,55–11,13 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 74.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Galbani Mozzarella Tris",
+      "price": 3.33,
+      "oldPrice": null,
+      "size": "375 g",
+      "baseText": "8,88 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 74.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Gervais Hüttenkäse",
+      "price": 2.29,
+      "oldPrice": 3.29,
+      "size": "400 g",
+      "baseText": "5,73 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 74.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Rügenwalder Mühle Veganer Aufschnitt",
+      "price": 1.11,
+      "oldPrice": 1.69,
+      "size": "100 g",
+      "baseText": "11,10 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 74.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Pflanzliche Alternativen"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Président Meersalzbutter",
+      "price": 2.49,
+      "oldPrice": 4.19,
+      "size": "250 g",
+      "baseText": "9,96 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 74.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Nestlé Joghurt",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "6 × 120 g",
+      "baseText": "5,54 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 74.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Milbona Sprühsahne",
+      "price": 1.69,
+      "oldPrice": 2.29,
+      "size": "250–255 g",
+      "baseText": "6,63–6,76 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 74.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Heinz Beanz",
+      "price": 3.99,
+      "oldPrice": 6.99,
+      "size": "4 × 415 g",
+      "baseText": "2,40 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 75.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Maggi 5 Minuten Terrine",
+      "price": 0.99,
+      "oldPrice": 1.49,
+      "size": "41–63 g",
+      "baseText": "15,71–24,15 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 75.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Ritter Sport Bunte Vielfalt",
+      "price": 2.99,
+      "oldPrice": 4.49,
+      "size": "218–250 g",
+      "baseText": "11,96–13,72 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 75.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Nestlé KitKat XXL",
+      "price": 3.79,
+      "oldPrice": null,
+      "size": "332 g",
+      "baseText": "11,42 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 75.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Metzgerfrisch Tafelspitz vom Jungbullen",
+      "price": 13.99,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "13,99 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Ca. 1 kg je Packung. Prospektseite 76.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Kerrygold Irischer Käse XXL",
+      "price": 2.59,
+      "oldPrice": null,
+      "size": "230 g",
+      "baseText": "11,26 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 76.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Lidl",
+      "name": "Delverde Pasta",
+      "price": 0.65,
+      "oldPrice": 1.79,
+      "size": "500 g",
+      "baseText": "1,32 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 76.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Lidl",
+      "name": "Melitta BellaCrema",
+      "price": 10.99,
+      "oldPrice": 17.99,
+      "size": "1 kg",
+      "baseText": "10,99 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Ganze Bohnen. Prospektseite 76.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Lidl",
+      "name": "Absolut Vodka",
+      "price": 8.99,
+      "oldPrice": 14.99,
+      "size": "700 ml",
+      "baseText": "12,84 €/l",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 76.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "UVP"
+    }
+  ],
+  "removeIds": []
+}
