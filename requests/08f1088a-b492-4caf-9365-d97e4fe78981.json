@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "08f1088a-b492-4caf-9365-d97e4fe78981",
+  "store": "Lidl",
+  "slug": "lidl",
+  "scope": "store",
+  "reason": "Sonstiges",
+  "description": "",
+  "start": "2026-12-07",
+  "end": "2026-12-12",
+  "createdAt": "2026-12-06T00:02:24.722925+01:00",
+  "product": null
+}
