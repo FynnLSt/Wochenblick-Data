@@ -1,0 +1,1463 @@
+{
+  "schemaVersion": 1,
+  "id": "10ca32db-fc14-49b7-8ea9-4645acbd5f24",
+  "store": "ALDI Süd",
+  "start": "2026-12-07",
+  "end": "2026-12-12",
+  "checkedAt": "2026-12-05T23:12:00.652Z",
+  "status": "completed",
+  "message": "Für ALDI Süd, Fürth Karolinenstraße 90, wurden eindeutig bepreiste Lebensmittel aus dem offiziellen Wochenprospekt vom 07.12.–12.12. sowie die Lebensmittelaktionen ab Freitag, 11.12., geprüft. Obst und Gemüse mit Tagesfrischepreis ohne konkreten Filialpreis blieben ausgenommen. Die Datei enthält eine geprüfte Auswahl der Prospektpositionen. Der vollständige App-Bestand lag nicht für einen Abgleich vor.",
+  "offers": [
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Gyros",
+      "price": 2.99,
+      "oldPrice": 3.79,
+      "size": "500 g",
+      "baseText": "5,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Vom Schwein, gewürzt. Prospektseite 5.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio-Landhähnchen-Flügel",
+      "price": 2.39,
+      "oldPrice": 2.99,
+      "size": "350 g",
+      "baseText": "6,83 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 5.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio-Gulasch vom Rind",
+      "price": 5.99,
+      "oldPrice": 7.79,
+      "size": "400 g",
+      "baseText": "14,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 5.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Hähnchen-Hackfleisch",
+      "price": 2.89,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Gewürzt. Prospektseite 5.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Gourmet Finest Cuisine Spare Ribs",
+      "price": 5.99,
+      "oldPrice": 7.99,
+      "size": "600 g",
+      "baseText": "9,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 5.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Puten-Schenkel",
+      "price": 4.49,
+      "oldPrice": 5.49,
+      "size": "je kg",
+      "baseText": "4,49 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Beispielpackung 2,447 kg für 10,99 €. Prospektseite 5.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Golden Seafood Lachsfilet-Portionen",
+      "price": 7.49,
+      "oldPrice": 9.49,
+      "size": "4 × 125 g",
+      "baseText": "14,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Haut. Prospektseite 5.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Suppenfleisch vom Rind",
+      "price": 6.49,
+      "oldPrice": 7.79,
+      "size": "500 g",
+      "baseText": "12,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 5.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Hähnchen-Geschnetzeltes Thai Curry",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "9,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Roastbeef am Stück",
+      "price": 19.99,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "19,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Puten-Ministeaks",
+      "price": 7.99,
+      "oldPrice": null,
+      "size": "800 g",
+      "baseText": "9,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Gourmet Finest Cuisine Rinderfilet am Stück",
+      "price": 29.99,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "29,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Golden Seafood Lachsforelle",
+      "price": 9.99,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "9,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Beispielpackung 749 g für 7,49 €. Prospektseite 6.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Meine Metzgerei Hähnchen-Geschnetzeltes",
+      "price": 7.49,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "7,49 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Ben’s Original Express-Reis",
+      "price": 1.19,
+      "oldPrice": 2.29,
+      "size": "220 g",
+      "baseText": "5,41 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Frosta Fertiggericht",
+      "price": 2.29,
+      "oldPrice": 4.79,
+      "size": "450–500 g",
+      "baseText": "4,58–5,09 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Patros Hirtenkäse",
+      "price": 1.69,
+      "oldPrice": 2.99,
+      "size": "150–180 g",
+      "baseText": "9,39–11,27 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Iglo Backfisch- oder Fischstäbchen",
+      "price": 2.49,
+      "oldPrice": 5.79,
+      "size": "364–450 g",
+      "baseText": "5,53–6,84 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fisch & Meeresfrüchte",
+        "Tiefkühlprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Herta Finesse",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "11,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Oatly Haferdrink Barista",
+      "price": 1.59,
+      "oldPrice": 2.55,
+      "size": "1 l",
+      "baseText": "1,59 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Pflanzliche Alternativen",
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bürger Maultaschen",
+      "price": 1.49,
+      "oldPrice": 2.29,
+      "size": "360 g",
+      "baseText": "4,14 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Milka Schokolade",
+      "price": 0.75,
+      "oldPrice": 1.99,
+      "size": "90 g",
+      "baseText": "8,33 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 8.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Ferrero Rocher",
+      "price": 2.79,
+      "oldPrice": 4.79,
+      "size": "200 g",
+      "baseText": "13,95 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 8.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Storck Nimm2 Lachgummi",
+      "price": 0.79,
+      "oldPrice": 1.29,
+      "size": "225–250 g",
+      "baseText": "3,16–3,51 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 8.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Jacobs Kaffeekapseln",
+      "price": 3.69,
+      "oldPrice": 5.49,
+      "size": "104 g, 20 Stück",
+      "baseText": "35,48 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 8.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Langnese Magnum Stieleis",
+      "price": 2.59,
+      "oldPrice": 5.49,
+      "size": "6 × 100 ml",
+      "baseText": "4,32 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 8.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Coca-Cola, Fanta oder Sprite",
+      "price": 3.49,
+      "oldPrice": 4.69,
+      "size": "6 × 330 ml",
+      "baseText": "1,76 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Teilweise koffeinhaltig. Zzgl. 1,50 € Pfand. Prospektseite 8.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Krombacher Pils",
+      "price": 0.65,
+      "oldPrice": 0.99,
+      "size": "500 ml",
+      "baseText": "1,30 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 0,25 € Pfand. Prospektseite 8.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Haselnusskerne oder Mandeln gemahlen",
+      "price": 1.59,
+      "oldPrice": 2.29,
+      "size": "100 g",
+      "baseText": "15,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Snack-Maronen",
+      "price": 1.59,
+      "oldPrice": 2.39,
+      "size": "100 g",
+      "baseText": "15,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Bourbon-Vanille-Extrakt",
+      "price": 1.79,
+      "oldPrice": 2.49,
+      "size": "50 ml",
+      "baseText": "35,80 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Backzutaten",
+      "price": 0.55,
+      "oldPrice": 0.69,
+      "size": "24–150 g",
+      "baseText": "3,67–22,92 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Zitronen- oder Orangenschale",
+      "price": 0.69,
+      "oldPrice": 0.95,
+      "size": "2 × 5 g",
+      "baseText": "69,00 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Mozzarella",
+      "price": 0.89,
+      "oldPrice": 1.29,
+      "size": "200 g",
+      "baseText": "7,12 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "125 g Abtropfgewicht. Prospektseite 10.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Rapsöl",
+      "price": 1.29,
+      "oldPrice": 1.55,
+      "size": "500 ml",
+      "baseText": "2,58 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 10.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Bergbauernkäse",
+      "price": 2.59,
+      "oldPrice": 3.49,
+      "size": "250 g",
+      "baseText": "10,36 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 10.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Gemüsepasta",
+      "price": 1.19,
+      "oldPrice": 1.55,
+      "size": "250 g",
+      "baseText": "4,76 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 10.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Bacon",
+      "price": 1.59,
+      "oldPrice": 1.99,
+      "size": "100 g",
+      "baseText": "15,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 10.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Antipasti",
+      "price": 1.69,
+      "oldPrice": 2.19,
+      "size": "120–150 g",
+      "baseText": "11,27–14,08 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 10.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bio Glühwein",
+      "price": 1.99,
+      "oldPrice": 2.99,
+      "size": "750 ml",
+      "baseText": "2,65 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 10.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Asia Green Garden Ramen- oder Udon-Nudeln",
+      "price": 0.79,
+      "oldPrice": 1.29,
+      "size": "300 g",
+      "baseText": "2,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Delikato Essig-Essenz",
+      "price": 0.59,
+      "oldPrice": 0.79,
+      "size": "400 g",
+      "baseText": "1,48 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bon-Ri Jasmin-Reis",
+      "price": 1.39,
+      "oldPrice": 1.99,
+      "size": "1 kg",
+      "baseText": "1,39 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Exquisite Collection Primitivo di Manduria DOC",
+      "price": 2.99,
+      "oldPrice": 4.99,
+      "size": "750 ml",
+      "baseText": "3,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 11.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Almare Seafood Meeresfrüchte",
+      "price": 1.39,
+      "oldPrice": 1.99,
+      "size": "100 g",
+      "baseText": "13,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 12.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Almare Seafood Stremellachs",
+      "price": 2.29,
+      "oldPrice": 3.29,
+      "size": "125 g",
+      "baseText": "18,32 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 12.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Choceur Star Rice",
+      "price": 1.15,
+      "oldPrice": 1.69,
+      "size": "250 g",
+      "baseText": "4,60 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 12.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Choceur Belgische Meeresfrüchte aus Schokolade",
+      "price": 2.29,
+      "oldPrice": 2.99,
+      "size": "250 g",
+      "baseText": "9,16 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 12.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Biscotto Waffelschnitten",
+      "price": 1.15,
+      "oldPrice": 1.39,
+      "size": "4 × 65 g",
+      "baseText": "4,42 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 12.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Barissimo Unser Bester Mahlkaffee",
+      "price": 4.99,
+      "oldPrice": 5.99,
+      "size": "2 × 250 g",
+      "baseText": "9,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 12.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Franzbrötchen",
+      "price": 0.49,
+      "oldPrice": 0.79,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 13.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Milsani Schmand",
+      "price": 0.49,
+      "oldPrice": 0.75,
+      "size": "200 g",
+      "baseText": "2,45 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 13.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Backwelt Bio-Sauerteig-Vollkorn-Krusti",
+      "price": 0.35,
+      "oldPrice": 0.49,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Nur in teilnehmenden Filialen. Prospektseite 13.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Frischkäse-Fass",
+      "price": 0.99,
+      "oldPrice": 1.49,
+      "size": "200 g",
+      "baseText": "4,95 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 13.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Rio d’Oro Apfelsaft",
+      "price": 0.99,
+      "oldPrice": 1.49,
+      "size": "1,5 l",
+      "baseText": "0,66 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 0,25 € Pfand. Prospektseite 13.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Gut Drei Eichen Herzhafte Edelsalami",
+      "price": 1.19,
+      "oldPrice": 1.39,
+      "size": "150 g",
+      "baseText": "7,93 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 13.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Galbani Mozzarella",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "230 g",
+      "baseText": "7,92 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "125 g Abtropfgewicht. Prospektseite 27.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Handl Tyrol Tiroler Speck oder Schinken",
+      "price": 2.29,
+      "oldPrice": null,
+      "size": "120 g",
+      "baseText": "19,08 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Gourmet Finest Cuisine Dauerwurst-Snack",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "2 × 35 g",
+      "baseText": "21,29 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Beispielsorte Salami Drops. Prospektseite 27.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Gourmet Finest Cuisine Prosciutto Crudo Grande Riserva",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "19,93 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Landbeck Delikatess Schinkenwürstchen",
+      "price": 17.91,
+      "oldPrice": 23.88,
+      "size": "12 × 390 g",
+      "baseText": "5,97 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Preis für zwölf Gläser, davon drei gratis. Abtropfgewicht 12 × 250 g. Einzelglas 1,99 €. Prospektseite 27.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Président Meersalz-Butter",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "9,96 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Maille Dijon-Senf",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "200 ml",
+      "baseText": "9,95 €/l",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Schwartau Extra Winterkonfitüre",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "340 g",
+      "baseText": "5,85 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Président Camembert",
+      "price": 2.59,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "10,36 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Rama Cremefine",
+      "price": 0.79,
+      "oldPrice": null,
+      "size": "250 ml",
+      "baseText": "3,16 €/l",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Nissin Ramen Premium",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "88,5–92,7 g",
+      "baseText": "10,68–11,19 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Nippon Original",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "8,95 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Hengstenberg Kimchi Limited Edition",
+      "price": 2.19,
+      "oldPrice": null,
+      "size": "260 g",
+      "baseText": "10,95 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "200 g Abtropfgewicht. Prospektseite 28.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Teekanne Wintertee",
+      "price": 1.59,
+      "oldPrice": null,
+      "size": "40–50 g",
+      "baseText": "31,80–39,75 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Hitschies Kaubonbons",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "210 g",
+      "baseText": "8,52 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Just Spices Gewürzmischung",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "55–75 g",
+      "baseText": "39,87–54,36 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Zum Dorfkrug Pudding oder Fruchtgrütze",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "360–375 g",
+      "baseText": "5,31–5,53 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Ferrero Kinder Choco Fresh",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "5 × 20,5 g",
+      "baseText": "17,46 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Orangina",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "500 ml",
+      "baseText": "1,98 €/l",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 0,25 € Pfand. Prospektseite 29.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Biscotto Löffelbiskuits",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "3,73 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 29.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Glückskekse",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "72 g, 12 Stück",
+      "baseText": "",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 29.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Mumm Jahrgangssekt",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "750 ml",
+      "baseText": "5,32 €/l",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 29.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Kanonkop Kadette Cabernet Sauvignon",
+      "price": 9.99,
+      "oldPrice": null,
+      "size": "750 ml",
+      "baseText": "13,32 €/l",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 29.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Don Papa Masskara",
+      "price": 26.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "38,56 €/l",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 29.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Bergader Käsescheiben",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "11,96 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 30.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Leibniz Choco",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "165 g",
+      "baseText": "10,85 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 30.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Nordsee Fischfrikadellen oder Backfisch",
+      "price": 3.79,
+      "oldPrice": null,
+      "size": "276–310 g",
+      "baseText": "12,23–13,73 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Ketchup oder Remoulade. Prospektseite 30.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fisch & Meeresfrüchte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Danone Fruchtzwerge",
+      "price": 2.89,
+      "oldPrice": null,
+      "size": "12 × 50 g",
+      "baseText": "4,82 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 30.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Weihenstephan H-Milch",
+      "price": 5.99,
+      "oldPrice": null,
+      "size": "6 × 1 l",
+      "baseText": "1,00 €/l",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "1,5 % oder 3,5 % Fett. Prospektseite 30.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Milchprodukte",
+        "Getränke"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Almare Räucherlachs",
+      "price": 4.29,
+      "oldPrice": null,
+      "size": "220 g",
+      "baseText": "19,50 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 30.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Coca-Cola",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "2 l",
+      "baseText": "0,65 €/l",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 0,25 € Pfand. Prospektseite 30.",
+      "source": "https://prospekt.aldi-sued.de/kw50-26-op/",
+      "categories": [
+        "Getränke"
+      ]
+    }
+  ],
+  "removeIds": []
+}
