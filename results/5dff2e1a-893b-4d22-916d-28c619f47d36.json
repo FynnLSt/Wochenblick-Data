@@ -1,0 +1,3128 @@
+{
+  "schemaVersion": 1,
+  "id": "5dff2e1a-893b-4d22-916d-28c619f47d36",
+  "store": "EDEKA",
+  "start": "2026-12-07",
+  "end": "2026-12-12",
+  "checkedAt": "2026-12-05T23:09:08.228Z",
+  "status": "completed",
+  "message": "Für EDEKA Dorok, Sonnenstraße 3, wurden die datierten Lebensmittelangebote der offiziellen Marktübersicht vom 07.12.–12.12. geprüft. Die Datei enthält eindeutig ausgezeichnete Kassen- und App-Preise einschließlich öffentlich genannter Bedingungen. Reine Prozentaktionen und uneindeutige Preise blieben ausgenommen. Da die Meldung keine betroffene Position nennt und der App-Bestand nicht vorlag, ist kein bestimmter Preisfehler bestätigt.",
+  "offers": [
+    {
+      "store": "EDEKA",
+      "name": "Mini Pflaumentomaten",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "2,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Marokko, Klasse I, 500g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-feea689e-dfce-4697-9d80-fd307e68b8b5",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Kaki „Rojo Brillante“",
+      "price": 0.29,
+      "oldPrice": 0.59,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. aus Spanien, Kl. I Höchstabgabemenge zum App Preis: 3 Stück, Stück",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-6c38efbb-adce-4456-8e9d-d4e4e12fd0e4",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Gut & Günstig Tafeläpfel",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "2 kg",
+      "baseText": "1,25 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Sorte siehe Etikett, aus Deutschland, Kl. I, 2 kg Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-15090454-e655-459c-8c85-e5f2e6b6bd5e",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Fränkische Mini-Gurken",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "5,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Kl. I Abbildung ähnlich., 500 g Netz",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-8519d2f5-8e93-4401-a961-9e92b838f4eb",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Bio Champignons weiß oder braun",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "9,95 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Herkunft siehe Etikett, Kl. II, 200 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-3308fd67-e687-4767-8dc0-d391ea83a14b",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Mein Beerenglück Erdbeeren",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "11,96 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Herkunft siehe Etikett, Kl. I, 250 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-ce9fa355-705e-4d0b-b4d9-8af32b537209",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Gut & Günstig Mango „Palmer“",
+      "price": 1,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Brasilien, Kl. I, Stück",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-56bb7997-af15-47a7-9c37-39b14bd07c7e",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Gut & Günstig Cherry  Rispentomaten",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "4,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Italien, Kl. I, 500 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-4b2c8f43-afa2-41d9-b01e-8d192ec70bf6",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Gut & Günstig Möhren",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "2 kg",
+      "baseText": "0,75 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Deutschland, Kl. I, 2 kg Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-232d2a34-3dc3-4213-a520-371447ead038",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Regional Fränkischer Porree",
+      "price": 0.59,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Kl. I, Stück",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-e61fd160-d94b-4640-8e12-003c1ac12242",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Bio Salatgurke unfoliert",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Spanien, Kl. II, Stück",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-6ea67820-b1a8-4b15-92e4-72ddecead1bf",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Bio Cherryrispentomaten",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "350 g",
+      "baseText": "7,11 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Spanien, Kl. II, 350 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-018fd803-0bd0-4103-b6a1-8c5809ba4cb8",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke XXL Basilikum",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus den Niederlanden, im 15 cm ø Topf",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-8a9f5e47-00cf-47a8-9536-f1573859c59a",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Feldsalat",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "9,93 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Italien, Kl. I Abbildung ähnlich., 150 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-b2a10162-5360-4452-a3f5-1fa5e12cce54",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Mini Romanasalat",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Spanien, Kl. I Abbildung ähnlich., 2er Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-7bdc27a8-549e-4c00-b6a8-027e92019571",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Tafelbirnen „Xenia“",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Deutschland, Kl. I, 1 kg",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-d2f3ad02-204a-4449-941d-99fa3e729ab6",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Apeel Mandarinen oder   Orangen",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Sorte siehe Etikett, aus Spanien, Kl. I",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-b27b4db4-db72-491f-9b09-b9a753a5dbae",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Kohlrabi",
+      "price": 0.55,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Spanien, Kl. I Extra große Knollen, Stück",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-83d5dee1-08a1-4517-9753-0ac0e3947139",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke gefriergetrocknete Früchte",
+      "price": 7.49,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-c5cffaf7-2722-4e2b-a4ee-80423ba38cb0",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Leerdammer Original",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "holländischer Schnittkäse, 45 % Fett i. Tr., nussig-mild oder Delacrème halbfester Schnittkäse, 50 % Fett i. Tr., mild-würzig, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-9e8e98c4-4f3a-4026-bd63-7a5e4e5983de",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Westland Old Amsterdam",
+      "price": 1.99,
+      "oldPrice": 2.29,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten und Fettstufen Je nach Verfügbarkeit des Marktes.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-e5273782-5ad5-4b87-ac7a-e9224d2ea34a",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Bergader Käse Scheiben oder Reibekäse",
+      "price": 1.49,
+      "oldPrice": 1.69,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten und Fettstufen *Nur solange der Vorrat reicht.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-8e5c0449-fbb7-4055-8fbf-5b22ff39ded5",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Danone FruchtZwerge",
+      "price": 1.39,
+      "oldPrice": 1.49,
+      "size": "300 g",
+      "baseText": "4,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 300 g Packung Grundpreis ohne App 4,97 €/kg.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-339a6847-cf31-425c-a86f-0b4224671168",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Landliebe Butter oder Die Streichzarte",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "3,96 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "rahmig-frisch, 250 g Stück/Becher",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-2ae609d4-d044-43ac-8ea2-d95070924bbc",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "müller Joghurt mit der Ecke",
+      "price": 0.35,
+      "oldPrice": 0.39,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-c89da746-b71d-4d5d-8a77-0aa27baae291",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Bresso Frischkäsezubereitung",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten und Fettstufen",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-0ff0aea4-e6b1-4733-a0bc-579faa2c0ec8",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Pecorino Romano",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "19,93 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "36 % Fett i. Tr., 150 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-1d78475f-3e8b-4bb0-9219-d86e37b8ad9a",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Mövenpick Feinjoghurt, Mousse oder Pudding",
+      "price": 0.49,
+      "oldPrice": 0.69,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten und Fettstufen",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-484a9bad-0931-4b53-92c8-371a0965fe69",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Becel",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "225 g",
+      "baseText": "5,73 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten und Fettstufen, 225 g Becher",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-521ed6ca-c24c-49b4-aa46-1f5dc15fdc15",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Haydi Salep",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "900 ml",
+      "baseText": "2,21 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "süße Milch-Spezialität nach türkischer Art mit Zimt, schmeckt heiß und kalt, 900 ml Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-28bbaa46-f4c2-4e01-a0bb-eb85fb760267",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Berchtesgadener Land Frische Butter Milch",
+      "price": 0.69,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "1,38 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten oder Fettarmer Kefir mild, 500 g Becher",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-2c112b86-e195-4c1e-9ebd-32f0acf38f8e",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Milchwerke Oberfranken Coburger Brietorte",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "deutscher Weichkäse, 60 % Fett i. Tr., cremig mit weißem Edelschimmel überzogen, mild-aromatisch, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-a00ec5e3-9bae-4d71-b21a-9e9de62edbb6",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Emmentaler AOP - Das Original",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "schweizer Hartkäse mit Rohmilch, 45 % Fett i. Tr., mindestens 4 Monate gereift, nussig-würzig, auch als SB Stück erhältlich, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-7ca95728-0ec9-471f-9465-14ab6cddd0c4",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Käserei Imlig Raclette",
+      "price": 12.9,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "schweizer Schnittkäse, 48 % Fett i. Tr., aromatisch-milder, feinwürziger Raclette Käse, zartschmelzend, mindestens 3 Monate gereift, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-f69db3e9-8d75-4c91-bd0b-931d19604fca",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Hochland Schmelzkäse oder Käse Sauce",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten und Fettstufen",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-221a9fab-d2fe-4ee5-9b5f-36cfd6575fc5",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Switzerland Tête de Moine AOP",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "schweizer Schnittkäse mit Rohmilch, 51 % Fett i. Tr., 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-8815ee6a-0d82-4401-878d-c8abf67a6a22",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Goldsteig Mozzarella oder Protinella",
+      "price": 1,
+      "oldPrice": null,
+      "size": "125 g",
+      "baseText": "8,00 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Je nach Verfügbarkeit des Marktes., 200 g Packung (Abtropfgewicht 125 g)",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-f4e467a7-b5f8-48a3-858b-443c1d11fc77",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Dallmayr d’Oro",
+      "price": 12.99,
+      "oldPrice": null,
+      "size": "1000 g",
+      "baseText": "12,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten oder Crema prodomo ganze Bohnen, 1000 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-7ad08a27-21ea-4f46-9a9f-928bb14c4c63",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Jacobs Krönung Kaffee",
+      "price": 4.49,
+      "oldPrice": 5.49,
+      "size": "500 g",
+      "baseText": "8,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 500 g Packung Grundpreis ohne App 10,98 €/kg.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-4bf43385-82ad-456e-ba24-a6d5776b458d",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Jacobs Kaffeekapseln",
+      "price": 3.99,
+      "oldPrice": 4.44,
+      "size": "104 g",
+      "baseText": "35,00–38,37 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 20er, 104 g Packung Grundpreis ohne App 42,69 €/kg.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-77207f4d-38f3-4be4-8227-10c3f4d8fbe1",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Jacobs Tassimo",
+      "price": 3.99,
+      "oldPrice": 4.44,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 8-21er",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-bd217d53-83cb-4d57-81ed-f05ecf52265c",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "De Cecco italienische Pasta",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "2,58 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Ausformungen, 500 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-f2c503c2-9038-4d6a-8024-a97f168dcae8",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Heinz Feinkostsauce, Ketchup",
+      "price": 1.29,
+      "oldPrice": 1.49,
+      "size": "220 ml",
+      "baseText": "5,86 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten oder Mayonnaise, 220 ml Flasche Grundpreis ohne App 6,77 €/l.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-6b7be8d9-15f5-4ffb-9010-ecdb81e82806",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Choi's Bibimmyeon",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-dcda8171-d8d1-442e-8a9d-6c3fa5c79599",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Maggi Fix, Food Travel",
+      "price": 0.39,
+      "oldPrice": 0.49,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten oder Herzens Küche Würzpaste Spaghetti Bolognese",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-0ff5b1ce-7400-4350-bbdc-ed3e2965eab6",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Ben's Original Express Reis",
+      "price": 0.99,
+      "oldPrice": 1.49,
+      "size": "220 g",
+      "baseText": "4,50 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 220 g Packung Grundpreis ohne App 6,77 €/kg.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-61604416-5c60-436b-a279-93fbde517b61",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke original italienische Pasta",
+      "price": 0.88,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "1,76 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Ausformungen Ausgenommen Tagliatelle N.71, N.70 und Lasagne., 500 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-1a30c692-2e8a-49d2-8937-e3e268c9ef3f",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Hela Gewürz Ketchup",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "800 ml",
+      "baseText": "2,49 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 800 ml Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-5154e75e-c082-4e36-b6fa-48379ee8b6d4",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Pesto",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "190 g",
+      "baseText": "7,84 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 190 g Glas",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-06e31723-4aae-4350-8119-47759b5b5b87",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Pfanni Kartoffel Püree",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-a0cfccfa-8352-4a97-a2a1-cb9885fd47d3",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Pfanni Teig für Kartoffel-Knödel oder Semmel Knödel",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-b3ef26d0-6b51-41b9-a887-c4ca47bc8b9e",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "alpro Soya oder Hafer Drink",
+      "price": 1.29,
+      "oldPrice": 1.49,
+      "size": "1 Liter",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, haltbar, vegan, 1 Liter Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-faf56f9a-77cf-420e-a9dc-61b0314bcb8e",
+      "categories": [
+        "Pflanzliche Alternativen",
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Schwartau Konfitüre Extra, Samt, Weniger Zucker, Zero oder Gelee",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-9f2dc937-31d4-421c-b6ef-09a429089f75",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "ovomaltine Crunchy Cream",
+      "price": 3.49,
+      "oldPrice": null,
+      "size": "380 g",
+      "baseText": "9,18 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "ohne Palmöl, 380 g Glas",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-65a0b4af-8456-4fc4-8668-926167e793a4",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Knusper Müsli",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "4,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 500 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-a02f1dcc-d396-4d7f-ba57-8011785c80c9",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Corny Müsliriegel",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Ausgenommen Skyr, Nuts & Protein und Hafer Kraft Protein.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-355c6110-1fb7-44fb-95ad-4269128d8d34",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Rügenwalder Mühle Veganes Mühlen Pfannengericht",
+      "price": 2.29,
+      "oldPrice": 2.49,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-640d338b-e6bc-4d9f-8dc7-9eececd8b18c",
+      "categories": [
+        "Pflanzliche Alternativen",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Meßmer Bio Tee Selfcare",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 16er",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-8fd5924e-a40f-4230-93ef-74a9fc383fbb",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Krüger Family Cappuccino",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "5,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, Eiskaffee oder Latte Macchiato, 500 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-b6ddaca9-7b2a-4fab-862f-02e5a31019bd",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Lukull Sauce Hollandaise",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "250 ml",
+      "baseText": "5,96 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 250 ml Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-e8e6b98c-7c7b-4786-9a3d-6f1792c5158e",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Mondamin Soßenbinder oder Mehlschwitze",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "5,16 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 250 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-96697b9c-a676-4dee-a21e-1c46c26138ba",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Thomy Senf",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-7d57bbbd-013a-4b8e-91b7-601145c8333c",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Odenwald Apfel & Frucht",
+      "price": 1.59,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "0% Zuckerzusatz, verschiedene Sorten oder Apfelmus kaltgerieben",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-215c87a6-ed90-4a1b-9b54-4d10d0678a0a",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Odenwald Wild-Preiselbeeren",
+      "price": 1.59,
+      "oldPrice": null,
+      "size": "220 g",
+      "baseText": "7,23 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "220 g Glas",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-55d42352-03aa-4683-b15f-544410003fe4",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Langnese Honig",
+      "price": 3.49,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "6,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 500 g Glas",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-81bf9344-b65a-48e4-a0e4-1448690cefa3",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Dr. Oetker Backmischung Kastenkuchen, Klassische Kuchenmischung oder Kleingebäck",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Ausgenommen Familienkuchen, Schnitten, Maulwurfkuchen und Cheese Cake American Style.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-509d9c04-ed4e-43bf-9c8f-3f4f0070eed4",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Dr. Oetker Mousse",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten oder Tiramisu Creme",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-f41b3213-0ca5-4307-856d-f0cbbfa8b5eb",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "fayn Light Sauce",
+      "price": 4.79,
+      "oldPrice": null,
+      "size": "350 ml",
+      "baseText": "13,69 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 350 ml Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-3ec9a3ce-24bb-4eef-ad7c-b9876dc6dac9",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Mestemacher Gourmet Pumper Nickel",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "5,16 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "ca. 28 Scheiben, vegan, 250 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-78b84a72-b3ef-478c-86db-032574959422",
+      "categories": [
+        "Brot & Backwaren"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Ciabatta Olive",
+      "price": 2.29,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "7,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "zum Aufbacken, vegan, 300 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-e67c2426-8370-48ae-90f3-7565502ccd12",
+      "categories": [
+        "Brot & Backwaren"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Noa Hummus oder Brotaufstrich",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "175 g",
+      "baseText": "10,80 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, vegan, 175 g Becher",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-29e7df45-be9f-4c3c-8d6c-cf3845e3e546",
+      "categories": [
+        "Pflanzliche Alternativen",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Burgis, Emmi´s Knödel oder Klöße",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes. Ausgenommen Semmelknödel.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-0d704365-b881-426c-ab74-10407a3b61dd",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Dr. Oetker Die Ofenfrische Pizza oder Pizza Tradizionale",
+      "price": 1.99,
+      "oldPrice": 2.22,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, tiefgefroren",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-6f89f6ab-802a-4946-9629-7b74bf120681",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Dr. Oetker la Mia Pinsa",
+      "price": 1.99,
+      "oldPrice": 2.22,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, tiefgefroren",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-5edd2268-dcf3-4b90-99f0-d52aac60710b",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Frosta Fertiggericht",
+      "price": 2.29,
+      "oldPrice": 2.49,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, tiefgefroren",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-7d5171d8-c05e-4b47-81db-66c5be42f76a",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Dr. Oetker suprema Pizza",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "7,39–8,40 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, tiefgefroren",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-b52ce1c1-bac1-422a-949b-0010db634587",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Milka, Oreo, Lotus oder Nuii Eis",
+      "price": 1.99,
+      "oldPrice": 2.19,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 3/4/8er",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-28fea7b7-57ca-492f-b656-3b6965dd8ec9",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Ben & Jerry’s Ice Cream",
+      "price": 4.44,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-587052aa-9d5f-48a7-85f1-f25f5987028d",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Junge Hafermast Gans",
+      "price": 7.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Hkl. A, verschiedene Gewichte, tiefgefroren Abbildung ähnlich., 1 kg",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-3ab80e3a-9cd1-4c76-a2c1-6e0e5f340668",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "iglo Gemüse-Ideen",
+      "price": 2.39,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, tiefgefroren",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-b0099570-c83c-4883-b7c0-b76b34638894",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Coppenrath & Wiese Cafeteria fein & sahnig",
+      "price": 3.49,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, tiefgefroren",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-deb90b17-8376-46ba-b4f1-832322cbac69",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "McCain P!ckers",
+      "price": 2.29,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, tiefgefroren",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-b47e1aa5-84b3-40c0-bac9-c385cd5e74dd",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Göteborger Heringstopf",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Heringsfilethappen, weiße und rote Zwiebeln sowie Gewürzgurken, in mild-pikantem Dressing, verfeinert mit grünen Pfefferkörnern, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-00d2a4c1-5687-4957-b496-abd43f33628e",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Lysell Fischspezialität",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten oder Appetitsild Je nach Verfügbarkeit des Marktes.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-9385fb94-7c3c-4db2-b627-7fdd4fa4efbb",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Frisches Seelachsfilet",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "ideal zum Dünsten und Braten, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-568a6799-46ec-4af9-acb7-362131e5460f",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Makrele",
+      "price": 1.59,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "geräuchert, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-05f89de3-fbda-4529-ad7d-f551805ffe9e",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Saibling",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "ausgenommen, ideal zum Braten, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-359cbcb7-066a-4314-bab7-6f2121aeb82c",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Feinkostsalat",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-b5b5d1dc-1e16-49b3-b52a-36378ece0ee0",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Tellersalami",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "80 g",
+      "baseText": "18,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 80 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-1585f1f8-40f6-499e-9e65-41db2a42852e",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Deutsches Entrecôte",
+      "price": 1.99,
+      "oldPrice": 2.29,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. vom Jungbullen, natur, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-ee7913d9-01ee-4816-8466-1b3b19d86807",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Meica Deutschländer",
+      "price": 3.49,
+      "oldPrice": null,
+      "size": "330 g",
+      "baseText": "10,58 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "6er, 660 g Glas (Abtropfgewicht 330 g)",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-bd27df25-1477-4942-815a-12b3be6e0dfb",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Lachsschinken",
+      "price": 1.59,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "roh, mild im Geschmack oder als ca. 300 g Stück erhältlich, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-362f710a-5fd5-47fa-b9d6-59f77f9220fa",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Rohpolnische",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus EDEKA-eigener Herstellung, zart geräuchert oder XXL Knacker nach Art einer rohen Polnischen, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-d0e05822-0da3-47e2-b1dc-e4344dfdce75",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Geflügelsalami",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "natur, mit Käse- oder Pfeffermantel, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-6d1f78ba-ec71-4335-a9b8-92b1dac0b17b",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Gelb- oder Bierwurst",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus EDEKA-eigener Herstellung, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-aee00156-8ace-4808-a728-e13afed65496",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Rot- oder Weißgelegter",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus EDEKA-eigener Herstellung, nach überlieferter Rezeptur, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-c8ea231f-d1cc-48a6-9f4b-8673d3c37797",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Prosciutto cotto alta Qualita",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "italienischer Kochschinken, im eigenen Saft gegart, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-2d1dbaf0-46db-4ba4-9774-b6218f115963",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Neuburger Fleischkäse",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "mit österreichischem Qualitäts-Rind- und Schweinefleisch hergestellt, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-0ccf2da4-8868-4341-aebb-66049a66ed18",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Bauernschätze Putenfleischwurst",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus EDEKA-eigener Herstellung, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-4d35a6bb-d823-4fe3-bf6e-56ede350451f",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Bauernschätze Räucherlinge",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-0041bfb6-d22f-496a-a1d6-ebc06b65d20c",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Meisterrolle",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Knoblauch oder Kräuter, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-204c1021-f778-422d-81b9-cb0c4410ec1e",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Flugentenbrust",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "gepökelt, gegart, gebraten, in Orangenaspik, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-d9c3ce6f-41f4-4cef-a5bd-60d47f72de22",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Pastete",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "mit Tannenbaummotiv, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-0edc46bf-87c8-4b75-ba09-b919b65d2d5a",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Salami-Pralinen",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "herzhafter Salamisnack, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-8b781b47-1b9b-437b-a92d-e64a2285f678",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Weihnachtsleberwurst",
+      "price": 1,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "fein, mild gewürzt, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-3fb50d86-40b5-46cd-8fa7-ffeee2a53d60",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Salami Spianata Romana oder Pikante",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "langzeitgereifte italienische Salamispezialität, purer Genuss, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-9aafc255-9e19-4eb5-ad71-455cf8ac24fc",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Wiesbauer Aufschnitt",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "80 g",
+      "baseText": "18,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 80 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-ac3aafc9-313a-41ab-aea0-fb07afeec7f6",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Schweinekammbraten",
+      "price": 0.59,
+      "oldPrice": 0.66,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. ohne Knochen, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-fd4858c1-5e53-40ea-94ff-6b9dea2c7549",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Schweinekammsteaks",
+      "price": 0.79,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "natur auch in gewürzt erhältlich, 100 g = 0,89 €, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-725c81cc-4131-4b6f-ae5d-c5ed846c2d22",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Putenschnitzel, -brustbraten, -steaks oder -gulasch",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "auch in gewürzt erhältlich, 100 g = 1,29 €, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-17efa4a4-4092-48d7-bf6d-c7ee272fc1d8",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Spießbraten",
+      "price": 0.89,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-0e381081-6e59-44bb-b935-1a5300607ac3",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Hintere Schweinehaxe",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "frisch oder mild gepökelt, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-e575181a-e1b0-42d0-b81e-5ec5b4cfcb77",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Geschnetzeltes Gyros Art",
+      "price": 6.66,
+      "oldPrice": null,
+      "size": "800 g",
+      "baseText": "8,33 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "vom Schwein, 800 g XXL SB-Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-f753a983-dd32-4b18-bd55-2834910ffd22",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Rindergulasch",
+      "price": 5.79,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "19,30 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus der Keule, 300 g SB-Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-b0241fda-840c-4825-b167-e79463128b0a",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Bard Kohlrouladen",
+      "price": 5.19,
+      "oldPrice": null,
+      "size": "440 g",
+      "baseText": "11,80 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Frische Kohlrouladen mit einer vorgegarten Füllung mit Schweine- und Rindfleisch auch in Bedienung erhältlich, 440 g SB-Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-79a41940-7692-43b0-935f-9c1d52063a8f",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Rotkäppchen Sekt, Fruchtsecco oder Alkoholfrei",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "0,75 Liter",
+      "baseText": "3,32 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 0,75 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-29399b66-4085-4b1b-a866-7a2ce245ce94",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Grand Plaisir Champagne Brut",
+      "price": 14.99,
+      "oldPrice": null,
+      "size": "0,75 Liter",
+      "baseText": "19,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Frankreich, 0,75 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-8e35042f-b2b3-4d55-80f7-2f22503319fd",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Saft, Nektar oder Fruchtsaftgetränk",
+      "price": 1.11,
+      "oldPrice": 1.29,
+      "size": "1 Liter",
+      "baseText": "1,11 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 1 Liter Flasche + 0,25 Pfand Grundpreis ohne App 1,29 €/l.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-dfef587f-c75b-4f61-8748-54066908a5ca",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Volvic natürliches Mineralwasser",
+      "price": 0.59,
+      "oldPrice": null,
+      "size": "1,5 Liter",
+      "baseText": "0,39 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "1,5 Liter Flasche + 0,25 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-cad28aec-9cd4-4ee6-8d3a-27f90dd34225",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Paulaner Cola*, Spezi* oder Limonade",
+      "price": 9.99,
+      "oldPrice": null,
+      "size": "20 × 0,5 Liter",
+      "baseText": "1,00 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes. *koffeinhaltige Limonade, 20 x 0,5 Liter Kasten + 3,10 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-a618a3f3-03a5-47af-ac1e-f364504e0f5e",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Warsteiner Bier",
+      "price": 9.99,
+      "oldPrice": 10.99,
+      "size": "20 × 0,5 Liter",
+      "baseText": "1,00 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten Je nach Verfügbarkeit des Marktes., 24 x 0,33/20 x 0,5 Liter Kasten + 3,42/3,10 Pfand Grundpreis ohne App 1,10 €/l.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-c9d49367-002f-4fbd-a046-a7e0cb801f65",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Beck’s Bier",
+      "price": 10.99,
+      "oldPrice": null,
+      "size": "20 × 0,5 Liter",
+      "baseText": "1,10 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes., 24 x 0,33/20 x 0,5 Liter Kasten + 3,42/3,10 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-f40a1480-b2bc-4df5-9efa-317cf1b5f317",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Aperito Alkoholisches Mischgetränk",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "0,6 Liter",
+      "baseText": "4,15 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 3er, 0,6 Liter Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-463ed91e-7bfb-488d-8319-d4acfdb21131",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Jack Daniel's Gentleman Jack Tennessee Whiskey",
+      "price": 19.99,
+      "oldPrice": null,
+      "size": "0,7 Liter",
+      "baseText": "28,56 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "40 % Vol., 0,7 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-1a95f83d-1da2-49e8-a306-f8b95b43d86d",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Divino Glühwein Winterzauber",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "0,745 Liter",
+      "baseText": "4,01 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 0,745 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-19003ce1-4106-4796-8442-4843f7330a22",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Bürgerspital Würzburg Silvaner, Rotling, Bacchus oder Riesling",
+      "price": 5.99,
+      "oldPrice": null,
+      "size": "1 Liter",
+      "baseText": "5,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Franken Je nach Verfügbarkeit des Marktes., 1 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-1f00dae4-ec28-4dce-9095-a83fcd7349be",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Gallo Family Wein oder Spritz",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "0,75 Liter",
+      "baseText": "5,32 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "aus Kalifornien, verschiedene Sorten, 0,75 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-2e42c274-5c02-42b6-8f6d-05dc12c93648",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Puschkin Vodka oder Vodka-Mix",
+      "price": 6.99,
+      "oldPrice": null,
+      "size": "0,7 Liter",
+      "baseText": "9,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Nuts & Nougat, 17,5/37,5 % Vol., 0,7 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-d0b367c4-3aec-4126-bcc4-c9562ed964a7",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Rotwild Wein",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "0,75 Liter",
+      "baseText": "3,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten oder Schoko mit Rotwein & Schokoladenaroma, aus Rheinhessen/Pfalz, 0,75 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-966213b5-e980-423a-8c24-d65244512245",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Valdo Prosecco D.O.C.",
+      "price": 7.99,
+      "oldPrice": null,
+      "size": "0,75 Liter",
+      "baseText": "10,65 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, Bio Prosecco D.O.C. oder Alkoholfrei, aus Italien Je nach Verfügbarkeit des Marktes., 0,75 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-39cc6c77-b50f-4b87-90df-5fc33787ad9f",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Fürst von Metternich Sekt",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "0,2 Liter",
+      "baseText": "9,95 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes., 0,2 Liter Piccolo-Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-873cd401-3faf-4ffe-914f-0059a55d1eb4",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Rendezvous Eierlikör",
+      "price": 4.99,
+      "oldPrice": null,
+      "size": "0,5 Liter",
+      "baseText": "9,98 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "mit Bourbonvanille aus Madagaskar, 16 % Vol., 0,5 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-0938b995-5079-432d-b545-02d4ce27ecc7",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Alkoholisches Mischgetränk",
+      "price": 1,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "George Washington Whiskey, verschiedene Sorten, Di Alfino Limoncello Sprizz, Fürst Uranov Wodka Energy, Henderson Gin & Tonic, Montajo spiced Rum & Cola oder Itarol Sprizz, 10 % Vol. Je nach Verfügbarkeit des Marktes.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-a2d231bd-05aa-45f0-9854-de5e40d5d8f9",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Bombay Sapphire Gin",
+      "price": 16.49,
+      "oldPrice": 16.99,
+      "size": "0,7 Liter",
+      "baseText": "23,56 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 40/42* % Vol. *Je nach Verfügbarkeit des Marktes., 0,7 Liter Flasche Grundpreis ohne App 24,27 €/l.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-06a63382-1281-440e-aaf0-45508f395938",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Chantré Weinbrand",
+      "price": 5.99,
+      "oldPrice": null,
+      "size": "0,7 Liter",
+      "baseText": "8,56 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten oder Crème Sahnelikör, 15-36 % Vol., 0,7 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-3ff5fc34-c099-405d-833d-7b18317dadfe",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Johnnie Walker Red Label Blended Scotch Whisky",
+      "price": 9.99,
+      "oldPrice": 10.99,
+      "size": "0,7 Liter",
+      "baseText": "14,27 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. 40 % Vol., 0,7 Liter Flasche Grundpreis ohne App 15,70 €/l.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-1ae213df-55f1-4afd-a33d-96497bf31a03",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Fränkischer Hausschoppen Qualitätswein",
+      "price": 2.66,
+      "oldPrice": null,
+      "size": "1 Liter",
+      "baseText": "2,66 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten oder Glühschoppen rot, 1 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-657d3287-c882-44a2-a147-33686512850e",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Pott Rum oder Eierlikör",
+      "price": 8.99,
+      "oldPrice": null,
+      "size": "0,7 Liter",
+      "baseText": "12,84 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "16/40 % Vol., 0,7 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-c535147f-5467-4b5b-af57-ee5f6a45d152",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Rotbäckchen Saft",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "0,7 Liter",
+      "baseText": "4,27 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 0,7 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-21356c93-1475-4b8d-afe7-5eeb1195bb48",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Volvic Vitamin+ oder Bio Tee Erfrischungsgetränk",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "0,75 Liter",
+      "baseText": "1,72 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes., 0,75 Liter Flasche + 0,25 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-c38997a8-9ea7-4e42-bd7b-1c32018e4d2d",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "28 Black Energy Drink",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "0,25 Liter",
+      "baseText": "3,96 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes., 0,25 Liter Dose + 0,25 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-9960ea89-ac18-4e58-a804-cfb520dcc69f",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Desperados flavoured Beer",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "0,5 Liter",
+      "baseText": "2,98 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 0,5 Liter Dose + 0,25 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-8e26e22f-1793-455d-93ee-33c95c54f82e",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Arizona Ice Tea",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "1,5 Liter",
+      "baseText": "0,93 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 1,5 Liter Flasche + 0,25 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-1320741c-fb42-41cc-a202-cc050e0d0bcd",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Hitchcock Ingwer Shot",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "0,5 Liter",
+      "baseText": "7,98 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 0,5 Liter Flasche",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-9abab6f7-7238-44e7-bc7d-5c37f9f6f110",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Kulmbacher Bier",
+      "price": 9.99,
+      "oldPrice": null,
+      "size": "20 × 0,5 Liter",
+      "baseText": "1,00 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes., 24 x 0,33/20 x 0,5 Liter Kasten + 3,42/3,10 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-68b48a0d-d4dc-4290-a2c8-874d7f87685c",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Coca-Cola",
+      "price": 7.99,
+      "oldPrice": null,
+      "size": "6 × 1 Liter",
+      "baseText": "1,33 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, Fanta, Sprite oder Mezzo Mix* Je nach Verfügbarkeit des Marktes. *koffeinhaltige Limonade, 6 x 1 Liter Kasten + 2,40 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-fb767bd2-419d-4725-8aca-e8754948ef82",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Schweppes Classic oder Zero",
+      "price": 8.99,
+      "oldPrice": null,
+      "size": "6 × 1 Liter",
+      "baseText": "1,50 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes., 6 x 1 Liter Kasten + 2,40 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-e2bf1f6d-f298-4c22-a3f7-a9fa47aad0fe",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Allgäuer Brauhaus Büble Bier",
+      "price": 13.99,
+      "oldPrice": null,
+      "size": "20 × 0,5 Liter",
+      "baseText": "1,40 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 20 x 0,5 Liter Kasten + 4,50 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-dd01f7c6-255c-4aae-bac8-b242148b15d0",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Köstritzer Schwarzbier",
+      "price": 12.99,
+      "oldPrice": null,
+      "size": "0,5 Liter",
+      "baseText": "1,30 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "*Nur solange der Vorrat reicht., 20 x 0,5 Liter Kasten + GRATIS 2 Flaschen Köstritzer Schwarzbier à 0,5 Liter im Wert von 2,38 €* + 3",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-39cc62e5-edb0-4732-8589-265c5ad81a89",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Schneider Weisse",
+      "price": 14.99,
+      "oldPrice": null,
+      "size": "20 × 0,5 Liter",
+      "baseText": "1,50 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes., 20 x 0,5 Liter Kasten + 3,10 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-c9935f87-2080-4e50-8c51-bf645798f118",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Residenz Quelle Mineralwasser",
+      "price": 5.49,
+      "oldPrice": null,
+      "size": "12 × 1 Liter",
+      "baseText": "0,46 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 12 x 1 Liter Kasten + 3,30 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-d5c5b1ad-7dc6-4c14-b0d6-3e0e641e7487",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Bitburger Bier",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "6 × 0,33 Liter",
+      "baseText": "2,02 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Ausgenommen Glutenfrei. Je nach Verfügbarkeit des Marktes., 6 x 0,33 Liter Packung + 0,48 Pfand",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-2d580426-2967-4ae2-a73c-c3beece2c9d8",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Trumpf Edle Tropfen in Nuss",
+      "price": 2.79,
+      "oldPrice": 3.29,
+      "size": "200 g",
+      "baseText": "13,95 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 200 g Packung Grundpreis ohne App 16,45 €/kg.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-d2bb5478-7c1d-4855-8b65-893ccb28937e",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Ritter Sport Bunte Vielfalt Schokolade",
+      "price": 0.79,
+      "oldPrice": 0.99,
+      "size": "100 g",
+      "baseText": "7,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 100 g Tafel Grundpreis ohne App 9,90 €/kg.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-4706520c-1025-4583-b7bf-6af5d3edad5b",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Leibniz Choco Keks",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "125 g",
+      "baseText": "15,92 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 125 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-eac7a3da-69c1-435b-a202-70b43f497bdb",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Lorenz Crunchips Stackers",
+      "price": 1.49,
+      "oldPrice": 1.89,
+      "size": "175 g",
+      "baseText": "8,51 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten, 175 g Dose Grundpreis ohne App 10,80 €/kg.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-0bd90ea6-efae-4f4e-86c8-e0aac7e267c2",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "Nestlé Mini",
+      "price": 1.99,
+      "oldPrice": 2.29,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. KitKat, Smarties, Nuts oder Lion, verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-9e5da152-f844-4298-8068-2a7b4bb0f9a7",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Gitterchips",
+      "price": 1.11,
+      "oldPrice": null,
+      "size": "125 g",
+      "baseText": "8,88 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 125 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-2e411260-d23b-492a-b1b0-5eb2c2ebe71c",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Kesselchips",
+      "price": 1.11,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "7,40 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 150 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-f479f60e-ef6b-4a33-a439-8af7bd99b61b",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Crunchy Chips",
+      "price": 1.11,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "7,40 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Smoky Paprika, 150 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-4f6b4ff9-c264-4169-ac45-c125cb15f52b",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Lindt Pralinés",
+      "price": 9.95,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "49,75 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes., 200 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-f51f8414-21da-4d66-a829-81bb5202e1b1",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Barebells Protein Bar",
+      "price": 1.79,
+      "oldPrice": 1.99,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit EDEKA-App. verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-fb93eafb-236c-4765-aaf5-8ec0c266163b",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "EDEKA",
+      "name": "hosta nippon",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "8,95 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Puffreis mit Schokolade, verschiedene Sorten, 200 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-3ea6009d-2542-4e62-8a84-6f18fe755542",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Lindt Excellence",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "29,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Je nach Verfügbarkeit des Marktes., 100 g Tafel",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-7f7b37c3-2136-4ce3-93a7-52fd4b8bf621",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Ferrero Küsschen",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "178 g",
+      "baseText": "16,80 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 20er, 178 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-6ccc9f28-2176-41f4-8a69-f515ffbad222",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Ferrero Rocher",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "14,95 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "200 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-cae73d0d-d87e-4036-84b9-ec4c093cd783",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Twix oder Balisto",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 5/8er",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-ed9ce8d1-93b9-4217-b0ca-9b763bed92b8",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Lorenz Naturals",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-14303e5e-3a87-42c8-b69d-80b2fda57d4c",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Lays Kartoffelchips",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "6,60 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 150 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-61ca6283-9d05-4607-91f0-d5ba5b4cb524",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Lorenz Nic Nac's",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "170 g",
+      "baseText": "11,71 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "170 g XL Fun Pack",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-a9fa4de2-a8a9-4b19-821e-977b1ede16b5",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Storck nimm2 Lachgummi",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-a8d7ecf4-4ff3-47de-b688-b2a80d2cc169",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Storck Knoppers oder Knoppers Nussriegel",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "8,45 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 8/5er, 200 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-c8867e83-bd9a-4457-bc38-9687d0469869",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Ferrero Die Besten",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-483511f7-7c31-4feb-add6-061f10eba442",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Leibniz Kakao- oder Butterkeks",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-b3453365-64f3-4f7b-99cf-3945728981a8",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "ültje Pistazien",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "19,93 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "gesalzen, 150 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-48b94f80-fac5-465f-88ce-618c9dd1d211",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "ahead Protein Flips",
+      "price": 2.29,
+      "oldPrice": null,
+      "size": "50 g",
+      "baseText": "45,80 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 50 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-dc9ec0a4-c3b2-4b58-8a3f-921546fbae31",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "ESN Goat Bar",
+      "price": 2.29,
+      "oldPrice": null,
+      "size": "55 g",
+      "baseText": "41,64 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 55 g Riegel",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-356cfb3b-21ea-4fde-96a5-93e3960489d4",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "More Protein Grießpudding oder Porridge",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-25e349d7-0a4b-4b55-9edf-64f1fcb33d7a",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "All Stars Protein Shake",
+      "price": 12.99,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "43,30 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 300 g Dose",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-ac608312-7494-48db-bc22-1db993462a4e",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Maxi Nutrition Wafer Protein Bar",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "39 g",
+      "baseText": "38,21 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 39 g Riegel",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-fe08b43d-3521-458a-8d8d-3c33ca9d34cc",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "More Cooking and Baking Protein",
+      "price": 17.77,
+      "oldPrice": null,
+      "size": "275 g",
+      "baseText": "64,62 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Sahne Style, 275 g Dose",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-de33f306-f71b-4c68-a699-35f66e27f70d",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "More Protein Milkshake Style oder Iced Coffee",
+      "price": 17.99,
+      "oldPrice": null,
+      "size": "",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten Ausgenommen Latte Macchiato.",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-df1f5eda-bd4c-405d-9d9e-3c13ab231603",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "ESN Designer Whey Protein",
+      "price": 16.99,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "56,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 300 g Dose",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-8a58e929-5b52-494a-b075-e0028fe1d4d6",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "ESN Flexpresso Protein Coffee",
+      "price": 17.99,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "59,97 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 300 g Dose",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-9afed048-9477-4ed2-9edb-38cb9f7f3fb1",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "More Protein Iced Matcha Latte oder Latte Macchiato",
+      "price": 16.99,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "56,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "300 g Dose",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-e41c8c39-5224-4756-a72c-267e7f38854f",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Nestlé yes Riegel",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "96 g",
+      "baseText": "17,60 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "verschiedene Sorten, 3er, 96 g Packung",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-2d0ad880-6d12-451e-9c70-11406a4de8ee",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Zimtschnecke",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Abbildung ähnlich. Nur solange der Vorrat reicht., Stück",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-bb06c8c3-92c7-4fea-9e21-9ad2ef533c41",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Partykranz",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "8 zusammenhängende Weizenbrötchen mit unterschiedlicher Bestreuung Abbildung ähnlich., Stück",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-6a140c99-4ada-4098-8f4c-5a122f4c26c8",
+      "categories": [
+        "Brot & Backwaren"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Gut & Günstig Toscana Brötchen",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Abbildung ähnlich., Stück",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-4de7c664-f4d1-4b76-b112-473459ec5954",
+      "categories": [
+        "Brot & Backwaren"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "EDEKA Herzstücke Spinat-Käse-Schiffchen",
+      "price": 0.89,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Plunderteigtasche mit Spinat- und käsehaltiger Füllung, bestreut mit geriebenem Gouda Abbildung ähnlich., Stück",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-74897ffa-fed2-4353-9648-38260992950f",
+      "categories": [
+        "Brot & Backwaren"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Allgäuer Nudelsalat",
+      "price": 0.59,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Nudeln mit grünen Erbsen, Karotten und knackigen Gewürzgurken, in feiner Salatmayonnaise, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-07554496-cb7d-4115-a3c0-d24d3bed9027",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "EDEKA",
+      "name": "Zwiebeln Rosso",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "gefüllt mit Frischkäsezubereitung, 100 g",
+      "source": "https://www.edeka.de/maerkte/021118/angebote/#angebot-0ec9efec-561e-4453-95c3-d186acfa81e1",
+      "categories": [
+        "Gemüse"
+      ]
+    }
+  ],
+  "removeIds": []
+}
