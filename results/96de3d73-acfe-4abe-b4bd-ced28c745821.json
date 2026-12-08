@@ -1,0 +1,841 @@
+{
+  "schemaVersion": 1,
+  "id": "96de3d73-acfe-4abe-b4bd-ced28c745821",
+  "store": "Netto",
+  "status": "completed",
+  "start": "2026-12-07",
+  "end": "2026-12-12",
+  "checkedAt": "2026-12-08T11:25:03.969Z",
+  "message": "Der 75-seitige Filialprospekt für Netto, Herrnstraße 103, 90763 Fürth, wurde für den 07.12.–12.12. nach Lebensmittelaktionen durchgesehen und mit 155 Positionen aus der ersten Prüfung verglichen. Diese Datei ergänzt 49 weitere belegte Positionen. Dauersortiment, Angebote ohne eindeutig belegten Zeitraum oder Stückpreis, personenbezogene Coupons und reine Online-Angebote blieben ausgenommen. Der vollständige Live-Bestand der App lag für einen Abgleich nicht vor.",
+  "offers": [
+    {
+      "store": "Netto",
+      "name": "Orangen mit Gratis-Clementinen",
+      "price": 6.58,
+      "oldPrice": null,
+      "size": "2 × 2 kg Orangen + 1 kg Clementinen",
+      "baseText": "1,32 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "1 kg Clementinen gratis beim Kauf von zwei Orangennetzen zu je 3,29 €. Grundpreis für das Paket einschließlich Gratisbeigabe. Angezeigter Gesamtvergleichswert 8,57 €. Prospektseite 3.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/3?storeid=8361",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Pfanni Speisekartoffeln Unsere Besten mit Gratis-Zwiebeln",
+      "price": 6.58,
+      "oldPrice": null,
+      "size": "2 × 2,5 kg Kartoffeln + 1,5 kg Zwiebeln",
+      "baseText": "1,01 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "1,5 kg Zwiebeln gratis beim Kauf von zwei Kartoffelnetzen zu je 3,29 €. Grundpreis für das Paket einschließlich Gratisbeigabe. Angezeigter Gesamtvergleichswert 8,37 €. Prospektseite 3.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/3?storeid=8361",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Maggi Brühen",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "für 4,8–8,4 l",
+      "baseText": "0,20–0,35 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Je nach Sorte. Prospekt wirbt mit 20 % mehr Inhalt. Prospektseite 14.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/14?storeid=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Frutti di Mare",
+      "price": 2.99,
+      "oldPrice": 3.99,
+      "size": "250 g",
+      "baseText": "11,96 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/16?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fisch & Meeresfrüchte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Sardellenfilets",
+      "price": 2.22,
+      "oldPrice": 2.49,
+      "size": "80 g",
+      "baseText": "27,75 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/16?storeid=8361",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Lachs-Carpaccio",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "124 g",
+      "baseText": "32,18 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Vinaigrette und Parmigiano Reggiano. Prospektseite 16.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/16?storeid=8361",
+      "categories": [
+        "Fisch & Meeresfrüchte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Frischkäsegipfel",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "90 g",
+      "baseText": "22,11 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/16?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Crémeux de Normandie",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "14,95 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/16?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Ziegentaler im Speckmantel",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "120 g",
+      "baseText": "24,92 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/16?storeid=8361",
+      "categories": [
+        "Milchprodukte",
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Felix Solis Mucho Más",
+      "price": 4.99,
+      "oldPrice": 5.99,
+      "size": "750 ml",
+      "baseText": "6,65 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Tinto oder 0,0 %. Prospektseite 17.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/17?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Wildsalami",
+      "price": 4.49,
+      "oldPrice": 4.99,
+      "size": "250 g",
+      "baseText": "17,96 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/17?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Italienische handgelegte Aperitivo-Platte",
+      "price": 10,
+      "oldPrice": 12.99,
+      "size": "320 g",
+      "baseText": "31,25 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Wurstspezialitäten, Scamorza, Oliven und getrockneten Tomaten. Prospektseite 17.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/17?storeid=8361",
+      "categories": [
+        "Fertiggerichte & Feinkost",
+        "Fleisch & Wurst",
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Antipasti Teller Mix",
+      "price": 4.99,
+      "oldPrice": null,
+      "size": "390–465 g",
+      "baseText": "10,73–12,79 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/17?storeid=8361",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Walnussöl",
+      "price": 3.49,
+      "oldPrice": null,
+      "size": "250 ml",
+      "baseText": "13,96 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/17?storeid=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Obstkonserven",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "305–330 g",
+      "baseText": "6,03–6,52 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/17?storeid=8361",
+      "categories": [
+        "Obst",
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Kalbs-Medaillons",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "24,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Packung ca. 240 g. Nur in Filialen mit SB-Fleisch und -Wurst. Prospektseite 20.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/20?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Junge Ente",
+      "price": 4.99,
+      "oldPrice": 5.86,
+      "size": "je kg",
+      "baseText": "4,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Packung 2,3 kg. Nur in Filialen mit SB-Fleisch und -Wurst. Prospektseite 20.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/20?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Garnelen-Ring",
+      "price": 4.99,
+      "oldPrice": null,
+      "size": "270 g",
+      "baseText": "18,48 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Sweet-Chili-Sauce. Prospektseite 20.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/20?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Rotkohl",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "3,23 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 20.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/20?storeid=8361",
+      "categories": [
+        "Gemüse",
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Wildreis",
+      "price": 1.49,
+      "oldPrice": 1.99,
+      "size": "500 g",
+      "baseText": "2,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 20.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/20?storeid=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Spätzle",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "4,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 20.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/20?storeid=8361",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Lieblings Hefezopf",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "440 g",
+      "baseText": "5,66 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 21.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/21?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Tafelschokolade",
+      "price": 1.29,
+      "oldPrice": 1.49,
+      "size": "90 g",
+      "baseText": "14,33 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 21.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/21?storeid=8361",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Kirsch-Mandel-Stollen",
+      "price": 5.99,
+      "oldPrice": null,
+      "size": "450 g",
+      "baseText": "13,31 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Jamaika-Rum. Prospektseite 21.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/21?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Chocoluv",
+      "price": 2.69,
+      "oldPrice": 2.99,
+      "size": "150 g",
+      "baseText": "17,93 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 21.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/21?storeid=8361",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Dessert-Törtchen",
+      "price": 3.29,
+      "oldPrice": null,
+      "size": "180 g",
+      "baseText": "18,28 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 21.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/21?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Dominosteine",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "175 g",
+      "baseText": "14,23 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 21.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/21?storeid=8361",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Macarons",
+      "price": 3.69,
+      "oldPrice": null,
+      "size": "144 g",
+      "baseText": "25,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 21.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/21?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Nescafé Farmers Origin Kaffeekapseln",
+      "price": 2.49,
+      "oldPrice": 2.99,
+      "size": "44 g",
+      "baseText": "56,59 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/28?storeid=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Jacobs Sticks",
+      "price": 1.99,
+      "oldPrice": 2.79,
+      "size": "36–180 g",
+      "baseText": "11,06–55,28 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Löslicher Bohnenkaffee. Prospektseite 28.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/28?storeid=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Zinselhof Premium Eierlikör",
+      "price": 6.99,
+      "oldPrice": null,
+      "size": "500 ml",
+      "baseText": "13,98 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "17 % Vol. Prospektseite 28.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/28?storeid=8361",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Senseo Kaffee Pads",
+      "price": 2.49,
+      "oldPrice": 3.99,
+      "size": "92–111 g",
+      "baseText": "22,43–27,07 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/28?storeid=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Milka und Oreo Muffin",
+      "price": 2.69,
+      "oldPrice": 2.99,
+      "size": "220 g, 2 Stück",
+      "baseText": "12,23 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/28?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Decor on Ice Waffelbecher",
+      "price": 1.99,
+      "oldPrice": 2.89,
+      "size": "60 g",
+      "baseText": "33,17 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/28?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Mövenpick Brownie oder Cheesecake",
+      "price": 2.49,
+      "oldPrice": 3.79,
+      "size": "300–350 g",
+      "baseText": "7,11–8,30 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/28?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Dr. Oetker kleine Kuchen",
+      "price": 1.99,
+      "oldPrice": 2.49,
+      "size": "140 g",
+      "baseText": "14,21 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 28.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/28?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Light Live Glühpunsch rot",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "750 ml",
+      "baseText": "3,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 30.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/30?storeid=8361",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Ferrovieri Montepulciano d’Abruzzo DOC",
+      "price": 3.99,
+      "oldPrice": 4.99,
+      "size": "750 ml",
+      "baseText": "5,32 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 30.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/30?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Eckes Liköre",
+      "price": 5.99,
+      "oldPrice": 6.99,
+      "size": "500 ml",
+      "baseText": "11,98 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Gratisglas. Prospektseite 30.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/30?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Jack Daniel’s Gentleman Jack Tennessee Whiskey",
+      "price": 19.99,
+      "oldPrice": 26.99,
+      "size": "700 ml",
+      "baseText": "28,56 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Gratisglas. Prospektseite 30.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/30?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Nemiroff De Luxe Vodka",
+      "price": 10.99,
+      "oldPrice": 13.99,
+      "size": "700 ml",
+      "baseText": "15,70 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Gratisglas. Prospektseite 30.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/30?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Kilbeggan Irish Whiskey",
+      "price": 10.99,
+      "oldPrice": 15.99,
+      "size": "700 ml",
+      "baseText": "15,70 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Gratisglas. Prospektseite 30.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/30?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Baron Philippe de Rothschild Bordeaux Rouge AOP",
+      "price": 4.99,
+      "oldPrice": 5.99,
+      "size": "750 ml",
+      "baseText": "6,65 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 30.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/30?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Osborne Veterano Solera",
+      "price": 9.99,
+      "oldPrice": 12.99,
+      "size": "700 ml",
+      "baseText": "14,27 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Mit Gratisglas. Prospektseite 30.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/30?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "UVP"
+    },
+    {
+      "store": "Netto",
+      "name": "Berentzen Minis Partybecher",
+      "price": 9.99,
+      "oldPrice": null,
+      "size": "27 × 20 ml",
+      "baseText": "18,50 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "15–18 % Vol. Prospektseite 31.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/31?storeid=8361",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Netto",
+      "name": "Pircher Williams Christ Edelbrand",
+      "price": 14.99,
+      "oldPrice": 18.99,
+      "size": "700 ml",
+      "baseText": "21,41 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 31.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/31?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Premium Vodka",
+      "price": 5.49,
+      "oldPrice": 6.49,
+      "size": "500 ml",
+      "baseText": "10,98 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "40 % Vol. Prospektseite 31.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/31?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Bacardi Carta Blanca",
+      "price": 10.99,
+      "oldPrice": 14.49,
+      "size": "700 ml",
+      "baseText": "15,70 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 31.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/31?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Netto",
+      "name": "Melitta Auslese",
+      "price": 3.33,
+      "oldPrice": 8.49,
+      "size": "500 g",
+      "baseText": "6,66 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "app": false,
+      "description": "Nur mit PAYBACK. Maximal vier Packungen. Ohne PAYBACK 8,49 €. Prospektseite 59.",
+      "source": "https://wochenprospekt.netto-online.de/hz50_kisa/page/59?storeid=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Ohne PAYBACK"
+    }
+  ],
+  "removeIds": []
+}
