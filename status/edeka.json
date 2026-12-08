@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "store": "EDEKA",
-  "ok": true,
+  "ok": false,
   "count": 195,
   "updatedAt": "2026-12-05T23:59:24.703672+01:00",
   "methods": [
     "structured/browser"
   ],
-  "coverage": "partial",
+  "coverage": "failed",
   "structuredCount": 195,
   "pdfCount": 0
 }
