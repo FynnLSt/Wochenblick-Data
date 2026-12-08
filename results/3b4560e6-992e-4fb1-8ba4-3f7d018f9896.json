@@ -1,0 +1,1402 @@
+{
+  "schemaVersion": 1,
+  "id": "3b4560e6-992e-4fb1-8ba4-3f7d018f9896",
+  "store": "REWE",
+  "status": "completed",
+  "start": "2026-12-07",
+  "end": "2026-12-12",
+  "checkedAt": "2026-12-08T11:28:44.399Z",
+  "message": "Für REWE, Kaiserstraße 22, wurden die datierten Top-Angebote und ausgewählte Lebensmittel aus dem Marktprospekt für den 07.12.–12.12. geprüft, darunter Frische, Backwaren, Kühlung und Tiefkühlung. Öffentlich ausgewiesenes Bonus-Guthaben wird, soweit zugeordnet, zusätzlich zum Kassenpreis angegeben. Produktbilder stammen aus den jeweiligen Marktkacheln. Weitere Prospektpositionen und der vollständige App-Bestand wurden nicht positionsweise abgeglichen.",
+  "offers": [
+    {
+      "store": "REWE",
+      "name": "De Cecco Pasta",
+      "price": 1.11,
+      "oldPrice": 2.69,
+      "size": "500 g",
+      "baseText": "2,22 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "0,10 € REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Letzter Verkaufspreis",
+      "image": "https://img.rewe-static.de/Rewe50_2026/3742016/1772330-101_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Coca-Cola, Fanta, Sprite oder Mezzo Mix",
+      "price": 11.99,
+      "oldPrice": null,
+      "size": "12 × 1 l",
+      "baseText": "1,00 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 3,30 € Pfand. Sorten individuell kombinierbar.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://img.rewe-static.de/Rewe50_2026/8002614/55400971-11_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Lavazza Caffè Crema oder Espresso",
+      "price": 12.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "12,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "1,00 € REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://img.rewe-static.de/Rewe50_2026/3600483/26263099-45_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Milka Schokolade",
+      "price": 0.88,
+      "oldPrice": null,
+      "size": "90 g",
+      "baseText": "9,78 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://img.rewe-static.de/Rewe50_2026/9891941/48587612-47_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Monster Energy Drink",
+      "price": 0.89,
+      "oldPrice": null,
+      "size": "500 ml",
+      "baseText": "1,78 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Koffeinhaltig. Zzgl. 0,25 € Pfand. 0,10 € REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://img.rewe-static.de/Rewe50_2026/1024770/8224380-94_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Haribo Goldbären",
+      "price": 0.66,
+      "oldPrice": 1.19,
+      "size": "175 g",
+      "baseText": "3,77 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Letzter Verkaufspreis",
+      "image": "https://img.rewe-static.de/Rewe50_2026/7772669/36839491-137_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Weihenstephan Butter oder die Streichzarte",
+      "price": 1.11,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "4,44 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "0,10 € REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://img.rewe-static.de/Rewe50_2026/5005051/24074982-48_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Mon Chéri",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "157 g",
+      "baseText": "15,86 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "0,20 € REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://img.rewe-static.de/Rewe50_2026/3211738/23201431-24_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Mars Snickers Minis",
+      "price": 2.99,
+      "oldPrice": 3.99,
+      "size": "227 g",
+      "baseText": "13,17 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "0,20 € REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Letzter Verkaufspreis",
+      "image": "https://img.rewe-static.de/Rewe50_2026/9886539/49006120-12_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Kunzmann Bio Glühwein",
+      "price": 3.49,
+      "oldPrice": 4.49,
+      "size": "1 l",
+      "baseText": "3,49 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "0,50 € REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Letzter Verkaufspreis",
+      "image": "https://img.rewe-static.de/Rewe50_2026/0077989/730570-14_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Mionetto Prosecco",
+      "price": 5.99,
+      "oldPrice": 9.99,
+      "size": "750 ml",
+      "baseText": "7,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Trocken.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Letzter Verkaufspreis",
+      "image": "https://img.rewe-static.de/Rewe50_2026/2104631/22280027-26_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Mars Celebrations",
+      "price": 2.99,
+      "oldPrice": 4.49,
+      "size": "173 g",
+      "baseText": "17,28 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "0,20 € REWE Bonus Guthaben zusätzlich.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Letzter Verkaufspreis",
+      "image": "https://img.rewe-static.de/Rewe50_2026/9416605/56347931-13_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Schweine-Filet",
+      "price": 10.9,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "10,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "SB-verpackt. Prospektseite 9.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://img.rewe-static.de/Rewe50_2026/3468046/56693409-7_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Förstina Mineralwasser",
+      "price": 5.49,
+      "oldPrice": 7.29,
+      "size": "12 × 1 l",
+      "baseText": "0,46 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 3,30 € Pfand.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Letzter Verkaufspreis",
+      "image": "https://img.rewe-static.de/Rewe50_2026/2645297/877000-385_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Blattclementinen",
+      "price": 2.22,
+      "oldPrice": null,
+      "size": "750 g",
+      "baseText": "2,96 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Mango",
+      "price": 1.11,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Gelb- oder pinkfleischige Honeypomelo",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Bio Ingwer",
+      "price": 0.49,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "4,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Bunte Tafelbirnen",
+      "price": 2.79,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "2,79 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Rote Johannisbeeren",
+      "price": 2.22,
+      "oldPrice": null,
+      "size": "125 g",
+      "baseText": "17,76 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Obst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Bio Mini-Rispentomaten",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "350 g",
+      "baseText": "5,11 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 6.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Cherry-Romatomaten",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "4,76 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Speisekartoffeln",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "2 kg",
+      "baseText": "0,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Bio Feldsalat",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "11,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Bio Blumenkohl",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Braune Champignons",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "6,76 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Rote Spitzpaprika",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "3,38 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Romana Salatherzen",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "3 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 7.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Entrecôte vom Rind",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "29,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Bedientheke. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Rinderbraten oder -gulasch",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "19,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Aus der Schulter, Bedientheke. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Rinder-Suppenfleisch mit Knochen",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "11,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Bedientheke, nur in teilnehmenden Märkten. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Kalbsbraten oder -gulasch",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "17,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Aus der Schulter, Bedientheke. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Kalbsbäckchen",
+      "price": 3.19,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "31,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Bedientheke. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Kasseler Lachs",
+      "price": 0.85,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "8,50 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Am Stück oder in Scheiben, Bedientheke. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Schweine-Nacken",
+      "price": 0.89,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "8,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Ohne Knochen, Bedientheke. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Strohschwein-Krustenbraten",
+      "price": 0.88,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "8,80 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Bedientheke. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Vordere Schweinshaxe",
+      "price": 0.33,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "3,30 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Bedientheke. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Frisches Bio-Hähnchen-Brustfilet",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "29,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Bedientheke. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Frische Hähnchenschenkel",
+      "price": 0.69,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "6,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Natur oder mariniert, Bedientheke. Prospektseite 8.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "REWE Bio Frische Hähnchen-Schenkel",
+      "price": 10.49,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "10,49 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "REWE Regional Bayrischer Schweine-Backleberkäse",
+      "price": 4.44,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "8,88 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Nur in teilnehmenden Märkten. Prospektseite 9.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Nature & Respect Pollofino Freiland-Hähnchen-Oberschenkel",
+      "price": 13.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "13,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "RibWorld Pulled Chicken",
+      "price": 4.79,
+      "oldPrice": null,
+      "size": "360 g",
+      "baseText": "13,31 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "REWE Regional Hähnchen-Gyros",
+      "price": 4.29,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "8,58 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Nur in teilnehmenden Märkten. Prospektseite 9.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "RibWorld Pulled Beef",
+      "price": 6.99,
+      "oldPrice": null,
+      "size": "320 g",
+      "baseText": "21,84 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "RibWorld Bourbon BBQ Pulled Pork",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "360 g",
+      "baseText": "11,08 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "REWE Regional Frisches Puten-Geschnetzeltes",
+      "price": 5.49,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "13,73 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Nur in teilnehmenden Märkten. Prospektseite 9.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Seelachs-Rückenfilet",
+      "price": 2.39,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "23,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Bedientheke. Prospektseite 12.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Wolfsbarsch",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "16,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Bedientheke. Prospektseite 12.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Pangasius-Filet",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "9,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Getaut. Bedientheke. Prospektseite 12.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Räucher- oder Graved-Lachs",
+      "price": 3.69,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "36,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Bedientheke. Prospektseite 12.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Heringstopf Sylter Art",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "je 100 g",
+      "baseText": "13,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Bedientheke. Prospektseite 12.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fisch & Meeresfrüchte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Patros Leicht oder Natur",
+      "price": 1.79,
+      "oldPrice": 2.99,
+      "size": "150–180 g",
+      "baseText": "9,94–11,93 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 15.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Letzter Verkaufspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Landliebe Landkäse",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "9,93 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 15.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Bauer Cheestrings Original",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "4 × 20 g",
+      "baseText": "24,88 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 15.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Kerrygold Cheddar Käse Scheiben",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "130 g",
+      "baseText": "11,46 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 15.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Appenzeller Fondue",
+      "price": 4.99,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "12,48 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 15.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Brunch Brotaufstrich",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "185 g",
+      "baseText": "6,97 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 15.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Le Rustique Raclette-Platte",
+      "price": 10.99,
+      "oldPrice": null,
+      "size": "700 g",
+      "baseText": "15,70 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 15.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Ferdi Fuchs Mini Würstchen",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "5 × 20 g",
+      "baseText": "9,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 15.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "REWE Bio Mehrkornbrot",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "3,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Nur in Märkten mit Backstation. Prospektseite 15.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Brot & Backwaren"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Bärenmarke Eiskaffee",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "1 l",
+      "baseText": "1,69 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Koffeinhaltig. Prospektseite 16.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte",
+        "Getränke"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Vly Erbsenproteindrink",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "1 l",
+      "baseText": "1,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Pflanzliche Alternativen",
+        "Getränke"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "REWE Bio Pflanzlich Matcha Hafer-Drink",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "1 l",
+      "baseText": "1,49 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Pflanzliche Alternativen",
+        "Getränke"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Landliebe Joghurt",
+      "price": 0.99,
+      "oldPrice": 1.99,
+      "size": "500 g",
+      "baseText": "1,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. 0,15 € Pfand. Prospektseite 16.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Letzter Verkaufspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Müller Froop",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "2,60 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Weihenstephan Schlagsahne",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "4,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Bärenmarke Frische Milch 3,8 %",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "1 l",
+      "baseText": "0,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Milchprodukte",
+        "Getränke"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Popp Feinster Fleischsalat",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "6,45 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "King Cuisine Hummus",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "175 g",
+      "baseText": "10,23 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Pflanzliche Alternativen",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Norfisk Bio Räucherlachs",
+      "price": 3.29,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "32,90 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 16.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Frosta Pappardelle Creme Spinaci oder Butter Chicken",
+      "price": 2.22,
+      "oldPrice": 4.79,
+      "size": "500 g",
+      "baseText": "4,44 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Letzter Verkaufspreis"
+    },
+    {
+      "store": "REWE",
+      "name": "Ben & Jerry’s Cookie Dough",
+      "price": 3.79,
+      "oldPrice": null,
+      "size": "260–465 ml",
+      "baseText": "8,15–14,58 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Eisbecher oder Stieleis. Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Wagner Rustipani oder Airfryer Snack",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "175–195 g",
+      "baseText": "9,18–10,23 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Block House Block Burger oder American Burger",
+      "price": 7.99,
+      "oldPrice": null,
+      "size": "400–500 g",
+      "baseText": "15,98–19,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Gustavo Gusto Pizza Amore Napoli",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "315–320 g",
+      "baseText": "9,34–9,49 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Salame oder Mozzarella. Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Frosta Gemüsepfanne",
+      "price": 2.22,
+      "oldPrice": null,
+      "size": "480 g",
+      "baseText": "4,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Henglein Kartoffel-Gnocchi",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "600 g",
+      "baseText": "3,15 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Block House Knoblauchbrot",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "7,96 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Brot & Backwaren"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Meica Curry King",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "220 g",
+      "baseText": "8,14 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Fleisch & Wurst",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Rügenwalder Veganes Mühlen Schnitzel oder Cordon bleu",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "180–200 g",
+      "baseText": "12,45–13,83 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Pflanzliche Alternativen",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Planted Veganes Steak",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "19,93 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Pflanzliche Alternativen"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Violife Greek White Block",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "172 g",
+      "baseText": "13,27 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "150 g Abtropfgewicht. Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Pflanzliche Alternativen"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Iglo Würz-Spinat oder Rahm-Spinat",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "500–750 g",
+      "baseText": "2,39–3,58 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 17.",
+      "source": "https://view.publitas.com/rewe-markt/rewe_2026_wk50_440838/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Gemüse"
+      ]
+    }
+  ],
+  "removeIds": []
+}
