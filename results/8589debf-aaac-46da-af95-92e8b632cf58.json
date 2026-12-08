@@ -1,0 +1,1681 @@
+{
+  "schemaVersion": 1,
+  "id": "8589debf-aaac-46da-af95-92e8b632cf58",
+  "store": "Kaufland",
+  "status": "completed",
+  "start": "2026-12-07",
+  "end": "2026-12-12",
+  "checkedAt": "2026-12-08T11:30:04.850Z",
+  "message": "Für Kaufland Nürnberg-Eberhardshof, Fürther Straße 187, wurden die Lebensmittel-Knüller der Filialseite sowie ausgewählte Lebensmittel aus dem örtlichen Prospekt für 07.12.–12.12. geprüft. Die später beginnenden Aktionen ab Donnerstag und Freitag werden separat datiert. Produktbilder stammen aus den jeweiligen Marktkacheln. Bei den erfassten öffentlichen XTRA-Preisen sind die Kartenbedingungen ausgewiesen. Die Datei enthält die belegten Positionen aus den beschriebenen Bereichen. Der komplette Prospekt und der vollständige App-Bestand wurden nicht positionsweise abgeglichen.",
+  "offers": [
+    {
+      "store": "Kaufland",
+      "name": "K-PURLAND Roastbeef vom Jungbullen",
+      "price": 19.99,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "19,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00041608_P_743890"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Ital./griech. Kiwis",
+      "price": 2.49,
+      "oldPrice": 3.99,
+      "size": "1 kg",
+      "baseText": "2,49 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00377358FRh",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Span./ital. Broccoli",
+      "price": 0.99,
+      "oldPrice": 1.69,
+      "size": "500 g",
+      "baseText": "1,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00370726FRa",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Niederl./türk. Rispentomaten, lose",
+      "price": 1.99,
+      "oldPrice": 2.79,
+      "size": "je kg",
+      "baseText": "1,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00398818FRd",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-CLASSIC Rohschinken-Würfel",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "2 × 75–125 g",
+      "baseText": "7,16–11,94 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367258589_DE_P-1"
+    },
+    {
+      "store": "Kaufland",
+      "name": "SNACK IT Kabanossi",
+      "price": 1.29,
+      "oldPrice": 1.49,
+      "size": "120 g",
+      "baseText": "10,75 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Grundpreis ohne XTRA 12,42 €/kg.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5908230523182_DE_P-1",
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "DR. OETKER Ristorante Pizza",
+      "price": 1.79,
+      "oldPrice": 3.49,
+      "size": "320 - 410 g",
+      "baseText": "4,37–5,60 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Tiefgefroren. Vergleichspreis im Prospekt 3,49 €.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4001724039051_DE_P-1",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "COPPENRATH & WIESE Festtagstorte oder Bunte Sahneplatte",
+      "price": 7.99,
+      "oldPrice": 14.99,
+      "size": "780 - 1550 g",
+      "baseText": "5,16–10,25 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Süße Snacks",
+        "Brot & Backwaren"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4008577004106_DE_P-1",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "IGLO Filegro",
+      "price": 2.79,
+      "oldPrice": null,
+      "size": "240 - 250 g",
+      "baseText": "11,16–11,63 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fisch & Meeresfrüchte"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4250241203494_DE_P-1"
+    },
+    {
+      "store": "Kaufland",
+      "name": "LANDLIEBE Joghurt",
+      "price": 4,
+      "oldPrice": 4.76,
+      "size": "4 × 500 g",
+      "baseText": "2,00 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Vier Gläser für 4,00 €. Einzelglas 1,19 €. Zzgl. 0,15 € Pfand je Glas.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4067517001650_DE_P-1",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "EHRMANN Grand Dessert",
+      "price": 0.49,
+      "oldPrice": null,
+      "size": "190 g",
+      "baseText": "2,58 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01150830"
+    },
+    {
+      "store": "Kaufland",
+      "name": "DANONE Actimel",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "8 × 100 g",
+      "baseText": "2,49 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte",
+        "Getränke"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4009700074720_DE_P-1"
+    },
+    {
+      "store": "Kaufland",
+      "name": "LANDLIEBE Butter oder Die Streichzarte",
+      "price": 1.29,
+      "oldPrice": 2.99,
+      "size": "250 g",
+      "baseText": "5,16 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00611079",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "PATROS Original Feta od. Hirtenkäse",
+      "price": 1.89,
+      "oldPrice": 1.99,
+      "size": "150 - 180 g",
+      "baseText": "10,50–12,60 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Grundpreis ohne XTRA 11,06–13,27 €/kg.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01096432",
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "MEGGLE Schnitt- oder Hartkäse",
+      "price": 1.39,
+      "oldPrice": 2.39,
+      "size": "125 - 150 g",
+      "baseText": "9,27–11,12 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4006265000164_DE_P",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "BRESSO Frischkäse oder Frischkäsezubereitung",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "120 - 150 g",
+      "baseText": "8,60–10,75 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00501142"
+    },
+    {
+      "store": "Kaufland",
+      "name": "SANELLA Streichfett",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "3,23 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01605807"
+    },
+    {
+      "store": "Kaufland",
+      "name": "MAGGI 5-Minuten-Terrine oder Magic Asia Noodles",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "41 - 75 g",
+      "baseText": "13,20–24,15 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/7613035509092_DE_P-1"
+    },
+    {
+      "store": "Kaufland",
+      "name": "BARILLA Pasta-Sauce",
+      "price": 1.49,
+      "oldPrice": 1.69,
+      "size": "400 g",
+      "baseText": "3,73 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Grundpreis ohne XTRA 4,23 €/kg.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8076809513722_DE_P-1",
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "BARILLA Classic Pasta",
+      "price": 0.69,
+      "oldPrice": 0.79,
+      "size": "500 g",
+      "baseText": "1,38 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Grundpreis ohne XTRA 1,58 €/kg. Zusätzlich angezeigter Vergleichspreis 1,99 €.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8076800195057_DE_P-1",
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "SEGAFREDO Intermezzo",
+      "price": 11.99,
+      "oldPrice": 22.99,
+      "size": "1 kg",
+      "baseText": "11,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Maximal vier Packungen zum Aktionspreis.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8003410212652_DE_P-1",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "SEGAFREDO Selezione Crema",
+      "price": 11.99,
+      "oldPrice": 22.99,
+      "size": "1 kg",
+      "baseText": "11,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Maximal vier Packungen zum Aktionspreis.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02402735",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "GIOTTO Mini-Gebäckkugeln",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "36 St. = 154 g",
+      "baseText": "19,42 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4008400122625_DE_P-1"
+    },
+    {
+      "store": "Kaufland",
+      "name": "HARIBO Fruchtgummis oder Lakritze",
+      "price": 0.65,
+      "oldPrice": 0.79,
+      "size": "150 - 175 g",
+      "baseText": "3,72–4,34 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Grundpreis ohne XTRA 4,52–5,27 €/kg. Zusätzlich angezeigter Vergleichspreis 1,19 €.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4001686322840_DE_P-1",
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "HAVANA CLUB Original 3 Años o. Especial",
+      "price": 9.99,
+      "oldPrice": null,
+      "size": "0,7 l",
+      "baseText": "14,28 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02143857"
+    },
+    {
+      "store": "Kaufland",
+      "name": "JAMESON Irish Whiskey",
+      "price": 13.99,
+      "oldPrice": 21.99,
+      "size": "0,7 l",
+      "baseText": "19,99 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5011007003005_DE_P-1",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "GORBATSCHOW Wodka Original oder Citron",
+      "price": 5.99,
+      "oldPrice": null,
+      "size": "0,7 l",
+      "baseText": "8,56 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4003310013803_DE_P-1"
+    },
+    {
+      "store": "Kaufland",
+      "name": "SÖHNLEIN Brillant Sekt oder weinhaltiges Getränk",
+      "price": 2.49,
+      "oldPrice": 2.59,
+      "size": "0,75 l",
+      "baseText": "3,32 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Grundpreis ohne XTRA 3,46 €/l.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4003310013476_DE_P-1",
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "MARTINI Aperitif",
+      "price": 14,
+      "oldPrice": 15.98,
+      "size": "2 × 750 ml",
+      "baseText": "9,34 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Preis für zwei Flaschen. Einzelpreis 7,99 €.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/7630040407045_DE_P-1",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "BECK'S Pils oder Gold",
+      "price": 9.99,
+      "oldPrice": 19.99,
+      "size": "20 × 500 ml",
+      "baseText": "1,00 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Zzgl. Pfand.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4100130000133_DE_P-1",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "MANNER Waffel-Schnitten",
+      "price": 2.22,
+      "oldPrice": 2.49,
+      "size": "300 - 400 g",
+      "baseText": "5,55–7,40 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Grundpreis ohne XTRA 6,23–8,30 €/kg.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02813258",
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "MONSTER Energy Drink",
+      "price": 0.88,
+      "oldPrice": 1.59,
+      "size": "0,5 l",
+      "baseText": "1,76 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Koffeinhaltig. Zzgl. 0,25 € Pfand.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5060335635228_DE_P-1",
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Jacobs Löslicher Kaffee 3 in 1 oder 2 in 1",
+      "price": 1.79,
+      "oldPrice": 2.22,
+      "size": "120–124 g, 10 Portionen",
+      "baseText": "14,44–14,92 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Preis je Packung ab vier Packungen. Bei Einzelkauf 2,22 € je Packung. Prospektseite 5.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Sonnen Bassermann Eintopf",
+      "price": 1.49,
+      "oldPrice": 1.99,
+      "size": "800 g",
+      "baseText": "1,87 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Preis je Dose ab sechs Dosen. Ab vier Dosen 1,59 € je Dose. Bei Einzelkauf 1,99 €. Prospektseite 5.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Käsebrötchen",
+      "price": 0.69,
+      "oldPrice": 0.89,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Nur an der Bäckerei. Prospektseite 9.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Lindt Exquisite Vielfalt oder Spezialitäten",
+      "price": 4.99,
+      "oldPrice": 5.49,
+      "size": "125 g",
+      "baseText": "39,92 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Prospektseite 9.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Pepsi oder Schwip Schwap",
+      "price": 0.69,
+      "oldPrice": 0.79,
+      "size": "1,25 l",
+      "baseText": "0,56 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Zzgl. 0,25 € Pfand. Vergleichspreis 1,49 €. Prospektseite 9.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Ramazzotti Likör oder Arancia Alkoholfrei",
+      "price": 9.99,
+      "oldPrice": 13.99,
+      "size": "700 ml",
+      "baseText": "14,28 €/l",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 9.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Zitronen",
+      "price": 0.99,
+      "oldPrice": 1.69,
+      "size": "500 g",
+      "baseText": "1,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 24.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Avocado lose",
+      "price": 0.99,
+      "oldPrice": 1.49,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 24.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Driscoll’s Himbeeren",
+      "price": 1.99,
+      "oldPrice": 2.29,
+      "size": "125 g",
+      "baseText": "15,92 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 24.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Pink Lady Tafeläpfel Cripps Pink",
+      "price": 2.49,
+      "oldPrice": 2.99,
+      "size": "900 g",
+      "baseText": "2,77 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 24.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Tafelbirnen",
+      "price": 1.49,
+      "oldPrice": 1.99,
+      "size": "1 kg",
+      "baseText": "1,49 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 24.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Clementinen",
+      "price": 2.99,
+      "oldPrice": 3.49,
+      "size": "1,5 kg",
+      "baseText": "2,00 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 24.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Riesen-Orangen XXL",
+      "price": 5.99,
+      "oldPrice": 6.99,
+      "size": "4 kg",
+      "baseText": "1,50 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 24.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Lauchzwiebeln",
+      "price": 0.59,
+      "oldPrice": 0.79,
+      "size": "1 Bund",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 24.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Grapefruit lose",
+      "price": 0.59,
+      "oldPrice": 0.79,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 24.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Kopfsalat oder Endiviensalat",
+      "price": 1.29,
+      "oldPrice": 1.79,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 24.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Rote Zwiebeln",
+      "price": 1.29,
+      "oldPrice": 1.99,
+      "size": "1 kg",
+      "baseText": "1,29 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 25.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Blattspinat",
+      "price": 1.99,
+      "oldPrice": 2.99,
+      "size": "500 g",
+      "baseText": "3,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 25.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Stangenbohnen",
+      "price": 2.49,
+      "oldPrice": 3.49,
+      "size": "500 g",
+      "baseText": "4,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 25.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Demeter Pastinaken oder Petersilienwurzeln",
+      "price": 1.79,
+      "oldPrice": 2.49,
+      "size": "300 g",
+      "baseText": "5,97 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 25.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Cocktailrispentomaten",
+      "price": 2.99,
+      "oldPrice": 3.49,
+      "size": "350 g",
+      "baseText": "8,55 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 25.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Cherrytomaten-Mix",
+      "price": 1.99,
+      "oldPrice": 2.99,
+      "size": "400 g",
+      "baseText": "4,98 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 25.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Zucchini lose",
+      "price": 1.49,
+      "oldPrice": 1.99,
+      "size": "je kg",
+      "baseText": "1,49 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 25.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Kohlrabi lose",
+      "price": 0.59,
+      "oldPrice": 0.69,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 25.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Süßkartoffeln lose",
+      "price": 1.99,
+      "oldPrice": 2.49,
+      "size": "je kg",
+      "baseText": "1,99 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 25.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Speisekartoffeln",
+      "price": 2.99,
+      "oldPrice": 3.79,
+      "size": "2,5 kg",
+      "baseText": "1,20 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 25.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Orangen Cara Cara",
+      "price": 2.49,
+      "oldPrice": 3.49,
+      "size": "1 kg",
+      "baseText": "2,49 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 26.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Zespri Jumbo-Kiwi Sungold",
+      "price": 0.99,
+      "oldPrice": 1.29,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 26.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Red Passion Kiwis rot",
+      "price": 2.79,
+      "oldPrice": 3.49,
+      "size": "300 g",
+      "baseText": "9,30 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 26.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Bio Organic Bio-Kiwis",
+      "price": 2.49,
+      "oldPrice": 2.99,
+      "size": "3 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 26.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Nusslänge",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Nuss-Nougat-Croissant",
+      "price": 0.59,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Donut",
+      "price": 0.44,
+      "oldPrice": 0.59,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Apfeltasche",
+      "price": 0.55,
+      "oldPrice": 0.69,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Croissant mit Geflügelwürstchen",
+      "price": 0.79,
+      "oldPrice": 0.99,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Brot & Backwaren",
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Dinkelvollkornbrötchen",
+      "price": 1,
+      "oldPrice": 1.47,
+      "size": "3 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Preis für drei Stück. Einzelpreis 0,49 €. Prospektseite 27.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Cookie Spekulatius- oder Himbeer-Traum",
+      "price": 1.49,
+      "oldPrice": 1.79,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Krustenbrot",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "1,29 €/kg",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 27.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Brot & Backwaren"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Lay’s Chips",
+      "price": 0.89,
+      "oldPrice": 1.99,
+      "size": "110–150 g",
+      "baseText": "5,94–8,10 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 47.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Dr. Oetker Müsli Vitalis oder Paula Müslispaß",
+      "price": 1.99,
+      "oldPrice": 3.99,
+      "size": "330–600 g",
+      "baseText": "3,32–6,03 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 47.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Schogetten Schokolade",
+      "price": 0.88,
+      "oldPrice": 1.79,
+      "size": "100 g",
+      "baseText": "8,80 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 47.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Doppio Passo Primitivo, Grillo oder alkoholfrei",
+      "price": 3.99,
+      "oldPrice": 7.99,
+      "size": "750 ml",
+      "baseText": "5,32 €/l",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Maximal vier Stück zum Aktionspreis. Prospektseite 47.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Tafeltrauben hell, kernlos",
+      "price": 2.22,
+      "oldPrice": 2.79,
+      "size": "500 g",
+      "baseText": "4,44 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 48.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Obst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Möhren",
+      "price": 1.11,
+      "oldPrice": 1.99,
+      "size": "2 kg",
+      "baseText": "0,56 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 48.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Paprika-Mix XXL",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "2,99 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 48.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Wiltmann Bio-Salami",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "50–80 g",
+      "baseText": "24,88–39,80 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 48.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Classic Wiener Würstchen",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "6,23 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Auch fettreduziert. Prospektseite 48.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Popp Pikanter Brotaufstrich",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "7,94 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 48.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Classic Lachsforelle kaltgeräuchert",
+      "price": 2.22,
+      "oldPrice": 2.49,
+      "size": "100 g",
+      "baseText": "22,20 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 48.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Classic Schmelzkäsescheiben",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "4,76 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 48.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Loose Quäse oder Hausmacher",
+      "price": 1.99,
+      "oldPrice": 3.29,
+      "size": "200–220 g",
+      "baseText": "9,05–9,95 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 48.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Purland Schweinekotelett",
+      "price": 3.49,
+      "oldPrice": 4.29,
+      "size": "700 g, 4 Stück",
+      "baseText": "4,99 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 55.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Purland Schweinebauch XXL",
+      "price": 4.49,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "4,49 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Beispielpackung 1,8 kg für 8,09 €. Prospektseite 55.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Purland Sauerbraten vom Rind",
+      "price": 9.99,
+      "oldPrice": 17.99,
+      "size": "je kg",
+      "baseText": "9,99 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 55.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Purland Rückensteak Mediterran Style",
+      "price": 3.99,
+      "oldPrice": 4.99,
+      "size": "600 g, 4 Stück",
+      "baseText": "6,65 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 55.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Schwamm Cordon-Bleu-Braten",
+      "price": 8.49,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "8,49 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 55.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Purland Putenschenkel",
+      "price": 4.49,
+      "oldPrice": null,
+      "size": "je kg",
+      "baseText": "4,49 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 55.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Blue Bay Goldlocke",
+      "price": 3.19,
+      "oldPrice": null,
+      "size": "190 g",
+      "baseText": "16,79 €/kg",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Nur in Filialen mit Fisch in Selbstbedienung. Prospektseite 55.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-Purland Putenschnitzel",
+      "price": 8.99,
+      "oldPrice": 10.99,
+      "size": "1 kg",
+      "baseText": "8,99 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 64.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Gurke lose",
+      "price": 0.59,
+      "oldPrice": 0.79,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 64.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Gemüse"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Frische Eier aus Bodenhaltung",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "15 Stück",
+      "baseText": "",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "12 + 3 Eier gratis. Prospektseite 64.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Eier"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Zott Sahnejoghurt oder Pure Joy",
+      "price": 0.39,
+      "oldPrice": 0.99,
+      "size": "140 g",
+      "baseText": "2,79 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Je nach Sorte Joghurt oder veganes Dessert. Prospektseite 64.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Milchprodukte",
+        "Pflanzliche Alternativen"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Lindt Lindor",
+      "price": 7.99,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "15,98 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Prospektseite 64.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Nescafé Gold",
+      "price": 5.99,
+      "oldPrice": 11.99,
+      "size": "190–200 g",
+      "baseText": "29,95–31,53 €/kg",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": false,
+      "description": "Maximal sechs Stück zum Aktionspreis. Prospektseite 64.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "oldPriceKind": "Vergleichspreis"
+    },
+    {
+      "store": "Kaufland",
+      "name": "Rotkäppchen Fruchtsecco oder Piccolo-Sekt",
+      "price": 0.88,
+      "oldPrice": 0.99,
+      "size": "200 ml",
+      "baseText": "4,40 €/l",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Zusätzlich angezeigter Vergleichspreis 1,69 €. Prospektseite 64.",
+      "source": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_7710_D50/ar/7710",
+      "categories": [
+        "Getränke"
+      ],
+      "oldPriceKind": "Ohne App (Aktionspreis)"
+    }
+  ],
+  "removeIds": []
+}
