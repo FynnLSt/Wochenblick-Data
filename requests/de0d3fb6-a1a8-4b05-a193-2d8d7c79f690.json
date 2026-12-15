@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "de0d3fb6-a1a8-4b05-a193-2d8d7c79f690",
+  "store": "EDEKA",
+  "slug": "edeka",
+  "scope": "store",
+  "reason": "Fehlendes Angebot",
+  "description": "Automatische Qualitätsprüfung: Angebotsabdeckung nicht bestätigt. Bitte offiziellen regionalen Prospekt vollständig abgleichen.",
+  "start": "2026-12-14",
+  "end": "2026-12-19",
+  "createdAt": "2026-12-15T16:29:09.125743+01:00",
+  "product": null
+}
