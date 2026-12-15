@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "1e4624a3-d4f9-404e-b6b1-11df02cddaf5",
+  "store": "Netto",
+  "slug": "netto",
+  "scope": "store",
+  "reason": "Fehlendes Angebot",
+  "description": "Automatische Qualitätsprüfung: Angebotsabdeckung nicht bestätigt. Bitte offiziellen regionalen Prospekt vollständig abgleichen.",
+  "start": "2026-12-14",
+  "end": "2026-12-19",
+  "createdAt": "2026-12-15T16:29:00.102647+01:00",
+  "product": null
+}
