@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "dc072779-a791-408d-82a9-9caf71e98685",
+  "store": "Netto",
+  "slug": "netto",
+  "scope": "store",
+  "reason": "Sonstiges",
+  "description": "Produktbilder fehlen immernoch",
+  "start": "2026-12-14",
+  "end": "2026-12-19",
+  "createdAt": "2026-12-17T03:01:39.611054+01:00",
+  "product": null
+}
