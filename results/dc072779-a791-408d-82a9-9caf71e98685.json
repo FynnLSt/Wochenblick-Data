@@ -1,0 +1,1820 @@
+{
+  "schemaVersion": 1,
+  "id": "dc072779-a791-408d-82a9-9caf71e98685",
+  "store": "Netto",
+  "status": "completed",
+  "start": "2026-12-14",
+  "end": "2026-12-19",
+  "checkedAt": "2026-12-17T02:08:32.029Z",
+  "message": "Zur Bildmeldung wurden ausgewählte Lebensmittelkarten der Netto-Filiale Herrnstraße 103 aus den Wochenangeboten, Wochenendangeboten sowie den gesonderten Freitags- und Samstagsaktionen vom 14.–19.12.2026 geprüft und mit dem verlinkten regionalen Prospekt abgeglichen. Die drei bereits erfassten Wochenendpositionen Heidelbeeren, Haribo Fruchtgummi und Thunfischfilets oder -stücke sind mit 17.–19.12. datiert. Personenbezogene Coupons wurden nicht berücksichtigt. Widersprüchliche Grundpreise blieben leer. Für einen Einzelabgleich mit dem lokalen Importbestand fehlte dessen Positionsliste. 102 erfasste Angebote, davon 102 mit direkter HTTPS-Produktbild-URL von Netto.",
+  "offers": [
+    {
+      "store": "Netto",
+      "name": "Eduscho Caffè Crema Pads",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "208 g",
+      "baseText": "19,18 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "32 Pads, verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/441467-450x450-Eduscho-Pads-Caffe-Crema-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Rama",
+      "price": 1.79,
+      "oldPrice": 2.29,
+      "size": "725 g",
+      "baseText": "2,47 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Sonstige Lebensmittel"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/754911-450x450-Rama-XL-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Lavazza Kaffeebohnen",
+      "price": 9.99,
+      "oldPrice": 19.99,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 11,99 €. Verschiedene Sorten, maximal 4 Packungen.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/414363-450x450-Lavazza-Crema-E-Aroma-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Kerrygold Irische Butter oder Extra",
+      "price": 0.88,
+      "oldPrice": 3.49,
+      "size": "250 g",
+      "baseText": "3,52 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 1,11 €, 4,44 €/kg. Verschiedene Sorten, maximal 4 Stück.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/15433-450x450-Kerrygold-Butter-irisch-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Rotkäppchen Sekt oder Fruchtsecco",
+      "price": 2.39,
+      "oldPrice": 4.99,
+      "size": "0,75 l",
+      "baseText": "3,19 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 2,49 €, 3,32 €/l. Verschiedene Sorten, maximal 8 Flaschen.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/13533-450x450-Rotkaeppchen-Sekt-halbtrocken-und-Alkoholfrei-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Orangen",
+      "price": 1.49,
+      "oldPrice": 2.99,
+      "size": "2 kg Netz",
+      "baseText": "0,75 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Spanien oder Griechenland, Klasse I. Mit Netto plus laut regionalem Prospekt. Ohne App 1,99 €, 1,00 €/kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz51_kisa_4/",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/39020-450x450-Orangen-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Grünländer Scheiben",
+      "price": 1.69,
+      "oldPrice": 2.99,
+      "size": "156 g",
+      "baseText": "10,83 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/452955-450x450-Gruenlaender-Kaesescheiben-Nuss-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Wiener Würstchen",
+      "price": 4.99,
+      "oldPrice": 6.49,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Über Buchenholz geräuchert.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/444820-450x450-Hofmaier-Wiener-Wuerstchen-XXL-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Hähnchen-Brustfilet",
+      "price": 4.99,
+      "oldPrice": 6.79,
+      "size": "600 g",
+      "baseText": "8,32 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Mager.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/418549-450x450-Gut-Ponholz-Haehnchenbrust-mager_neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Merci",
+      "price": 2.79,
+      "oldPrice": null,
+      "size": "210–250 g",
+      "baseText": "11,16–13,29 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Beworbener PAYBACK-Preis. Ohne PAYBACK 4,59 €, 18,36–21,86 €/kg. Verschiedene Sorten. Maximal vier Stück.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/405401-450x450-Merci-Schokolade-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Coca-Cola Kombikiste",
+      "price": 8.99,
+      "oldPrice": 16.99,
+      "size": "12 × 1 l",
+      "baseText": "0,75 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 9,99 €, 0,83 €/l. Zzgl. 3,30 € Pfand. Maximal 4 Kisten.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/5103-450x450-CocaCola-Mixkiste-Flasche-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Speisekartoffeln",
+      "price": 6.49,
+      "oldPrice": 8.49,
+      "size": "10 kg Sack",
+      "baseText": "0,65 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Deutschland, verschiedene Kocheigenschaften.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/45005-450x450-Speisekartoffeln-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Dr. Oetker Ristorante Pizza",
+      "price": 3.79,
+      "oldPrice": 6.78,
+      "size": "640–710 g",
+      "baseText": "5,34–5,92 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, tiefgekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/16346-450x450-Ristorante-Pizza-Salame-zwei-Stueck-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Maggi Fix",
+      "price": 0.49,
+      "oldPrice": 1.09,
+      "size": "26–70 g",
+      "baseText": "7,00–18,85 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/436169-450x450-Maggi-Fix-Spaghetti-Bolognese-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Milka Schokolade",
+      "price": 0.77,
+      "oldPrice": 1.99,
+      "size": "87–110 g",
+      "baseText": "7,00–8,85 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 0,99 €, 9,00–11,38 €/kg. Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/447081-450x450-Milka-Alpenmilch-und-Noisette-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "funny-frisch Chips",
+      "price": 0.99,
+      "oldPrice": 1.99,
+      "size": "110–150 g",
+      "baseText": "6,60–9,00 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 1,11 €, 7,40–10,09 €/kg. Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/445044-450x450-Funny-frisch-ungarisch-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Erdbeeren",
+      "price": 2.49,
+      "oldPrice": 3.79,
+      "size": "250 g Schale",
+      "baseText": "9,96 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 2,99 €, 11,96 €/kg. Griechenland oder Ägypten, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/43045-450x450-Erdbeeren-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Chiquita Bananen",
+      "price": 1.99,
+      "oldPrice": 2.49,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Costa Rica oder Ecuador.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/38032-450x450-Chiquita-Bananen-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Trauben hell",
+      "price": 2.22,
+      "oldPrice": 2.69,
+      "size": "500 g Schale",
+      "baseText": "4,44 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Brasilien oder Südafrika, Klasse I, kernlos.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/43103-450x450-Trauben-hell-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Jingold Kiwi rot",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "3er-Schale",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Italien, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/40142-450x450-Jingold-Kiwi-rot-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Clementinen",
+      "price": 1.49,
+      "oldPrice": 1.99,
+      "size": "1 kg Netz",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Italien oder Spanien, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/39046-450x450-Clementinen-lose-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Minipflaumentomaten",
+      "price": 1.79,
+      "oldPrice": 2.49,
+      "size": "500 g Schale",
+      "baseText": "3,58 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Marokko oder Spanien, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46111-450x450-Mini-Pflaumentomaten-neu-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Bio Zitronen",
+      "price": 1.11,
+      "oldPrice": 1.59,
+      "size": "500 g Netz",
+      "baseText": "2,22 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Italien oder Spanien, Klasse II.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/39048-450x450-BioBio-Zitronen1-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Bio Gurken",
+      "price": 0.88,
+      "oldPrice": 0.99,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Spanien oder Bulgarien, Klasse II.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46118-450x450-gurken-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Champignons weiß",
+      "price": 1.69,
+      "oldPrice": 1.99,
+      "size": "400 g Schale",
+      "baseText": "4,23 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Niederlande oder Polen, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46603-450x450-Champignons-weiss-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Brokkoli",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "500 g Schale",
+      "baseText": "2,58 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Italien oder Spanien, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46325-450x450-Brokkoli-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Möhren",
+      "price": 1.19,
+      "oldPrice": 1.79,
+      "size": "2 kg Beutel",
+      "baseText": "0,60 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Deutschland, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/45544-450x450-Heimat-Moehren-2-kg-Beutel-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Äpfel rot",
+      "price": 2.49,
+      "oldPrice": 2.99,
+      "size": "2 kg Beutel",
+      "baseText": "1,25 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Deutschland, Klasse II.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/41566-450x450-Heimat-Heimische-Tafelaepfel-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Zwiebeln",
+      "price": 3.99,
+      "oldPrice": 4.99,
+      "size": "5 kg Sack",
+      "baseText": "0,80 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Deutschland, Klasse II.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/45100-450x450-Zwiebeln-5-kg-Sack-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Laugenbreze",
+      "price": 1.11,
+      "oldPrice": 1.56,
+      "size": "4 Stück",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Beim Kauf von 4 Stück. Einzeln 0,39 €. Nur Filialen mit Backautomat.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/447261-450x450-BO-Laugenbreze-4-Stueck-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Berliner/Krapfen",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Matcha-Erdbeere, Erdbeere oder Nuss-Nougat.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/454721-450x450-Berliner-Krapfen-Erdbeere-Matcha-Erdbeere-und-Nuss-Nougat-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Bio-Vitalbrot",
+      "price": 1.79,
+      "oldPrice": 1.99,
+      "size": "500 g",
+      "baseText": "3,58 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Nur Filialen mit Backautomat.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/448187-450x450-Bio-Vitalbrot-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Hackfleisch gemischt",
+      "price": 3.49,
+      "oldPrice": 4.49,
+      "size": "500 g",
+      "baseText": "6,98 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Je 50 % Schweine- und Rindfleisch.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/420586-450x450-Hackfleisch-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Hähnchen-Schenkel",
+      "price": 6.99,
+      "oldPrice": 8.49,
+      "size": "2 kg",
+      "baseText": "3,50 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Mit Rückenstück, Handelsklasse A.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/436134-450x450-Haehnchen-Schenkel-zweistueck-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Giovanni Rana Pasta Limited Edition",
+      "price": 2.99,
+      "oldPrice": 4.49,
+      "size": "250 g",
+      "baseText": "11,96 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 3,49 €, 13,96 €/kg. Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/449503-450x450-RANA_PASTA-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Müller Milchreis",
+      "price": 0.49,
+      "oldPrice": 0.99,
+      "size": "200 g",
+      "baseText": "2,45 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/1008517-450x450-Mueller_Milchreis-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Bauer Fruchtjoghurt",
+      "price": 0.44,
+      "oldPrice": 0.99,
+      "size": "250 g",
+      "baseText": "1,76 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/1009281-450x450-Bauer-Fruchtjoghurt-Heidelbeere-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Starbucks Kaffee",
+      "price": 2.99,
+      "oldPrice": 3.99,
+      "size": "750 ml",
+      "baseText": "3,99 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/868531-450x450-Starbucks-Caramel_Macchito-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Bresso Frischkäse oder Frischkäsezubereitung",
+      "price": 1.19,
+      "oldPrice": 2.39,
+      "size": "150 g",
+      "baseText": "7,93 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 1,29 €, 8,60 €/kg. Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/1008601-450x450-Bresso-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "YouCook Fertiggerichte",
+      "price": 3.99,
+      "oldPrice": 4.99,
+      "size": "350–420 g",
+      "baseText": "9,50–11,40 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/438773-450x450-Youcook-Butter-Chicken-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Suppenhuhn",
+      "price": 3.49,
+      "oldPrice": 3.99,
+      "size": "1,1 kg",
+      "baseText": "3,17 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Tiefgekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Fleisch & Wurst",
+        "Tiefkühlprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/450390-450x450-Suppenhuhn-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Ehrmann Quark Creme",
+      "price": 1.11,
+      "oldPrice": 2.09,
+      "size": "500 g",
+      "baseText": "2,22 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "0,2 % Fett, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/9455-450x450-Ehrmann-Quarkcreme-02-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "iglo Schlemmer Filet",
+      "price": 2.99,
+      "oldPrice": 5.79,
+      "size": "380 g",
+      "baseText": "7,87 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, tiefgekühlt.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Fisch & Meeresfrüchte",
+        "Tiefkühlprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/22898-450x450-Iglo-Schlemmerfilet-Bordelaise-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Rispentomaten",
+      "price": 2.29,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Niederlande oder Spanien, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46098-450x450-Rispentomaten-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Apfel Boskop",
+      "price": 1.99,
+      "oldPrice": 2.29,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Deutschland, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/41213-450x450-Apfel-Boskop-lose-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Kühne Rotkohl",
+      "price": 1.29,
+      "oldPrice": 2.09,
+      "size": "650 g",
+      "baseText": "1,98 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 1,49 €, 2,29 €/kg. Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Gemüse",
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/4486-450x450-Kuehne-Rotkohl-Glas-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Basmatireis",
+      "price": 1.79,
+      "oldPrice": 1.99,
+      "size": "500 g",
+      "baseText": "3,58 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/452861-450x450-Lieblings-Basmati-Reis-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Barilla italienische Pasta",
+      "price": 1.69,
+      "oldPrice": 3.99,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 1,79 €. Verschiedene Ausformungen.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/834861-450x450-Barilla-Pasta-Fusilli-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Millionärsbar",
+      "price": 3.33,
+      "oldPrice": null,
+      "size": "360 g",
+      "baseText": "9,25 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/455840-450x450-Millionaers-Bar-Schoki-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Pistazien",
+      "price": 3.69,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "12,30 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/1009325-450x450-Pistazien-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Prinzen Rolle",
+      "price": 1.39,
+      "oldPrice": 2.59,
+      "size": "352–450 g",
+      "baseText": "3,09–3,95 €/kg",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 1,69 €, 3,76–4,80 €/kg. Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/621363-450x450-Prinzen-Rolle_50g-gratis-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Lovini Weine",
+      "price": 3.49,
+      "oldPrice": 4.99,
+      "size": "0,75 l",
+      "baseText": "4,65 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/456613-450x450-Lovini-Weine-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Astrada Tawny Portwein",
+      "price": 5.99,
+      "oldPrice": 6.99,
+      "size": "0,75 l",
+      "baseText": "7,99 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "19 % Vol.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/847366-450x450-Astrada-Portwein-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Dimple Golden Selection",
+      "price": 19.99,
+      "oldPrice": 24.99,
+      "size": "0,7 l",
+      "baseText": "28,56 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Blended Scotch Whisky, 40 % Vol.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/438383-450x450-Scotch-Whisky-Dimple-Golden-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Martini Bianco oder Vibrante alkoholfrei",
+      "price": 7.99,
+      "oldPrice": 10.99,
+      "size": "0,75 l",
+      "baseText": "10,65 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Aperitif, auch alkoholfreie Variante.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/433011-450x450-Martini-Bianco-und-Fiero-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Energy Drink, verschiedene Sorten",
+      "price": 1.38,
+      "oldPrice": null,
+      "size": "2 × 0,33 l",
+      "baseText": "2,09 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Je 0,69 € bei Kauf von zwei Dosen. Einzeldose 0,89 €, 2,70 €/l. Zzgl. 0,25 € Pfand pro Dose.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/426047-450x450-Booster-Energy-Drink-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Paulaner Spezi, Limo oder Cola",
+      "price": 11.99,
+      "oldPrice": 16.49,
+      "size": "20 × 0,5 l",
+      "baseText": "1,20 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 12,99 €, 1,30 €/l. Verschiedene Sorten, teilweise koffeinhaltig.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/417707-450x450-Paulaner-Spezi-Kiste-und-Flasche-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Volvic Tee oder Touch",
+      "price": 1.29,
+      "oldPrice": 1.89,
+      "size": "1,5 l",
+      "baseText": "0,86 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, zzgl. 0,25 € Pfand.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/3438-450x450-Volvic-zwei-Stueck-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Capri-Sun",
+      "price": 1,
+      "oldPrice": 1.29,
+      "size": "0,33 l",
+      "baseText": "3,03 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, teilweise taurin- und koffeinhaltig, pfandfrei.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/848212-450x450-Capri-Sun-Multivitamin-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Gönrgy Energy Drink",
+      "price": 1.11,
+      "oldPrice": 1.49,
+      "size": "0,5 l",
+      "baseText": "2,22 €/l",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, taurin- und koffeinhaltig, zzgl. 0,25 € Pfand.",
+      "source": "https://www.netto-online.de/filialangebote?stores_id=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/448266-450x450-Goenrgy-Energy-Disco-Crumble-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Rouladen vom Rind",
+      "price": 1.49,
+      "oldPrice": 1.99,
+      "size": "je 100 g",
+      "baseText": "14,90 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Küchenfertig aus der Keule, Packung ca. 1 kg. Nur in Filialen mit Fleisch zur Selbstbedienung.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/446283-450x450-Rouladen-auf-Teller-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Paprika-Mix",
+      "price": 1.99,
+      "oldPrice": 2.49,
+      "size": "500 g Packung",
+      "baseText": "",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Niederlande oder Spanien, Klasse I. Der veröffentlichte Grundpreis widerspricht dem Packungspreis und der Menge.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46500-450x450-Markttag-Paprika-Mix-3Stueck-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Heidelbeeren",
+      "price": 3.99,
+      "oldPrice": 4.99,
+      "size": "300 g Schale",
+      "baseText": "13,30 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Peru oder Argentinien, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/43112-450x450-Heidelbeeren-lose-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Meggle Feine Butter oder Streichzart",
+      "price": 0.88,
+      "oldPrice": 2.59,
+      "size": "250 g",
+      "baseText": "3,52 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Gekühlt. Maximal vier Packungen.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/688870-450x450-Meggle-feine-Butter-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Dallmayr Prodomo",
+      "price": 5.49,
+      "oldPrice": 9.99,
+      "size": "500 g",
+      "baseText": "10,98 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 5,99 €, 11,98 €/kg. Gemahlen oder ganze Bohnen, maximal vier Packungen.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/9329-450x450-Dallmayr-Prodomo-spezialveredelt-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Haribo Fruchtgummi",
+      "price": 1.19,
+      "oldPrice": 1.49,
+      "size": "320–340 g",
+      "baseText": "3,50–3,72 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/443849-450x450-Haribo-Goldbaeren-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Maggi Ravioli",
+      "price": 5.3,
+      "oldPrice": 8.97,
+      "size": "3 × 800 g",
+      "baseText": "",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus für drei Dosen. Ohne App 6,00 € für drei, einzeln 2,99 €. Verschiedene Sorten. Der gedruckte App-Grundpreis weicht von der Filialkarte ab.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/12852-450x450-Ravioli-Maggi-3er-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Ramazzotti Kräuterlikör oder Arancia",
+      "price": 9.49,
+      "oldPrice": 13.99,
+      "size": "0,7 l",
+      "baseText": "13,56 €/l",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 9,99 €, 14,27 €/l. Je nach Sorte 0–30 % Vol.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/5564-450x450-Ramazzotti-Amaro-und-Arancia-Orange-Alkoholfrei-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Frosta Fertiggerichte",
+      "price": 2.22,
+      "oldPrice": 4.79,
+      "size": "450–500 g",
+      "baseText": "4,44–4,93 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 2,49 €, 4,98–5,53 €/kg. Verschiedene Sorten, tiefgekühlt.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/414246-450x450-Frosta-Fertiggerichte-Tagliatelle-Wildlachs-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Thunfischfilets oder -stücke",
+      "price": 1.11,
+      "oldPrice": 1.29,
+      "size": "150–195 g",
+      "baseText": "5,69–7,40 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/450783-450x450-Thunfischfliets-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Volvic Naturelle",
+      "price": 0.69,
+      "oldPrice": 1.35,
+      "size": "1,5 l",
+      "baseText": "0,46 €/l",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Natürliches Mineralwasser. Zzgl. 0,25 € Pfand.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/21669-450x450-Volvice-still-Einzelflasche-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Frankenbrunnen Mineralwasser",
+      "price": 5.49,
+      "oldPrice": 7.99,
+      "size": "12 × 1 l",
+      "baseText": "0,46 €/l",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten. Zzgl. 3,30 € Pfand.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/16039-450x450-Frankenbrunnen-Mineralwasser-Kiste-Spritzig-und-Flasche-Medium-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Bio Rinderhackfleisch",
+      "price": 5.49,
+      "oldPrice": 6.29,
+      "size": "400 g",
+      "baseText": "13,73 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Zum Braten.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/419878-450x450-BD-Rinder-Hackfleisch-auf-Teller-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Zanderfilet",
+      "price": 1.99,
+      "oldPrice": 2.49,
+      "size": "je 100 g",
+      "baseText": "19,90 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Aufgetaut, mit Haut. Ca. 250 g.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/453921-450x450-BD-Zanderfilet-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Lieblings Lachs",
+      "price": 3.49,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "34,90 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/451177-450x450-Lieblings-Silberlachs-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Frankenland Frische Milch",
+      "price": 1.11,
+      "oldPrice": 1.49,
+      "size": "1 l",
+      "baseText": "",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "1,5 % oder 3,5 % Fett, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/436240-450x450-Frankenland-frische-Vollmilch-3_5-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Milkana Tolle Rolle oder Schmelzkäse",
+      "price": 1.79,
+      "oldPrice": 2.69,
+      "size": "190 g",
+      "baseText": "9,42 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 1,99 €, 10,47 €/kg. Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/1008998-450x450-Milkana-tolle-rolle-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Gouda Reibekäse",
+      "price": 1.49,
+      "oldPrice": 1.79,
+      "size": "250 g",
+      "baseText": "5,96 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/437943-450x450-Gutes-land-gouda-neue-verpackung-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Müller Müllermilch",
+      "price": 0.69,
+      "oldPrice": 1.49,
+      "size": "400 ml",
+      "baseText": "1,73 €/l",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 0,79 €, 1,98 €/l. Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Milchprodukte",
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/444360-450x450-Mueller-milch-apfelstrudel-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Langnese Cremissimo Eis",
+      "price": 1.99,
+      "oldPrice": 3.99,
+      "size": "825–900 ml",
+      "baseText": "2,21–2,41 €/l",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, tiefgekühlt.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Süße Snacks",
+        "Tiefkühlprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/445257-450x450-Cremissimo-bourbonvanille-schokolade-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Dr. Oetker La Mia Grande",
+      "price": 3.49,
+      "oldPrice": 4.19,
+      "size": "360–380 g",
+      "baseText": "9,18–9,69 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Verschiedene Sorten, tiefgekühlt.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/757138-450x450-Dr-oetker-mia-grande-verschieden-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Raclette-Platte",
+      "price": 4.99,
+      "oldPrice": 6.99,
+      "size": "400 g",
+      "baseText": "12,48 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Medaillons vom Schwein und Rind.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/441521-450x450-Raclette-Platte-gemischt-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Costa Pacific Prawns",
+      "price": 7.99,
+      "oldPrice": 9.99,
+      "size": "215 g",
+      "baseText": "37,16 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 8,99 €, 41,81 €/kg. Tiefgekühlt.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Fisch & Meeresfrüchte",
+        "Tiefkühlprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/442201-450x450-Costa-Pacific-Prawns-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Zucchini",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Marokko oder Spanien, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46323-450x450-Zucchini-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Spitzpaprika rot",
+      "price": 1.79,
+      "oldPrice": 1.99,
+      "size": "500 g Beutel",
+      "baseText": "",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Marokko oder Spanien, Klasse I. Der veröffentlichte Grundpreis widerspricht dem Packungspreis und der Menge.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46676-450x450-Spitzpaprika-rot-lose-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Himbeeren",
+      "price": 1.99,
+      "oldPrice": 2.49,
+      "size": "125 g Schale",
+      "baseText": "15,92 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Marokko oder Spanien, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/43054-450x450-Himbeeren-haufen-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Ananas",
+      "price": 1.49,
+      "oldPrice": 1.69,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Costa Rica, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/40010-450x450-Ananas-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Lauchzwiebeln",
+      "price": 0.59,
+      "oldPrice": 0.79,
+      "size": "1 Bund",
+      "baseText": "",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Italien.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46312-450x450-Lauchzwiebeln-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Suppengemüse",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "750 g",
+      "baseText": "1,99 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46672-450x450-Suppengemuese-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Weißkohl",
+      "price": 0.79,
+      "oldPrice": 0.99,
+      "size": "1 kg",
+      "baseText": "",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Deutschland, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/45600-450x450-Weisskohl-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Snackradieschen",
+      "price": 0.59,
+      "oldPrice": 0.79,
+      "size": "200 g Beutel",
+      "baseText": "2,95 €/kg",
+      "start": "2026-12-17",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Italien, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote/2",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/45138-450x450-Snackradieschen-haufen-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Schweine-Rücken",
+      "price": 3.99,
+      "oldPrice": 7.99,
+      "size": "je kg",
+      "baseText": "",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "app": false,
+      "description": "Ohne Knochen, vakuumverpackt, ca. 2 kg.",
+      "source": "https://www.netto-online.de/filialangebote/4",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/446618-450x450-BD-Schweine-Ruecken-auf-Teller-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Freixenet Mederaño Weine",
+      "price": 2.99,
+      "oldPrice": 4.49,
+      "size": "0,75 l",
+      "baseText": "3,99 €/l",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "app": false,
+      "description": "Verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote/4",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/436664-450x450-Freixenet-Mederano-Wein-rot-und-rose-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Lauch",
+      "price": 0.39,
+      "oldPrice": 0.69,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "app": false,
+      "description": "Deutschland oder Niederlande, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote/4",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46845-450x450-Lauch-2stueck-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Rama Cremefine",
+      "price": 1,
+      "oldPrice": 1.49,
+      "size": "200–250 ml",
+      "baseText": "4,00–5,00 €/l",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "app": false,
+      "description": "Verschiedene Sorten, gekühlt.",
+      "source": "https://www.netto-online.de/filialangebote/4",
+      "categories": [
+        "Sonstige Lebensmittel"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/17412-450x450-Rama-Cremefine-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Beck’s Pils oder Blue Alkoholfrei",
+      "price": 9.99,
+      "oldPrice": 19.99,
+      "size": "20 × 0,5 l",
+      "baseText": "1,00 €/l",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "app": false,
+      "description": "",
+      "source": "https://www.netto-online.de/filialangebote/4",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/422477-450x450-Becks-Pils-20er-Kiste-mit-Flasche-und-Flasche-Alkoholfrei-Blue-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Norwegisches Lachsfilet",
+      "price": 1.49,
+      "oldPrice": 1.79,
+      "size": "je 100 g",
+      "baseText": "14,90 €/kg",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Mit Haut und praktisch grätenfrei. Ca. 1 kg.",
+      "source": "https://www.netto-online.de/filialangebote/5",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/450828-450x450-Norwegisches-Lachsfilet-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Eisbergsalat",
+      "price": 0.88,
+      "oldPrice": 1.19,
+      "size": "1 Stück",
+      "baseText": "",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Spanien oder Ägypten, Klasse I.",
+      "source": "https://www.netto-online.de/filialangebote/5",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/46416-450x450-Eisbergsalat-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Nescafé Gold",
+      "price": 5.88,
+      "oldPrice": 11.99,
+      "size": "200 g",
+      "baseText": "29,40 €/kg",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "Löslicher Bohnenkaffee, verschiedene Sorten.",
+      "source": "https://www.netto-online.de/filialangebote/5",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/440057-450x450-Nescafe-Gold-original-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Ferrero Rocher",
+      "price": 2.49,
+      "oldPrice": 4.79,
+      "size": "200 g",
+      "baseText": "12,45 €/kg",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "app": true,
+      "description": "Mit Netto plus. Ohne App 2,79 €, 13,95 €/kg.",
+      "source": "https://www.netto-online.de/filialangebote/5",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/1369-450x450-Ferrero-Rocher-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "H-Vollmilch",
+      "price": 9,
+      "oldPrice": 11.4,
+      "size": "12 × 1 l",
+      "baseText": "0,75 €/l",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "app": false,
+      "description": "3,5 % Fett. Einzelliter 0,95 €.",
+      "source": "https://www.netto-online.de/filialangebote/5",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/443165-450x450-GL-H-Vollmilch-12er-Karton-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Leikeim Premium Pils oder Landbier",
+      "price": 10.49,
+      "oldPrice": 19.99,
+      "size": "20 × 0,5 l",
+      "baseText": "1,05 €/l",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "app": false,
+      "description": " Zzgl. 4,50 € Pfand.",
+      "source": "https://www.netto-online.de/filialangebote/5",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-51/3543-450x450-Leikam-Landbier-neu-n.webp"
+    }
+  ],
+  "removeIds": []
+}
