@@ -1,0 +1,1326 @@
+{
+  "schemaVersion": 1,
+  "id": "b650070d-d5ea-4a3b-a3ba-8d4ff004619b",
+  "store": "ALDI Süd",
+  "start": "2026-12-21",
+  "end": "2026-12-26",
+  "status": "completed",
+  "checkedAt": "2026-12-20T17:10:53.329Z",
+  "message": "Geprüft wurden die Lebensmittelkarten der vier Seiten mit Angeboten ab Montag, 21.12., auf der offiziellen ALDI-SÜD-Website. Der für die Weihnachtswoche verlinkte Prospekt nennt den 24.12. als Ende der Aktion. Die Filialseite Karolinenstraße 90 in Fürth verweist auf dieses Angebotsprogramm. In der abrufbaren Mittwochsübersicht wurden keine weiteren Lebensmittelkarten gefunden. Ein Einzelabgleich mit dem lokalen Importbestand war mangels Positionsliste nicht möglich. 77 Positionen erfasst, davon 77 mit direkter HTTPS-Bild-URL.",
+  "offers": [
+    {
+      "store": "ALDI Süd",
+      "name": "FERRERO Kinder Maxi King 105 g",
+      "price": 1.11,
+      "oldPrice": null,
+      "size": "105 g",
+      "baseText": "10,57 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/ferrero-kinder-maxi-king-105-g-000000000000107055",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ad4daf1a-524e-4dfa-ae24-0a5e97285e02/Kinder%20Maxi%20King%20105%20g",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "STORCK Toffifee 625 g",
+      "price": 4.99,
+      "oldPrice": null,
+      "size": "625 g",
+      "baseText": "7,98 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/storck-toffifee-625-g-000000000000154411",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/f05c0258-b906-47f6-b6ac-7cbc2e34035b/Toffifee%20625%20g",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Absolut Vodka 0,7 l",
+      "price": 10.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "15,70 €/1 l",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/absolut-vodka-absolut-vodka-0-7-l-000000000000182479",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/cee30dd4-9eb4-4ef8-867b-96b8e2f98561/Absolut%20Vodka%2007%20l",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "PLOMARI Ouzo of Plomari 0,7 l",
+      "price": 8.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "12,84 €/1 l",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/plomari-ouzo-of-plomari-0-7-l-000000000000183238",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/c78e3751-a958-41c7-93c3-72563b012455/Ouzo%20of%20Plomari%2007%20l",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GUT DREI EICHEN Wiener Würstchen 600 g",
+      "price": 3.39,
+      "oldPrice": null,
+      "size": "600 g",
+      "baseText": "5,65 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/gut-drei-eichen-wiener-wuerstchen-600-g-000000000000205057",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/571c7211-3e87-40b6-9485-afb288a480d1/Wiener%20Wrstchen%20600%20g",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MEINE METZGEREI Hähnchen Raclette-Platte 400 g",
+      "price": 3.79,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "9,48 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-raclette-platte-400-g-000000000000211466",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/937bb5dd-a3c3-4a2b-8e74-f6ca684839d2/Hhnchen%20RaclettePlatte%20400%20g",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOURMET FINEST CUISINE Geräucherte Lachsforelle 1 kg",
+      "price": 10.99,
+      "oldPrice": null,
+      "size": "circa 1 kg/Stück",
+      "baseText": "10,99 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "Preis pro kg.",
+      "source": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-geraeucherte-lachsforelle-1-kg-000000000000212135",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/faa022dc-1fb6-4faa-a580-41ca5444faa7/Gerucherte%20Lachsforelle%201%20kg",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOLDEN SEAFOOD Lachsfilet-Portionen 1 kg",
+      "price": 15.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "15,99 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/golden-seafood-lachsfilet-portionen-1-kg-000000000000212738",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/5f666274-185b-4d83-ad02-40b0346e30cb/LachsfiletPortionen%201%20kg",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Cheestrings 80 g",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "80 g",
+      "baseText": "22,38 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/cheestrings-cheestrings-80-g-000000000000444956",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/e3768112-7eca-42c6-a2ad-648308679059/Cheestrings%2080%20g",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOURMET FINEST CUISINE Gans, frisch 4,6 kg",
+      "price": 45.95,
+      "oldPrice": null,
+      "size": "4,6 kg",
+      "baseText": "9,99 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "Preisbeispiel für 4,6 kg. Preis nach Gewicht.",
+      "source": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-gans-frisch-4-6-kg-000000000000473283",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/326f6e20-8f9a-4da3-8fe3-3552a9e379be/Gans%20frisch%2046%20kg",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MEINE METZGEREI Schweinefilet 1 kg",
+      "price": 7.59,
+      "oldPrice": null,
+      "size": "circa 1 kg/Stück",
+      "baseText": "7,59 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "Preis pro kg.",
+      "source": "https://www.aldi-sued.de/produkt/meine-metzgerei-schweinefilet-1-kg-000000000000478934",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ae995768-3c61-40b7-a776-9db38adb9f3d/Schweinefilet%201%20kg",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOURMET FINEST CUISINE Fisch Trio 240 g",
+      "price": 6.99,
+      "oldPrice": null,
+      "size": "240 g",
+      "baseText": "29,13 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-fisch-trio-240-g-000000000000541558",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/613223f7-9240-40c6-99e1-4bd460fe9111/Fisch%20Trio%20240%20g",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FAIR&GUT Fondueschale 500 g",
+      "price": 6.99,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "13,98 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/-fair-gut-fondueschale-500-g-000000000000547219",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/9c67ded5-5d0a-4341-8172-f03981a3edc5/Fondueschale%20500%20g",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOURMET FINEST CUISINE Lammkarree 1 kg",
+      "price": 34.99,
+      "oldPrice": null,
+      "size": "circa 1 kg/Stück",
+      "baseText": "34,99 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "Preis pro kg.",
+      "source": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-lammkarree-1-kg-000000000000547236",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/012cca62-bf98-44b5-8e14-20449568e904/Lammkarree%201%20kg",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LORENZ Snack-Hits 280 g",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "280 g",
+      "baseText": "8,89 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/lorenz-snack-hits-280-g-000000000000597019",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/89cb0a44-8678-4be1-8064-c9e573a30659/SnackHits%20280%20g",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOURMET FINEST CUISINE Festtags Pute 1 kg",
+      "price": 7.99,
+      "oldPrice": null,
+      "size": "circa 1 kg/Stück",
+      "baseText": "7,99 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "Preis pro kg.",
+      "source": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-festtags-pute-1-kg-000000000000630962",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/c3995e72-a286-4efd-9e5d-5cc7a4017b5d/Festtags%20Pute%201%20kg",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LANDBECK Ungarische Salami 400 g",
+      "price": 4.69,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "11,73 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/landbeck-ungarische-salami-400-g-000000000000694998",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/75398581-a256-4c4d-b613-8d91d60fd76d/Ungarische%20Salami%20400%20g",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOURMET FINEST CUISINE U. S. Rinderbraten ca. 1 kg",
+      "price": 19.99,
+      "oldPrice": null,
+      "size": "circa 1 kg/Stück",
+      "baseText": "19,99 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "Preis pro kg.",
+      "source": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-u-s-rinderbraten-ca-1-kg-000000000000790350",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/9d138ef5-02ad-4c13-a02b-7929cf14f77d/U.%20S.%20Rinderbraten%20ca.%201%20kg",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FELIX Knabbermix 200 g, Original",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "14,95 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/felix-knabbermix-200-g-original-000000000158638001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/9a9b2364-2a49-4392-9e63-83a6fe1fc952/Knabbermix%20200%20g%20Original",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Naturjoghurt 500 g, 3,5 % Fett",
+      "price": 0.88,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "1,76 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-naturjoghurt-500-g-3-5-fett-000000000203326001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/da985a4e-e0f8-4362-a0e3-07f43910cd8e/Naturjoghurt%20500%20g%2035%20%25%20Fett",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Naturjoghurt 500 g, 1,5 % Fett",
+      "price": 0.88,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "1,76 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-naturjoghurt-500-g-1-5-fett-000000000203326002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/2dd8e079-04af-417e-997c-c7fd465fe299/Naturjoghurt%20500%20g%2015%20%25%20Fett",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Milchreis 200 g, Pur",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "1,95 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/mueller-milchreis-200-g-pur-000000000203329001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/43e8d4dc-1b83-4027-ba7b-78fd2559de53/Milchreis%20200%20g%20Pur",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Milchreis 200 g, Schokolade",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "1,95 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/mueller-milchreis-200-g-schokolade-000000000203329002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ea4edcae-789c-4557-8755-288d41ccdda9/Milchreis%20200%20g%20Schokolade",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Milchreis 200 g, Zimt",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "1,95 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/mueller-milchreis-200-g-zimt-000000000203329003",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/fed5c5b7-45ad-4431-aff8-b8b8c421e343/Milchreis%20200%20g%20Zimt",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Milchreis 200 g, Vanille",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "1,95 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/mueller-milchreis-200-g-vanille-000000000203329009",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/3f16f996-25c1-4149-9919-d4a9f76e0567/Milchreis%20200%20g%20Vanille",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "EHRMANN Grand Dessert 190 g, Double Choc",
+      "price": 0.44,
+      "oldPrice": null,
+      "size": "190 g",
+      "baseText": "2,32 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/ehrmann-grand-dessert-190-g-double-choc-000000000204693001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/9c4dacb3-71cc-472f-8c11-9caa90c38146/Grand%20Dessert%20190%20g%20Double%20Choc",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "EHRMANN Grand Dessert 190 g, Schokolade",
+      "price": 0.44,
+      "oldPrice": null,
+      "size": "190 g",
+      "baseText": "2,32 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/ehrmann-grand-dessert-190-g-schokolade-000000000204693002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/fd1a1b15-38f7-4d5a-a8b1-0bde1bf49ee8/Grand%20Dessert%20190%20g%20Schokolade",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "EHRMANN Grand Dessert 190 g, Vanille",
+      "price": 0.44,
+      "oldPrice": null,
+      "size": "190 g",
+      "baseText": "2,32 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/ehrmann-grand-dessert-190-g-vanille-000000000204693003",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/5e607e28-f72d-44bf-ad0b-34d86113e489/Grand%20Dessert%20190%20g%20Vanille",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "EHRMANN Grand Dessert 190 g, Double Coffee",
+      "price": 0.44,
+      "oldPrice": null,
+      "size": "190 g",
+      "baseText": "2,32 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/ehrmann-grand-dessert-190-g-double-coffee-000000000204693004",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/e616cc2a-1838-4b6d-a60e-2736a7eeeab9/Grand%20Dessert%20190%20g%20Double%20Coffee",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GUT DREI EICHEN Aufschnitt 240 g, Salami",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "240 g",
+      "baseText": "5,79 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/gut-drei-eichen-aufschnitt-240-g-salami-000000000205198001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/4c1db82f-90be-4ea4-8b06-d00a4b80e1e4/Aufschnitt%20240%20g%20Salami",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FUNNY FRISCH Kesselchips 120 g, Sweet Chili",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "120 g",
+      "baseText": "12,42 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/funny-frisch-kesselchips-120-g-sweet-chili-000000000275444001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/cd2154bb-3cc3-4e1d-9417-1183a4970d8e/Kesselchips%20120%20g%20Sweet%20Chili",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FUNNY FRISCH Kesselchips 120 g, Salt & Vinegar",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "120 g",
+      "baseText": "12,42 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/funny-frisch-kesselchips-120-g-salt-vinegar-000000000275444006",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/defcf4b8-59d9-4091-8a62-ee32f40e5af9/Kesselchips%20120%20g%20Salt%20%20Vinegar",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ARLA Finello 150 g, Pizzakäse",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "8,60 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/arla-finello-150-g-pizzakaese-000000000285071001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/4300c299-660e-4baf-866a-c9b887c1efae/Finello%20150%20g%20Pizzakse",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ARLA Finello 150 g, Pastakäse",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "8,60 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/arla-finello-150-g-pastakaese-000000000285071002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ee6329a0-97f5-4d55-b19f-d196f83bea9d/Finello%20150%20g%20Pastakse",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ARLA Finello 150 g, Gratinkäse",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "8,60 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/arla-finello-150-g-gratinkaese-000000000285071003",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/95899ffc-caba-4b27-a4c2-9b0ba8bade4c/Finello%20150%20g%20Gratinkse",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "COSTA Pacific Prawns, Original 215 g",
+      "price": 6.99,
+      "oldPrice": null,
+      "size": "215 g",
+      "baseText": "32,51 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/costa-pacific-prawns-original-215-g-000000000537996001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/d5b61f07-7aac-42b3-8bd0-d41a12932d4b/Pacific%20Prawns%20Original%20215%20g",
+      "categories": [
+        "Fisch & Meeresfrüchte",
+        "Tiefkühlprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "COSTA Pacific Prawns, Mediterrane Kräuter 275 g",
+      "price": 6.99,
+      "oldPrice": null,
+      "size": "275 g",
+      "baseText": "25,42 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/costa-pacific-prawns-mediterrane-kraeuter-275-g-000000000537996002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7c49c585-c7d4-42e5-9053-e542511f2026/Pacific%20Prawns%20Mediterrane%20Kruter%20275%20g",
+      "categories": [
+        "Fisch & Meeresfrüchte",
+        "Tiefkühlprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "AOSTE Stickado, Classique 70 g",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "70 g",
+      "baseText": "25,57 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/aoste-stickado-classique-70-g-000000000583783001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/18770b3c-7cef-4e23-952e-e5e6acd40aec/Stickado%20Classique%2070%20g",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "AOSTE Stickado, Pikanto 70 g",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "70 g",
+      "baseText": "25,57 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/aoste-stickado-pikanto-70-g-000000000583783002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/8ad7c6a5-f80e-4fa8-b876-c33b773a532c/Stickado%20Pikanto%2070%20g",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "AOSTE Stickado, Walnuss 70 g",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "70 g",
+      "baseText": "25,57 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/aoste-stickado-walnuss-70-g-000000000583783003",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/6e7e53c7-af4b-43b0-9480-97c712541596/Stickado%20Walnuss%2070%20g",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "AOSTE Stickado, Hähnchen 60 g",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "60 g",
+      "baseText": "29,83 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/aoste-stickado-haehnchen-60-g-000000000583783004",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7a084867-b43b-4581-8e53-36f3e5404735/Stickado%20Hhnchen%2060%20g",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "AOSTE Stickado, High Protein 60 g",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "60 g",
+      "baseText": "29,83 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/aoste-stickado-high-protein-60-g-000000000583783006",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/4a7e55b1-ec2a-4f96-a8f3-148feac8b0a0/Stickado%20High%20Protein%2060%20g",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LORENZ Crunchips 220 g, Gesalzen",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "220 g",
+      "baseText": "8,14 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/lorenz-crunchips-220-g-gesalzen-000000000588307001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/acca3af0-4705-44ef-a1e2-52301ab6c1db/Crunchips%20220%20g%20Gesalzen",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LORENZ Crunchips 220 g, Paprika",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "220 g",
+      "baseText": "8,14 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/lorenz-crunchips-220-g-paprika-000000000588307002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/b7f6172a-d755-4332-9d81-ff94a6b0be89/Crunchips%20220%20g%20Paprika",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LORENZ Crunchips 220 g, Western Style",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "220 g",
+      "baseText": "8,14 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/lorenz-crunchips-220-g-western-style-000000000588307003",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/b917dc8b-e5bb-41f6-97b1-3ed3a4f3800f/Crunchips%20220%20g%20Western%20Style",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LORENZ Crunchips 220 g, Scharfe Paprika",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "220 g",
+      "baseText": "8,14 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/lorenz-crunchips-220-g-scharfe-paprika-000000000588307004",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/56209793-ef3a-4c71-ba76-0c6d5df52827/Crunchips%20220%20g%20Scharfe%20Paprika",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LANDBECK Salami Chips 100 g, Klassik",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "18,90 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/landbeck-salami-chips-100-g-klassik-000000000620602001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/c81f4c5e-ba0a-42fe-b4b8-f795d0a1e6fd/Salami%20Chips%20100%20g%20Klassik",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LANDBECK Salami Chips 100 g, Chili",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "18,90 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/landbeck-salami-chips-100-g-chili-000000000620602002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/4c3957ff-bade-4bc4-a127-dd7a819c79ad/Salami%20Chips%20100%20g%20Chili",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LANDBECK Salami Chips 100 g, Knoblauch",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "18,90 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/landbeck-salami-chips-100-g-knoblauch-000000000620602003",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/efd48e8d-ad48-4503-bd8e-14b1f26484b9/Salami%20Chips%20100%20g%20Knoblauch",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOURMET FINEST CUISINE Kalbsfilet gewürzt 1 kg, Steakpfeffer",
+      "price": 26.99,
+      "oldPrice": null,
+      "size": "circa 1 kg/Stück",
+      "baseText": "26,99 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "Preis pro kg.",
+      "source": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-kalbsfilet-gewuerzt-1-kg-steakpfeffer-000000000634007001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/edf846e3-0de5-44a1-8898-18e04d502fd8/Kalbsfilet%20gewrzt%201%20kg%20Steakpfeffer",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOURMET FINEST CUISINE Kalbsfilet gewürzt 1 kg, Pfeffer-Trüffel",
+      "price": 26.99,
+      "oldPrice": null,
+      "size": "circa 1 kg/Stück",
+      "baseText": "26,99 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "Preis pro kg.",
+      "source": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-kalbsfilet-gewuerzt-1-kg-pfeffer-trueffel-000000000634007002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/cadc47ca-36c3-48e8-b37e-34d52fd5bb9a/Kalbsfilet%20gewrzt%201%20kg%20PfefferTrffel",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ALMETTE Frischkäse Fass 150 g, Natur",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "6,60 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/almette-frischkaese-fass-150-g-natur-000000000640711001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/9ade533e-d4a0-42ad-bb48-761766adce86/Frischkse%20Fass%20150%20g%20Natur",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ALMETTE Frischkäse Fass 150 g, Kräuter",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "6,60 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/almette-frischkaese-fass-150-g-kraeuter-000000000640711002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/def6dc4b-7833-4b54-a09c-32d41fb843d5/Frischkse%20Fass%20150%20g%20Kruter",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ALMETTE Frischkäse Fass 150 g, Kräuter 7 %",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "6,60 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/almette-frischkaese-fass-150-g-kraeuter-7-000000000640711003",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/bb915b11-518f-4b9e-aef7-47cc0e87bb88/Frischkse%20Fass%20150%20g%20Kruter%207%20%25",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ALMETTE Frischkäse Fass 150 g, Meerrettich",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "6,60 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/almette-frischkaese-fass-150-g-meerrettich-000000000640711004",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/10b9003f-9f0e-4996-b05e-53b9c41976bd/Frischkse%20Fass%20150%20g%20Meerrettich",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ALMETTE Frischkäse Fass 150 g, Tomaten-Pesto",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "6,60 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/almette-frischkaese-fass-150-g-tomaten-pesto-000000000640711006",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/bbed0abd-bac3-4c7b-bce4-e45bae9a5a2b/Frischkse%20Fass%20150%20g%20TomatenPesto",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ALMETTE Frischkäse Fass 150 g, Balance Natur",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "6,60 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/almette-frischkaese-fass-150-g-balance-natur-000000000640711007",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/6f60f412-4964-4034-9589-c86479ef6f5d/Frischkse%20Fass%20150%20g%20Balance%20Natur",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "KING'S CROWN Eingelegte Gewürzgurken 360 g, Mixed Pickles",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "0,36 KG/ATG",
+      "baseText": "4,97 €/1 KG/ATG",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/king-s-crown-eingelegte-gewuerzgurken-360-g-mixed-pickles-000000000689383001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/d60406d7-2334-470c-8e49-3b8caca00035/Eingelegte%20Gewrzgurken%20360%20g%20Mixed%20Pickles",
+      "categories": [
+        "Gemüse",
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "KING'S CROWN Eingelegte Gewürzgurken 360 g, Silberzwiebeln",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "0,36 KG/ATG",
+      "baseText": "4,97 €/1 KG/ATG",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/king-s-crown-eingelegte-gewuerzgurken-360-g-silberzwiebeln-000000000689383002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/3637f68c-dae5-4d5c-807d-2195fe02f2cc/Eingelegte%20Gewrzgurken%20360%20g%20Silberzwiebeln",
+      "categories": [
+        "Gemüse",
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ALPENHAIN Back-Käse 200 g, Camembert",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "9,95 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/alpenhain-back-kaese-200-g-camembert-000000000692833001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/e5b2da21-85e9-4df0-854a-34c305dec579/BackKse%20200%20g%20Camembert",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ALPENHAIN Back-Käse 200 g, Camembert Winter Edition",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "9,95 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/alpenhain-back-kaese-200-g-camembert-winter-edition-000000000692833006",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/d869c32c-cedd-414d-9629-b5647263364d/BackKse%20200%20g%20Camembert%20Winter%20Edition",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Milchreis limitiert 200 g, Karamell-Cookie",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "1,95 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/mueller-milchreis-limitiert-200-g-karamell-cookie-000000000734384001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/8a0b9447-8858-44cd-a6ae-efb6d5ef922a/Milchreis%20limitiert%20200%20g%20KaramellCookie",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Milchreis limitiert 200 g, Schoko-Brownie",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "1,95 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/mueller-milchreis-limitiert-200-g-schoko-brownie-000000000734384007",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7d1f4b0e-6d45-4e87-9d85-da8fb5488027/Milchreis%20limitiert%20200%20g%20SchokoBrownie",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Milchreis limitiert 200 g, Brombeer-Waffel",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "1,95 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/mueller-milchreis-limitiert-200-g-brombeer-waffel-000000000734384008",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/8162034d-6bb8-4cc2-a778-c42ce7483ab4/Milchreis%20limitiert%20200%20g%20BrombeerWaffel",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "OLD AMSTERDAM Käsescheiben, Original 205 g",
+      "price": 3.49,
+      "oldPrice": null,
+      "size": "205 g",
+      "baseText": "17,02 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/old-amsterdam-kaesescheiben-original-205-g-000000000779142001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/cfeb3601-46da-4153-a778-b881abf850a1/Ksescheiben%20Original%20205%20g",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "OLD AMSTERDAM Käsescheiben, Pikant & Cremig 225 g",
+      "price": 3.49,
+      "oldPrice": null,
+      "size": "225 g",
+      "baseText": "15,51 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/old-amsterdam-kaesescheiben-pikant-cremig-225-g-000000000779142002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/3bcfbd68-3f74-458b-af1e-02252e4a0af6/Ksescheiben%20Pikant%20%20Cremig%20225%20g",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "OLD AMSTERDAM Käsescheiben, Jung & Mild 245 g",
+      "price": 3.49,
+      "oldPrice": null,
+      "size": "245 g",
+      "baseText": "14,24 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/old-amsterdam-kaesescheiben-jung-mild-245-g-000000000779142003",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/cc7c0359-1be8-4c2f-b8bb-db333fdb1890/Ksescheiben%20Jung%20%20Mild%20245%20g",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "PAULANER Spezi 3,96 l",
+      "price": 7.99,
+      "oldPrice": null,
+      "size": "3,96 l",
+      "baseText": "2,02 €/1 l",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "+ 3,00 € Pfand EINWEG",
+      "source": "https://www.aldi-sued.de/produkt/paulaner-spezi-3-96-l-000000000784437001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/a4c1f619-2279-4978-8bed-5ef1371d8b72/Spezi%20396%20l",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "PAULANER Spezi 3,96 l, Zero",
+      "price": 7.99,
+      "oldPrice": null,
+      "size": "3,96 l",
+      "baseText": "2,02 €/1 l",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "+ 3,00 € Pfand EINWEG",
+      "source": "https://www.aldi-sued.de/produkt/paulaner-spezi-3-96-l-zero-000000000784437002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/c15a25e3-2a09-4fd4-ae9a-1e04445fa0d0/Spezi%20396%20l%20Zero",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "OBERBRÄU Helles Bier 330 ml",
+      "price": 0.69,
+      "oldPrice": null,
+      "size": "330 ml",
+      "baseText": "2,09 €/1 l",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "+ 0,25 € Pfand EINWEG",
+      "source": "https://www.aldi-sued.de/produkt/oberbraeu-helles-bier-330-ml-000000000790005001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/6d916ff1-b4db-4d9e-afa2-30de175fd781/Helles%20Bier%20330%20ml",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Rahmjoghurt 150 g, Stracciatella",
+      "price": 0.49,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "3,27 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-rahmjoghurt-150-g-stracciatella-000000000794200001",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/1e740513-b497-4b04-9326-5fb92fec0074/Rahmjoghurt%20150%20g%20Stracciatella",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Rahmjoghurt 150 g, Kirsche",
+      "price": 0.49,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "3,27 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-rahmjoghurt-150-g-kirsche-000000000794200002",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/364505c7-c19f-4b09-a7a5-feee6f35f320/Rahmjoghurt%20150%20g%20Kirsche",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Rahmjoghurt 150 g, Pfirsich-Maracuja",
+      "price": 0.49,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "3,27 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-rahmjoghurt-150-g-pfirsich-maracuja-000000000794200003",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/b20324ec-b89b-48a9-b34c-988ce5eabef6/Rahmjoghurt%20150%20g%20PfirsichMaracuja",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Rahmjoghurt 150 g, Walnuss",
+      "price": 0.49,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "3,27 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-rahmjoghurt-150-g-walnuss-000000000794200004",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/0913c4c2-9f23-4ad0-8980-96edde998ecf/Rahmjoghurt%20150%20g%20Walnuss",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Rahmjoghurt 150 g, Bircher-Müsli",
+      "price": 0.49,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "3,27 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-rahmjoghurt-150-g-bircher-muesli-000000000794200005",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ceb138ee-0834-4372-8bb9-f8d7416af942/Rahmjoghurt%20150%20g%20BircherMsli",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Rahmjoghurt 150 g, Apfelstrudel",
+      "price": 0.49,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "3,27 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-rahmjoghurt-150-g-apfelstrudel-000000000794200006",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/5e2fc5f0-c303-410b-9a4e-d860d0d00c3f/Rahmjoghurt%20150%20g%20Apfelstrudel",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Rahmjoghurt 150 g, Orangen-Tiramisu",
+      "price": 0.49,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "3,27 €/1 kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-rahmjoghurt-150-g-orangen-tiramisu-000000000794200007",
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/9ff6ae2e-9560-4b59-a68e-021e6fdc2c6f/Rahmjoghurt%20150%20g%20OrangenTiramisu",
+      "categories": [
+        "Milchprodukte"
+      ]
+    }
+  ],
+  "removeIds": []
+}
