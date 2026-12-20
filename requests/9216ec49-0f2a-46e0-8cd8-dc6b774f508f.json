@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "9216ec49-0f2a-46e0-8cd8-dc6b774f508f",
+  "store": "Lidl",
+  "slug": "lidl",
+  "scope": "store",
+  "reason": "Fehlendes Angebot",
+  "description": "Automatische Qualitätsprüfung: Angebotsabdeckung nicht bestätigt. Bitte offiziellen regionalen Prospekt vollständig abgleichen.",
+  "start": "2026-12-21",
+  "end": "2026-12-26",
+  "createdAt": "2026-12-20T18:02:27.564207+01:00",
+  "product": null
+}
