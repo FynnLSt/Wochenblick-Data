@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "72371ff2-72da-45c4-a863-966b0c4623f2",
+  "store": "REWE",
+  "start": "2026-12-21",
+  "end": "2026-12-26",
+  "status": "completed",
+  "checkedAt": "2026-12-20T17:10:53.328Z",
+  "message": "Geprüft wurden elf öffentlich abrufbare Angebotskarten der Woche 52 für REWE Kaiserstraße 22. Das Marktprofil nennt den 26.12. als Ende des beworbenen Zeitraums. Öffentlich ausgewiesenes Bonus-Guthaben steht jeweils separat und wurde vom Kassenpreis nicht abgezogen. Weitere Angebotskarten wurden in der abrufbaren Seitenansicht nicht geladen. Ein Einzelabgleich mit dem lokalen Importbestand war mangels Positionsliste nicht möglich. 11 Positionen erfasst, davon 11 mit direkter HTTPS-Bild-URL.",
+  "offers": [
+    {
+      "store": "REWE",
+      "name": "Coca-Cola, Fanta, Sprite oder Mezzo Mix",
+      "price": 9.99,
+      "oldPrice": 16.99,
+      "size": "12 x 1-l-Fl.-Kasten",
+      "baseText": "1 l = 0,83 €",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "versch. Sorten, teilw. koffeinhaltig. zzgl. 3,30 € Pfand. Niedrigster Preis der letzten 30 Tage: 11,99 €. Sorten individuell kombinierbar.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/8002614/55400971-11_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Kinder Bueno",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "10 x 21,5-g-Pckg.",
+      "baseText": "1 kg = 13,91 €",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/3296045/28031496-24_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Géramont Weichkäse",
+      "price": 2.29,
+      "oldPrice": null,
+      "size": "200-g-Pckg.",
+      "baseText": "1 kg = 11,45 €",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/4529243/40573458-16_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Storck Knoppers oder Knoppers Nussriegel",
+      "price": 1.49,
+      "oldPrice": 2.49,
+      "size": "8 x 25 / 5 x 40-g-Pckg.",
+      "baseText": "1 kg = 7,45 €",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "Niedrigster Preis der letzten 30 Tage: 1,69 €",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/8633070/3875200-76_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Grünländer Käsescheiben",
+      "price": 1.49,
+      "oldPrice": 2.69,
+      "size": "140-g-Pckg.",
+      "baseText": "1 kg = 10,64 €",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "versch. Sorten. Niedrigster Preis der letzten 30 Tage: 1,49 €. Zusätzlich 0,10 € REWE Bonus-Guthaben. Der Preis ist der Kassenpreis.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/7835341/58062596-13_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Mutti Polpa",
+      "price": 1.11,
+      "oldPrice": null,
+      "size": "400-g-Dose",
+      "baseText": "1 kg = 2,78 €",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "feinstes Tomaten­frucht­fleisch. Zusätzlich 0,10 € REWE Bonus-Guthaben. Der Preis ist der Kassenpreis.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/0576643/21494397-55_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Exquisa Der Sahnige",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "200-g-Pckg.",
+      "baseText": "1 kg = 4,95 €",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/4528638/12013930-61_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Melitta Auslese Kaffee",
+      "price": 4.99,
+      "oldPrice": 8.49,
+      "size": "500-g-Pckg.",
+      "baseText": "1 kg = 9,98 €",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "versch. Sorten, gemahlener Bohnenkaffee. Niedrigster Preis der letzten 30 Tage: 5,49 €. Zusätzlich 0,50 € REWE Bonus-Guthaben. Der Preis ist der Kassenpreis.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/0167266/21439610-64_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Mars Snickers oder Twix",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "5 x 50-g-Riegel-Pckg.",
+      "baseText": "1 kg = 7,96 €",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "Zusätzlich 0,20 € REWE Bonus-Guthaben. Der Preis ist der Kassenpreis.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/9050871/43186642-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "Melitta Bella Crema",
+      "price": 11.99,
+      "oldPrice": null,
+      "size": "1000-g-Btl.",
+      "baseText": "",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "versch. Sorten, ganze Bohnen. Zusätzlich 1,00 € REWE Bonus-Guthaben. Der Preis ist der Kassenpreis.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/9571094/2470620-51_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "REWE",
+      "name": "REWE Beste Wahl Barbarieentenbrust",
+      "price": 6.49,
+      "oldPrice": null,
+      "size": "400-g-Pckg.",
+      "baseText": "1 kg = 16,23 €",
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "app": false,
+      "description": "tiefgefroren",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "image": "https://img.rewe-static.de/Rewe52_2026/7073649/27357203-25_digital-image.png?impolicy=s-offers&imwidth=200",
+      "categories": [
+        "Fleisch & Wurst",
+        "Tiefkühlprodukte"
+      ]
+    }
+  ],
+  "removeIds": []
+}
