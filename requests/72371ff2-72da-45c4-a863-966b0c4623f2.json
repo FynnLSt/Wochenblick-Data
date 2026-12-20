@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "72371ff2-72da-45c4-a863-966b0c4623f2",
+  "store": "REWE",
+  "slug": "rewe",
+  "scope": "store",
+  "reason": "Fehlendes Angebot",
+  "description": "Automatische Qualitätsprüfung: Angebotsabdeckung nicht bestätigt. Bitte offiziellen regionalen Prospekt vollständig abgleichen.",
+  "start": "2026-12-21",
+  "end": "2026-12-26",
+  "createdAt": "2026-12-20T18:02:35.144340+01:00",
+  "product": null
+}
