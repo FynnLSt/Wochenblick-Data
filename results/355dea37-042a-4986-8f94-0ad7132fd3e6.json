@@ -1,0 +1,872 @@
+{
+  "schemaVersion": 1,
+  "id": "355dea37-042a-4986-8f94-0ad7132fd3e6",
+  "store": "Kaufland",
+  "start": "2026-12-21",
+  "end": "2026-12-26",
+  "status": "completed",
+  "checkedAt": "2026-12-20T17:10:53.329Z",
+  "message": "Geprüft wurden die datierten Knüller der Filiale Kaufland Nürnberg-Eberhardshof für 21.–24.12.2026. Öffentliche Card-XTRA-Preise und Mehrkaufbedingungen sind enthalten. Die Abdeckung umfasst die Filialübersicht der Knüller. Ein Einzelabgleich mit dem lokalen Importbestand war mangels Positionsliste nicht möglich. 50 Positionen erfasst, davon 50 mit direkter HTTPS-Bild-URL.",
+  "offers": [
+    {
+      "store": "Kaufland",
+      "name": "K-PURLAND Schweinefilet",
+      "price": 7.77,
+      "oldPrice": null,
+      "size": "kg",
+      "baseText": "",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20850488-P-2282290000000",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Span./belg. Rispentomaten, lose",
+      "price": 1.99,
+      "oldPrice": 2.49,
+      "size": "kg",
+      "baseText": "",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00398818FRe-2",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Span. Eisbergsalat",
+      "price": 0.79,
+      "oldPrice": 1.29,
+      "size": "Stück",
+      "baseText": "",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00398628a",
+      "categories": [
+        "Gemüse"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "HERTA Finesse Aufschnitt",
+      "price": 1.19,
+      "oldPrice": 2.59,
+      "size": "100-g-Packg.",
+      "baseText": "(1 kg = 11,90)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4000582189892_DE_P-1",
+      "categories": [
+        "Fleisch & Wurst"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "HENGLEIN Gnocchi",
+      "price": 1.89,
+      "oldPrice": 2.99,
+      "size": "500 - 600-g-Packg.",
+      "baseText": "(1 kg = 3,15 - 3,78)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4001163154858_DE_P",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "INNOCENT Mischsaft oder Plus",
+      "price": 2.69,
+      "oldPrice": null,
+      "size": "750 - 900-ml-Fl.",
+      "baseText": "(1 l = 2,99 - 3,59)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01431067",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "YOUCOOK Fertiggericht",
+      "price": 9,
+      "oldPrice": null,
+      "size": "3 × 350 - 420-g-Packg.",
+      "baseText": "(1 kg = 7,15 - 8,58)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "Nur beim Kauf von drei Packungen, je 3,00 €.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4260334165158_DE_P-1",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "LANGNESE Cremissimo",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "750 - 900-ml-Packg.",
+      "baseText": "(1 l = 1,66 - 1,99)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8711327630895_DE_P",
+      "categories": [
+        "Süße Snacks",
+        "Tiefkühlprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "DOVGAN Taschki Teigtaschen",
+      "price": 1.99,
+      "oldPrice": 3.99,
+      "size": "400 - 500-g-Packg.",
+      "baseText": "(1 kg = 3,98 - 4,98)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 2,49 € (1 kg = 4.98 - 6.23).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4032549002425_DE_P-1",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Ungar. Hafermastgans",
+      "price": 7.77,
+      "oldPrice": null,
+      "size": "kg",
+      "baseText": "7,77 €/kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "(entspr. z. B. für ein 3,6-kg-Stück 27.98)",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01091481",
+      "categories": [
+        "Fleisch & Wurst",
+        "Tiefkühlprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "Poln. Hafermastgans",
+      "price": 7.77,
+      "oldPrice": null,
+      "size": "kg",
+      "baseText": "7,77 €/kg",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "(entspr. z. B. für ein 3,6-kg-Stück 27.98)",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2050007093251_DE_P-1",
+      "categories": [
+        "Fleisch & Wurst",
+        "Tiefkühlprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "COPPENRATH & WIESE Unsere Goldstücke",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "6 - 9 St. = 300 - 540-g-Beutel",
+      "baseText": "(1 kg = 2,39 - 4,30)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 1,49 € (1 kg = 2.76 - 4.97).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00873653",
+      "categories": [
+        "Brot & Backwaren",
+        "Tiefkühlprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "COPPENRATH & WIESE Cafeteria fein & sahnig",
+      "price": 3.49,
+      "oldPrice": null,
+      "size": "450 - 600-g-Packg.",
+      "baseText": "(1 kg = 5,82 - 7,76)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 3,79 € (1 kg = 6.32 - 8.43).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4008577020373_DE_P",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks",
+        "Tiefkühlprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "DANONE Activia",
+      "price": 1.49,
+      "oldPrice": 2.79,
+      "size": "4 x 115-g-Becher",
+      "baseText": "(1 kg = 3,24)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4009700068934_DE_P-1",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "MÜLLER Froop",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "150-g-Becher",
+      "baseText": "(1 kg = 2,60)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/40255514_DE_P-1",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "KINDER Choco fresh oder Paradiso",
+      "price": 1.59,
+      "oldPrice": null,
+      "size": "4 - 5 St. = 102,5 - 116-g-Packg.",
+      "baseText": "(1 kg = 13,71 - 15,52)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 1,79 € (1 kg = 15.44 - 17.47).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00493817",
+      "categories": [
+        "Milchprodukte",
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "DR. OETKER Paula",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "4 - 8 St. = 400 - 500-g-Packg.",
+      "baseText": "(1 kg = 2,98 - 3,73)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00422402",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "EHRMANN High Protein Dessert oder Drink",
+      "price": 1.29,
+      "oldPrice": null,
+      "size": "200-g-Becher oder 330-ml-Fl.",
+      "baseText": "(1 kg = 6,45)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01394478",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "MÜLLER Kefir oder Ayran",
+      "price": 0.88,
+      "oldPrice": null,
+      "size": "500-g-Fl.",
+      "baseText": "(1 kg = 1,76)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4025500287955_DE_P",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-CLASSIC Schlagsahne",
+      "price": 0.69,
+      "oldPrice": null,
+      "size": "200-g-Becher",
+      "baseText": "(1 kg = 3,45)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01080780_P_1644816",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "MILRAM Schmand, 24 % Fett",
+      "price": 1.11,
+      "oldPrice": 1.49,
+      "size": "250-g-Becher",
+      "baseText": "(1 kg = 4,44)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01103087",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "WEIHENSTEPHAN Butter oder Die Streichzarte",
+      "price": 0.85,
+      "oldPrice": 2.99,
+      "size": "250-g-Packg.",
+      "baseText": "(1 kg = 3,40)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00650002",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "WEIHENSTEPHAN Haltbare Milch",
+      "price": 0.88,
+      "oldPrice": 1.59,
+      "size": "1-l-Packg.",
+      "baseText": "",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 0,99 €.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4008452027602_DE_P-1",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "FOL EPI Franz. Schnittkäse",
+      "price": 1.39,
+      "oldPrice": 2.69,
+      "size": "100 - 150-g-Packg.",
+      "baseText": "(1 kg = 9,27 - 13,90)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 1,49 € (1 kg = 9.94 - 14.90).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00509693",
+      "categories": [
+        "Milchprodukte"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "SAUPIQUET Thunfisch-Salat",
+      "price": 1.99,
+      "oldPrice": 2.99,
+      "size": "160-g-Dose",
+      "baseText": "(1 kg = 12,44)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 2,29 € (1 kg = 14.32).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3165950580860_DE_P",
+      "categories": [
+        "Fisch & Meeresfrüchte",
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "MAGGI Ravioli",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "800-g-Dose",
+      "baseText": "(1 kg = 2,49)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01112226",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "MAGGI Guten Appetit! Suppe",
+      "price": 0.69,
+      "oldPrice": null,
+      "size": "Beutel",
+      "baseText": "(1 l = 0,69 - 1,38)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/03812468",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "MAGGI Fix, Airfryer oder Würzpaste",
+      "price": 0.49,
+      "oldPrice": null,
+      "size": "26 - 85-g-Beutel",
+      "baseText": "(1 kg = 5,77 - 18,85)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/7613287054333_DE_P-1",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "MAGGI Soße",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "Packg.",
+      "baseText": "(1 l = 1,32 - 1,98)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4005500331506_DE_P-1",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "BARILLA Pasta-Sauce",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "400-g-Glas",
+      "baseText": "(1 kg = 4,48)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 1,99 € (1 kg = 4.98).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8076809521543_DE_P-1",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "BARILLA Pesto",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "190 - 200-g-Glas",
+      "baseText": "(1 kg = 8,45 - 8,90)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 1,99 € (1 kg = 9.95 - 10.48).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8076809513746_DE_P-1",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "THOMY Reines Sonnenblumenöl",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "750-ml-Fl.",
+      "baseText": "(1 l = 2,66)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 2,49 € (1 l = 3.32).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4005500087151_DE_P-1",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "BARILLA Collezione oder Al Bronzo Pasta",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "250 - 500-g-Packg.",
+      "baseText": "(1 kg = 2,98 - 5,96)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/04100669",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "MELITTA Kaffee",
+      "price": 4.99,
+      "oldPrice": 8.49,
+      "size": "500-g-Packg.",
+      "baseText": "(1 kg = 9,98)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4002720002261_DE_P-1",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "JACOBS Barista Kaffee Crema",
+      "price": 11.99,
+      "oldPrice": 19.99,
+      "size": "1-kg-Packg.",
+      "baseText": "",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01156716",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "JACOBS Gold",
+      "price": 5.99,
+      "oldPrice": 10.99,
+      "size": "200-g-Glas",
+      "baseText": "(1 kg = 29,95)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA.",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02424810",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "JACOBS Kaffeekapseln",
+      "price": 3.69,
+      "oldPrice": null,
+      "size": "20 St. = 104-g-Packg.",
+      "baseText": "(1 kg = 35,49)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01127179",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "TEEKANNE Internationaler Teegenuss",
+      "price": 1.49,
+      "oldPrice": 2.49,
+      "size": "20 Btl. = 36 - 55-g-Packg.",
+      "baseText": "(1 kg = 27,10 - 41,39)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 1,69 € (1 kg = 30.73 - 46.95).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02410584",
+      "categories": [
+        "Getränke"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "PRINGLES Chips",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "160 - 185-g-Dose",
+      "baseText": "(1 kg = 7,52 - 8,69)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5053990167845_DE_P-1",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "POM-BÄR Kartoffelsnacks",
+      "price": 0.88,
+      "oldPrice": null,
+      "size": "75-g-Beutel",
+      "baseText": "(1 kg = 11,74)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02837086",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "TUC Cracker",
+      "price": 0.88,
+      "oldPrice": 1.49,
+      "size": "100-g-Packg.",
+      "baseText": "(1 kg = 8,80)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5410041001204_DE_P",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "K-CLASSIC Cashewkerne versch. Sorten",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "150-g-Dose",
+      "baseText": "(1 kg = 11,27)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/DE02804508-P-4003786830010",
+      "categories": [
+        "Salzige Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "RITTER SPORT Schokolade Bunte Vielfalt",
+      "price": 0.88,
+      "oldPrice": 1.99,
+      "size": "100-g-Tafel",
+      "baseText": "(1 kg = 8,80)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4000417601810_DE_P-1",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "RAFFAELLO Kokos-Mandel-Konfekt",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "230-g-Packg.",
+      "baseText": "(1 kg = 13,00)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 3,33 € (1 kg = 14.48).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02700346",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "LINDT Pralinés",
+      "price": 6.99,
+      "oldPrice": null,
+      "size": "200-g-Packg.",
+      "baseText": "(1 kg = 34,95)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4000539147821_DE_P-1",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "FERRERO Küsschen",
+      "price": 2.99,
+      "oldPrice": 3.99,
+      "size": "20 St. = 172 - 178-g-Packg.",
+      "baseText": "(1 kg = 16,80 - 17,39)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02726891",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "MERCI Petits",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "125-g-Beutel",
+      "baseText": "(1 kg = 14,32)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": false,
+      "description": "",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02509594",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "DUPLO Waffel-Schokoriegel",
+      "price": 2.49,
+      "oldPrice": null,
+      "size": "10 St. = 182-g-Packg.",
+      "baseText": "(1 kg = 13,69)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 2,69 € (1 kg = 14.78).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02500924",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "KINDER Riegel",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "10 St. = 210-g-Packg.",
+      "baseText": "(1 kg = 9,48)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 2,69 € (1 kg = 12.81).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4008400221021_DE_P",
+      "categories": [
+        "Süße Snacks"
+      ]
+    },
+    {
+      "store": "Kaufland",
+      "name": "SNICKERS, MARS, BOUNTY, MILKY WAY oder TWIX Minis",
+      "price": 2.79,
+      "oldPrice": 3.99,
+      "size": "7 - 14 St. = 227-g-Packg.",
+      "baseText": "(1 kg = 12,30)",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "app": true,
+      "description": "Mit Kaufland Card XTRA. Ohne Karte 2,99 € (1 kg = 13.18).",
+      "source": "https://filiale.kaufland.de/service/filiale/nuernberg-eberhardshof-7710.html",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20796798",
+      "categories": [
+        "Süße Snacks"
+      ]
+    }
+  ],
+  "removeIds": []
+}
