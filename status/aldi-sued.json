@@ -2,14 +2,15 @@
   "schemaVersion": 1,
   "store": "ALDI Süd",
   "ok": true,
-  "count": 78,
-  "updatedAt": "2026-12-20T18:02:15.009207+01:00",
+  "count": 223,
+  "updatedAt": "2026-12-21T18:04:47.071960+01:00",
   "methods": [
     "structured/browser",
+    "pdf-text/OCR",
     "pdf-text/OCR",
     "pdf-text/OCR"
   ],
   "coverage": "partial",
-  "structuredCount": 122,
-  "pdfCount": 78
+  "structuredCount": 138,
+  "pdfCount": 85
 }
