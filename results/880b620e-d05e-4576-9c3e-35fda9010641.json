@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "880b620e-d05e-4576-9c3e-35fda9010641",
+  "store": "REWE",
+  "status": "completed",
+  "start": "2026-12-28",
+  "end": "2027-01-02",
+  "checkedAt": "2026-12-27T17:10:19.324Z",
+  "message": "Geprüft wurden die zehn Produktkarten mit ausgewiesener Aktionswoche 2026/53, die auf der offiziellen Angebotsseite des Marktes Kaiserstraße 22 vollständig abrufbar waren. Das auf der Seite genannte Wochenfenster endet am 03.01.; das Ergebnis deckt den gemeldeten Zeitraum bis 02.01. ab. Öffentlich beworbenes REWE Bonus-Guthaben steht in der Beschreibung. Der ausgewiesene Kassenpreis wurde übernommen. Ein Abgleich mit den bereits lokal importierten Einzelpositionen war mangels Positionsliste nicht möglich. 10 Angebote erfasst, davon 10 mit direkter HTTPS-Bild-URL.",
+  "offers": [
+    {
+      "store": "REWE",
+      "name": "Kinder Maxi King",
+      "price": 1.39,
+      "oldPrice": 1.99,
+      "size": "3 x 35-g-Pckg.",
+      "baseText": "1 kg = 13,24 €",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "je 3 x 35-g-Pckg. Niedrigster Preis der letzten 30 Tage: 1,49 €",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Milchprodukte",
+        "Süße Snacks"
+      ],
+      "image": "https://img.rewe-static.de/Rewe53_2026/6443931/2469280-89_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Red Bull Energy Drink",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "0,25-l-Dose",
+      "baseText": "1 l = 3,96 €",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "versch. Sorten, koffeinhaltig, je 0,25-l-Dose, zzgl. 0,25 € Pfand",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://img.rewe-static.de/Rewe53_2026/2201429/3209700-68_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Nutella",
+      "price": 2.99,
+      "oldPrice": null,
+      "size": "500-g-Glas",
+      "baseText": "1 kg = 5,98 €",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "je 500-g-Glas Öffentlich beworbenes REWE Bonus-Guthaben: 0,30 €.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel",
+        "Süße Snacks"
+      ],
+      "image": "https://img.rewe-static.de/Rewe53_2026/0910968/18671530-64_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Mars Celebrations",
+      "price": 2.79,
+      "oldPrice": null,
+      "size": "173-g-Pckg.",
+      "baseText": "1 kg = 16,13 €",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "je 173-g-Pckg. Öffentlich beworbenes REWE Bonus-Guthaben: 0,20 €.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://img.rewe-static.de/Rewe53_2026/9416605/56347931-16_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Ben & Jerry’s Ice Cream",
+      "price": 3.29,
+      "oldPrice": 6.99,
+      "size": "465-ml-Becher",
+      "baseText": "1 l = 7,08 €",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Half Baked, je 465-ml-Becher Niedrigster Preis der letzten 30 Tage: 3,79 €",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Süße Snacks"
+      ],
+      "image": "https://img.rewe-static.de/Rewe53_2026/8023768/30597573-42_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Delverde Pasta",
+      "price": 0.75,
+      "oldPrice": 1.89,
+      "size": "500-g-Pckg.",
+      "baseText": "1 kg = 1,50 €",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "versch. Ausformungen, je 500-g-Pckg. Öffentlich beworbenes REWE Bonus-Guthaben: 0,10 €. Niedrigster Preis der letzten 30 Tage: 1,89 €",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://img.rewe-static.de/Rewe53_2026/8925470/33309163-52_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Happy Day Saft oder Nektar",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "1-l-Pckg.",
+      "baseText": "",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "versch. Sorten, aus Konzentrat, je 1-l-Pckg. Öffentlich beworbenes REWE Bonus-Guthaben: 0,10 €.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://img.rewe-static.de/Rewe53_2026/0153046/988890-369_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Bergader Bergbauern Käse mild-nussig oder Protein Käse mild",
+      "price": 1.59,
+      "oldPrice": 2.69,
+      "size": "150-g-Pckg.",
+      "baseText": "1 kg = 10,60 €",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "je 150-g-Pckg. Öffentlich beworbenes REWE Bonus-Guthaben: 0,10 €. Niedrigster Preis der letzten 30 Tage: 1,69 €",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://img.rewe-static.de/Rewe53_2026/7238790/27521609-26_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Lorenz Erdnuß Locken",
+      "price": 0.99,
+      "oldPrice": 2.29,
+      "size": "175-g-Btl.",
+      "baseText": "1 kg = 5,66 €",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Classic, je 175-g-Btl. Niedrigster Preis der letzten 30 Tage: 1,11 €",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://img.rewe-static.de/Rewe53_2026/7693332/39133906-26_digital-image.png?impolicy=s-offers&imwidth=200"
+    },
+    {
+      "store": "REWE",
+      "name": "Storck Toffifee",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "125-g-Pckg.",
+      "baseText": "1 kg = 7,92 €",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "versch. Sorten, je 125-g-Pckg.",
+      "source": "https://www.rewe.de/angebote/fuerth/440838/rewe-kaiserstr-22/",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://img.rewe-static.de/Rewe53_2026/0205605/41299371-27_digital-image.png?impolicy=s-offers&imwidth=200"
+    }
+  ],
+  "removeIds": []
+}
