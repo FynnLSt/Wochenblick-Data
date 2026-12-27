@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "0a081f6d-6cd4-4312-b753-8e95b20eaa94",
+  "store": "Kaufland",
+  "slug": "kaufland",
+  "scope": "store",
+  "reason": "Fehlendes Angebot",
+  "description": "Automatische Qualitätsprüfung: Angebotsabdeckung nicht bestätigt. Bitte offiziellen regionalen Prospekt vollständig abgleichen.",
+  "start": "2026-12-28",
+  "end": "2027-01-02",
+  "createdAt": "2026-12-27T18:01:47.580894+01:00",
+  "product": null
+}
