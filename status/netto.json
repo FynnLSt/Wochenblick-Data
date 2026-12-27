@@ -2,14 +2,13 @@
   "schemaVersion": 1,
   "store": "Netto",
   "ok": true,
-  "count": 67,
-  "updatedAt": "2026-12-26T18:22:50.029767+01:00",
+  "count": 62,
+  "updatedAt": "2026-12-27T18:00:47.548876+01:00",
   "methods": [
     "structured/browser",
-    "pdf-text/OCR",
     "pdf-text/OCR"
   ],
   "coverage": "partial",
-  "structuredCount": 40,
-  "pdfCount": 58
+  "structuredCount": 37,
+  "pdfCount": 25
 }
