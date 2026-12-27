@@ -1,0 +1,1265 @@
+{
+  "schemaVersion": 1,
+  "id": "6821351e-0799-4c60-9cd6-c6c3d36aae47",
+  "store": "ALDI Süd",
+  "status": "completed",
+  "start": "2026-12-28",
+  "end": "2027-01-02",
+  "checkedAt": "2026-12-27T17:10:30.005Z",
+  "message": "Geprüft wurden die angebotenen Lebensmittelkarten der Montagsübersicht und der verlinkten Themenansichten auf der offiziellen ALDI-SÜD-Website. Die Gültigkeit für 28.12.–02.01. ist im offiziellen Wochenprospekt ausgewiesen. Die Dienstagsübersicht enthielt keine Lebensmittelkarten. Die Prüfung deckt die ausgewerteten Produktkarten ab. Ein Abgleich mit den bereits lokal importierten Einzelpositionen war mangels Positionsliste nicht möglich. 73 Angebote erfasst, davon 73 mit direkter HTTPS-Bild-URL.",
+  "offers": [
+    {
+      "store": "ALDI Süd",
+      "name": "ORIGINAL WAGNER Piccolinis Salami 1,2 kg",
+      "price": 7.29,
+      "oldPrice": null,
+      "size": "1,2 kg",
+      "baseText": "6,08 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Tiefgekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/original-wagner-piccolinis-salami-1-2-kg-000000000000100699",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/e4d0efae-0567-421c-b463-1ac94d83105f/Piccolinis%20Salami%2012%20kg"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LINIE AQUAVIT Linie Aquavit 0,7 l",
+      "price": 12.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "18,56 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/linie-aquavit-linie-aquavit-0-7-l-000000000000182518",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/c1545691-03b7-4e7e-b84f-eac09b124e07/Linie%20Aquavit%2007%20l"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ASBACH Asbach Uralt 0,7 l",
+      "price": 9.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "14,27 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/asbach-asbach-uralt-0-7-l-000000000000183207",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/b40a4849-ab48-473f-99eb-00852bb9373e/Asbach%20Uralt%2007%20l"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MEINE METZGEREI Pulled Pork 550 g",
+      "price": 4.99,
+      "oldPrice": null,
+      "size": "550 g",
+      "baseText": "9,07 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/meine-metzgerei-pulled-pork-550-g-000000000000211341",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/dfa35e14-2037-4d3d-a614-d596ed076992/Pulled%20Pork%20550%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "CUCINA Salame Milano 150 g",
+      "price": 1.79,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "11,93 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/cucina-salame-milano-150-g-000000000000262193",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/71ac7e89-fb7b-43d9-80de-e71e039e7618/Salame%20Milano%20150%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MEINE METZGEREI Rinder Entrecôte-Braten ca. 1 kg",
+      "price": 17.99,
+      "oldPrice": null,
+      "size": "circa 1 kg/Stück",
+      "baseText": "17,99 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/meine-metzgerei-rinder-entrecote-braten-ca-1-kg-000000000000331965",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/47d86344-9158-4deb-8e61-462fdf1ceb5b/Rinder%20EntrecteBraten%20ca.%201%20kg"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ZOTT Monte Mega 400 g",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "3,73 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/zott-monte-mega-400-g-000000000000510287",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/e933cbc8-d15b-4ad8-aa24-11c20669c05c/Monte%20Mega%20400%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Passoa Passionsfruchtlikör 0,7 l",
+      "price": 9.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "14,27 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/no-brand-passoa-passionsfruchtlikoer-0-7-l-000000000000581589",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/32f24269-5c2c-4b2b-8384-fbd49885c087/Passoa%20Passionsfruchtlikr%2007%20l"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "· FAIR&GUT · Rinder-Hackfleisch XXL 1 kg",
+      "price": 8.99,
+      "oldPrice": null,
+      "size": "1 kg",
+      "baseText": "8,99 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/-fair-gut-rinder-hackfleisch-xxl-1-kg-000000000000596433",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ddb232b5-5c5f-42ee-94a6-16032498c4a7/RinderHackfleisch%20XXL%201%20kg"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LANDLIEBE Landkäse Sanft-Aromatisch 150 g",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "9,27 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/landliebe-landkaese-sanft-aromatisch-150-g-000000000000614056",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/d5bba759-1ff4-4b16-b848-9972506ca1a4/Landkse%20SanftAromatisch%20150%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LANDLIEBE Landkäse Sahnig-Mild 150 g",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "9,27 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/landliebe-landkaese-sahnig-mild-150-g-000000000000614203",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/6cd712a9-ecdd-44ce-98e3-60dcd9bc7aae/Landkse%20SahnigMild%20150%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Koskenkorva Vodka 0,7 l",
+      "price": 11.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "17,13 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/no-brand-koskenkorva-vodka-0-7-l-000000000000643914",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/fff53581-ef6f-4092-8265-2c12e2ff0f9e/Koskenkorva%20Vodka%2007%20l"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ASBACH Asbach Cola 330 ml",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "330 ml",
+      "baseText": "6,03 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Zzgl. 0,25 € Pfand.",
+      "source": "https://www.aldi-sued.de/produkt/asbach-asbach-cola-330-ml-000000000000758237",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/5d2e7163-a771-4755-800c-b49c894ecdb8/Asbach%20Cola%20330%20ml"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LE RUSTIQUE Raclette-Käse 400 g",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "9,98 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/le-rustique-raclette-kaese-400-g-000000000000780606",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/fc8c7dff-c260-4a40-9340-249783a47b04/RacletteKse%20400%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Mallorange Orangenlikör 500 ml",
+      "price": 8.99,
+      "oldPrice": null,
+      "size": "500 ml",
+      "baseText": "17,98 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/no-brand-mallorange-orangenlikoer-500-ml-000000000000790283",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/66ce03af-e826-43be-8e5d-9e0311c79f22/Mallorange%20Orangenlikr%20500%20ml"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "XUXU Xoxo 250 ml",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "250 ml",
+      "baseText": "7,96 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Zzgl. 0,25 € Pfand.",
+      "source": "https://www.aldi-sued.de/produkt/xuxu-xoxo-250-ml-000000000000790324",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/3df8bdbc-7aa8-48e3-a14f-37a7aabccf78/Xoxo%20250%20ml"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "Butter Genuss 250 g",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "3,96 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/no-brand-butter-genuss-250-g-000000000000801076",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/16cc4530-7de9-46f0-909e-c74548ed5aca/Butter%20Genuss%20250%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "BRESSO Feine Häppchen 100 g",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "19,90 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/bresso-feine-haeppchen-100-g-000000000000803386",
+      "categories": [
+        "Milchprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/8e487e5d-e04a-492d-baab-3043d910ef68/Feine%20Hppchen%20100%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "JIM BEAM Jim Beam 0,7 l, Honey",
+      "price": 10.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "15,70 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/jim-beam-jim-beam-0-7-l-honey-000000000183183001",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/221bf2e8-d816-4617-b169-bfba90c473b6/Jim%20Beam%2007%20l%20Honey"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "JIM BEAM Jim Beam 0,7 l, White",
+      "price": 10.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "15,70 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/jim-beam-jim-beam-0-7-l-white-000000000183183004",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/acd0b117-a584-49a7-ba30-78eadcf8cfec/Jim%20Beam%2007%20l%20White"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "JIM BEAM Jim Beam 0,7 l, Black Cherry",
+      "price": 10.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "15,70 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/jim-beam-jim-beam-0-7-l-black-cherry-000000000183183007",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/3094f623-720d-40de-b667-4337f059ef33/Jim%20Beam%2007%20l%20Black%20Cherry"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "JIM BEAM Jim Beam 0,7 l, Pineapple",
+      "price": 10.99,
+      "oldPrice": null,
+      "size": "700 ml",
+      "baseText": "15,70 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/jim-beam-jim-beam-0-7-l-pineapple-000000000183183008",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7ce282f2-b355-400f-89ad-ff3629c19558/Jim%20Beam%2007%20l%20Pineapple"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LE GUSTO Mini-Brötchen 250 g, Natur",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "5,56 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/le-gusto-mini-broetchen-250-g-natur-000000000187146001",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/144776f8-19ca-4214-a3ad-649b7c81111f/MiniBrtchen%20250%20g%20Natur"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LE GUSTO Mini-Brötchen 250 g, Käse",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "5,56 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/le-gusto-mini-broetchen-250-g-kaese-000000000187146002",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/d8808fa5-9c7d-4fd9-b575-a431c44def42/MiniBrtchen%20250%20g%20Kse"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LE GUSTO Mini-Brötchen 250 g, Röstzwiebel",
+      "price": 1.39,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "5,56 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/le-gusto-mini-broetchen-250-g-roestzwiebel-000000000187146003",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/adfb48dd-5a8f-4a46-859f-d75150fb1c5e/MiniBrtchen%20250%20g%20Rstzwiebel"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LORENZ Saltletts, Pausen Cracker 100 g",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "100 g",
+      "baseText": "14,90 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/lorenz-saltletts-pausen-cracker-100-g-000000000266377001",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/27da9bb3-cbba-48e9-9d89-bccd16d35743/Saltletts%20Pausen%20Cracker%20100%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LORENZ Saltletts, Laugen Cracker 150 g",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "9,93 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/lorenz-saltletts-laugen-cracker-150-g-000000000266377004",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ed5c4bb3-4bf3-403d-92c8-880ef456eb28/Saltletts%20Laugen%20Cracker%20150%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LORENZ Saltletts, Honey Mustard 130 g",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "130 g",
+      "baseText": "11,46 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/lorenz-saltletts-honey-mustard-130-g-000000000266377013",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/d8021ac3-de2a-40ca-8d20-9df988659c5d/Saltletts%20Honey%20Mustard%20130%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LORENZ Saltletts, Jalapeño Cheese 130 g",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "130 g",
+      "baseText": "11,46 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/lorenz-saltletts-jalapeno-cheese-130-g-000000000266377014",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/21c5ec04-cb02-48df-afc5-05b5b6691d99/Saltletts%20Jalapeo%20Cheese%20130%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "LORENZ Saltletts, Sour Cream & Onion 130 g",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "130 g",
+      "baseText": "11,46 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/lorenz-saltletts-sour-cream-onion-130-g-000000000266377015",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/8f9f33b1-e105-47d4-bdc6-3ada391a86b0/Saltletts%20Sour%20Cream%20%20Onion%20130%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "JIM BEAM Jim Beam 330 ml, Cola",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "330 ml",
+      "baseText": "6,03 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/jim-beam-jim-beam-330-ml-cola-000000000268436001",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/16a4f0db-290d-4768-be58-9f13a00a4b48/Jim%20Beam%20330%20ml%20Cola"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "JIM BEAM Jim Beam 330 ml, Cola Zero",
+      "price": 1.99,
+      "oldPrice": null,
+      "size": "330 ml",
+      "baseText": "6,03 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Zzgl. 0,25 € Pfand.",
+      "source": "https://www.aldi-sued.de/produkt/jim-beam-jim-beam-330-ml-cola-zero-000000000268436002",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/c45c6470-5ba4-423f-8a07-535988dfafe8/Jim%20Beam%20330%20ml%20Cola%20Zero"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FUNNY FRISCH Snack-Spezialitäten 90 g, Jumpys Paprika",
+      "price": 0.95,
+      "oldPrice": null,
+      "size": "90 g",
+      "baseText": "10,56 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/funny-frisch-snack-spezialitaeten-90-g-jumpys-paprika-000000000592189006",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/77f57c50-42cd-49c4-8261-2bfdd8d02b18/SnackSpezialitten%2090%20g%20Jumpys%20Paprika"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FUNNY FRISCH Snack-Spezialitäten 120 g, Frit-Sticks Paprika",
+      "price": 0.95,
+      "oldPrice": null,
+      "size": "120 g",
+      "baseText": "7,92 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/funny-frisch-snack-spezialitaeten-120-g-frit-sticks-paprika-000000000592189007",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/4037108d-efd7-4fde-bbd0-c525f3989864/SnackSpezialitten%20120%20g%20FritSticks%20Paprika"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FUNNY FRISCH Snack-Spezialitäten 90 g, Hula Hoops Ringli Original",
+      "price": 0.95,
+      "oldPrice": null,
+      "size": "90 g",
+      "baseText": "10,56 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/funny-frisch-snack-spezialitaeten-90-g-hula-hoops-ringli-original-000000000592189012",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7c6a49e7-ce6b-427e-b06b-53568041faac/SnackSpezialitten%2090%20g%20Hula%20Hoops%20Ringli%20Original"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOLDEN SEAFOOD Garnelen Sortiment 400 g, Knoblauch-Kräuter",
+      "price": 4.99,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "12,48 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/golden-seafood-garnelen-sortiment-400-g-knoblauch-kraeuter-000000000581360001",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/e6cee9b8-e20f-4a98-a444-c3ea8f9f0b11/Garnelen%20Sortiment%20400%20g%20KnoblauchKruter"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "GOLDEN SEAFOOD Garnelen Sortiment 400 g, Knoblauch-Chili",
+      "price": 4.99,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "12,48 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/golden-seafood-garnelen-sortiment-400-g-knoblauch-chili-000000000581360002",
+      "categories": [
+        "Fisch & Meeresfrüchte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/3efcf7f9-0d74-4f88-a584-43673c6b11f4/Garnelen%20Sortiment%20400%20g%20KnoblauchChili"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FEINKOST POPP Brotaufstrich 250 g, Ei",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "7,56 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/feinkost-popp-brotaufstrich-250-g-ei-000000000202306001",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/6f88433d-4ff6-4273-bf4c-612f2a4e9384/Brotaufstrich%20250%20g%20Ei"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FEINKOST POPP Brotaufstrich 250 g, Seelachs",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "7,56 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/feinkost-popp-brotaufstrich-250-g-seelachs-000000000202306002",
+      "categories": [
+        "Fisch & Meeresfrüchte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/f0225e42-1174-4c78-bb98-3851140346f0/Brotaufstrich%20250%20g%20Seelachs"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FEINKOST POPP Brotaufstrich 250 g, Ei-Bacon",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "7,56 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/feinkost-popp-brotaufstrich-250-g-ei-bacon-000000000202306003",
+      "categories": [
+        "Fleisch & Wurst",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/e037815f-76c8-4837-b045-80c37862151a/Brotaufstrich%20250%20g%20EiBacon"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FEINKOST POPP Brotaufstrich 250 g, Fleischsalat",
+      "price": 1.89,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "7,56 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/feinkost-popp-brotaufstrich-250-g-fleischsalat-000000000202306005",
+      "categories": [
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/9e2b46b7-9752-4488-a4cd-8b722d87e564/Brotaufstrich%20250%20g%20Fleischsalat"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Froop 150 g, Erdbeere",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "2,60 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/mueller-froop-150-g-erdbeere-000000000203337001",
+      "categories": [
+        "Milchprodukte",
+        "Süße Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/89c8bccb-8d82-426a-9c5a-150d5192738f/Froop%20150%20g%20Erdbeere"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Froop 150 g, Himbeere",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "2,60 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/mueller-froop-150-g-himbeere-000000000203337002",
+      "categories": [
+        "Milchprodukte",
+        "Süße Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ee4fff66-e727-44e0-83af-1795d7ab00a1/Froop%20150%20g%20Himbeere"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Froop 150 g, Pfirsich-Maracuja",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "2,60 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/mueller-froop-150-g-pfirsich-maracuja-000000000203337003",
+      "categories": [
+        "Milchprodukte",
+        "Süße Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/640e3fed-00e6-4c5b-9d66-5ef242ac30db/Froop%20150%20g%20PfirsichMaracuja"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Froop 150 g, Zitrone",
+      "price": 0.39,
+      "oldPrice": null,
+      "size": "150 g",
+      "baseText": "2,60 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/mueller-froop-150-g-zitrone-000000000203337004",
+      "categories": [
+        "Milchprodukte",
+        "Süße Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/02b19930-25a8-4d02-bd6d-69a411a3192c/Froop%20150%20g%20Zitrone"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "BUKO Frischkäse 300 g, Gartenkräuter",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "4,97 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/buko-frischkaese-300-g-gartenkraeuter-000000000204490001",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/30072492-4cd2-4493-8001-6c4e8074886f/Frischkse%20300%20g%20Gartenkruter"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "BUKO Frischkäse 300 g, Sahnig",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "4,97 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/buko-frischkaese-300-g-sahnig-000000000204490002",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/46ee7be9-9636-469d-a152-9544757c9fd5/Frischkse%20300%20g%20Sahnig"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "BUKO Frischkäse 300 g, Leicht",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "4,97 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/buko-frischkaese-300-g-leicht-000000000204490003",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/4f3282ef-1d98-424f-b30a-514fa3bd3394/Frischkse%20300%20g%20Leicht"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "BUKO Frischkäse 300 g, Indian Curry",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "300 g",
+      "baseText": "4,97 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/buko-frischkaese-300-g-indian-curry-000000000204490004",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/11a2bd38-4b8a-4f6d-ba78-4d2c10048b07/Frischkse%20300%20g%20Indian%20Curry"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MEGGLE Baguette 160 g, Kräuterbutter",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "160 g",
+      "baseText": "6,19 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/meggle-baguette-160-g-kraeuterbutter-000000000212349001",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/94f87c3e-0748-4253-b9e5-8053848aeddd/Baguette%20160%20g%20Kruterbutter"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MEGGLE Baguette 160 g, Knoblauchbutter",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "160 g",
+      "baseText": "6,19 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/meggle-baguette-160-g-knoblauchbutter-000000000212349002",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7c96f44a-4c6e-46a8-8aff-af677c989990/Baguette%20160%20g%20Knoblauchbutter"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MÜLLER Kefir 500 g",
+      "price": 0.77,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "1,54 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt. Zzgl. 0,25 € Pfand.",
+      "source": "https://www.aldi-sued.de/produkt/mueller-kefir-500-g-000000000530678002",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/f76ddf10-37af-4252-a5f9-5f934d68e2fc/Kefir%20500%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Cremig & Quarkig 500 g, Pfirsich-Maracuja",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "3,38 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-cremig-quarkig-500-g-pfirsich-maracuja-000000000654888001",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7a4ae3c5-3fec-4c78-bf29-da14e643b7b1/Cremig%20%20Quarkig%20500%20g%20PfirsichMaracuja"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Cremig & Quarkig 500 g, Vanille",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "3,38 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-cremig-quarkig-500-g-vanille-000000000654888002",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/90bfc8bd-1655-40df-bcbb-f0d5c07446c1/Cremig%20%20Quarkig%20500%20g%20Vanille"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Cremig & Quarkig 500 g, Erdbeere",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "3,38 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-cremig-quarkig-500-g-erdbeere-000000000654906001",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/f2c83b11-b30b-4339-80ee-1524a582ae5a/Cremig%20%20Quarkig%20500%20g%20Erdbeere"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "WEIHENSTEPHAN Cremig & Quarkig 500 g, Himbeere",
+      "price": 1.69,
+      "oldPrice": null,
+      "size": "500 g",
+      "baseText": "3,38 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/weihenstephan-cremig-quarkig-500-g-himbeere-000000000654906002",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/638ec4ed-54a6-4084-b822-aa71284e5759/Cremig%20%20Quarkig%20500%20g%20Himbeere"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "ZOTT Monte Mega 400 g, White",
+      "price": 1.49,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "3,73 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/zott-monte-mega-400-g-white-000000000672907002",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/82d82c04-547c-4dac-af38-d7929cf09922/Monte%20Mega%20400%20g%20White"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MEGGLE Baguette 160 g, Chili-Cheese",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "160 g",
+      "baseText": "6,19 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/meggle-baguette-160-g-chili-cheese-000000000691332001",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/1f83f8ae-8cc6-4b76-b537-54c46ccf7fa8/Baguette%20160%20g%20ChiliCheese"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "MEGGLE Baguette 160 g, Rustikal",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "160 g",
+      "baseText": "6,19 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Gekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/meggle-baguette-160-g-rustikal-000000000691332002",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7bed77e6-339d-4579-913c-78c7821dca0d/Baguette%20160%20g%20Rustikal"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "STORCK Lachgummi, Flaschies 200 g",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "4,95 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/storck-lachgummi-flaschies-200-g-000000000512791002",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/1406b0ad-cafb-4133-909e-1e3473a48060/Lachgummi%20Flaschies%20200%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "STORCK Lachgummi, Sauer 250 g",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "250 g",
+      "baseText": "3,96 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/storck-lachgummi-sauer-250-g-000000000512791007",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/680bc4e0-e075-4f50-aa01-eb72e9e568be/Lachgummi%20Sauer%20250%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "STORCK Lachgummi, Funfari 225 g",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "225 g",
+      "baseText": "4,40 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/storck-lachgummi-funfari-225-g-000000000512791008",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/9c6a67eb-f912-4446-8874-f73611ee7525/Lachgummi%20Funfari%20225%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "STORCK Lachgummi, Fluffies Joghurt 200 g",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "4,95 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/storck-lachgummi-fluffies-joghurt-200-g-000000000512791009",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/3a51f825-1ed4-49aa-8451-5b788f0ed750/Lachgummi%20Fluffies%20Joghurt%20200%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "STORCK Lachgummi, Frutivity Yoghurt 200 g",
+      "price": 0.99,
+      "oldPrice": null,
+      "size": "200 g",
+      "baseText": "4,95 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/storck-lachgummi-frutivity-yoghurt-200-g-000000000512791010",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/c35c057d-fe77-4636-8a3e-caea7ac69d2a/Lachgummi%20Frutivity%20Yoghurt%20200%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "DEVELEY Foodtrip-Sauce 300 ml, Kebab",
+      "price": 2.19,
+      "oldPrice": null,
+      "size": "300 ml",
+      "baseText": "7,30 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/develey-foodtrip-sauce-300-ml-kebab-000000000717966001",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/19e522c2-b844-4026-8558-95b48cfa6050/FoodtripSauce%20300%20ml%20Kebab"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "DEVELEY Foodtrip-Sauce 300 ml, Sriracha Mayo",
+      "price": 2.19,
+      "oldPrice": null,
+      "size": "300 ml",
+      "baseText": "7,30 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/develey-foodtrip-sauce-300-ml-sriracha-mayo-000000000717966003",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/cd325c79-fde1-4a9f-bcbb-7b7eaa5d22ed/FoodtripSauce%20300%20ml%20Sriracha%20Mayo"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "DEVELEY Foodtrip-Sauce 300 ml, Sweet Chili",
+      "price": 2.19,
+      "oldPrice": null,
+      "size": "300 ml",
+      "baseText": "7,30 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/develey-foodtrip-sauce-300-ml-sweet-chili-000000000717966004",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/120888a2-897e-4583-8c86-9fa44c85f988/FoodtripSauce%20300%20ml%20Sweet%20Chili"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "DEVELEY Foodtrip-Sauce 300 ml, Chili Cheese",
+      "price": 2.19,
+      "oldPrice": null,
+      "size": "300 ml",
+      "baseText": "7,30 €/1 l",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/develey-foodtrip-sauce-300-ml-chili-cheese-000000000717966008",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/4548c758-73d7-4ba9-bf76-75f9d1b27ce4/FoodtripSauce%20300%20ml%20Chili%20Cheese"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FUNNY FRISCH Intense Chips 110 g, Saftige Paprika",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "110 g",
+      "baseText": "10,82 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/funny-frisch-intense-chips-110-g-saftige-paprika-000000000721337001",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/b485aa20-d786-486e-92ba-fc713fe71b03/Intense%20Chips%20110%20g%20Saftige%20Paprika"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "FUNNY FRISCH Intense Chips 110 g, Süß Würzig Curry",
+      "price": 1.19,
+      "oldPrice": null,
+      "size": "110 g",
+      "baseText": "10,82 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "",
+      "source": "https://www.aldi-sued.de/produkt/funny-frisch-intense-chips-110-g-suess-wuerzig-curry-000000000721337002",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ffdd5355-aa66-47d6-93c7-b6f63cf1868a/Intense%20Chips%20110%20g%20S%20Wrzig%20Curry"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "PIZZ‘AH High Protein Pizza, BBQ Meat Lovers 400 g",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "9,98 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Tiefgekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/pizz-ah-high-protein-pizza-bbq-meat-lovers-400-g-000000000794468001",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/9acc97d6-6d76-42c4-a4c2-8929f1dca73b/High%20Protein%20Pizza%20BBQ%20Meat%20Lovers%20400%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "PIZZ‘AH High Protein Pizza, Cheese & Herbs 380 g",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "380 g",
+      "baseText": "10,50 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Tiefgekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/pizz-ah-high-protein-pizza-cheese-herbs-380-g-000000000794468002",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/a309a68c-18cc-4180-8a65-5d37f0f60be3/High%20Protein%20Pizza%20Cheese%20%20Herbs%20380%20g"
+    },
+    {
+      "store": "ALDI Süd",
+      "name": "PIZZ‘AH High Protein Pizza, Chicken & Pesto 400 g",
+      "price": 3.99,
+      "oldPrice": null,
+      "size": "400 g",
+      "baseText": "9,98 €/1 kg",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "app": false,
+      "description": "Tiefgekühlt.",
+      "source": "https://www.aldi-sued.de/produkt/pizz-ah-high-protein-pizza-chicken-pesto-400-g-000000000794468003",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/bb1a6f29-b60f-4155-97b4-9f80e8f09284/High%20Protein%20Pizza%20Chicken%20%20Pesto%20400%20g"
+    }
+  ],
+  "removeIds": []
+}
