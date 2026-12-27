@@ -1,0 +1,1585 @@
+{
+  "schemaVersion": 1,
+  "id": "b19de036-9db4-4073-820b-dc45d4762069",
+  "store": "Netto",
+  "status": "completed",
+  "start": "2026-12-28",
+  "end": "2027-01-02",
+  "checkedAt": "2026-12-27T17:13:34.603Z",
+  "message": "Geprüft wurde eine Auswahl der offiziellen Lebensmittelkarten der Filiale Herrnstraße 103 und des zugehörigen regionalen Prospekts. Erfasst wurden Wochenangebote vom 28.12. bis 02.01. sowie ausgewählte Super-Wochenendangebote vom 30.12. bis 02.01. Die Filiale bleibt am 01.01. geschlossen. Artikel mit nicht eindeutig zuordenbaren Mengenstaffeln sowie weitere Sonderaktionen sind nicht Teil dieser Auswahl. Ein Abgleich mit den bereits lokal importierten Einzelpositionen war mangels Positionsliste nicht möglich. 88 Angebote erfasst, davon 88 mit direkter HTTPS-Bild-URL.",
+  "offers": [
+    {
+      "store": "Netto",
+      "name": "Eduscho Caffé Crema kräftig",
+      "size": "1 kg",
+      "price": 12.99,
+      "oldPrice": null,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/440593-450x450-Eduscho-Caffe-Crema-kraeftig-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Hackfleisch gemischt",
+      "size": "500 g",
+      "price": 3.33,
+      "oldPrice": 4.49,
+      "baseText": "6,66 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "50 % Schwein und 50 % Rind",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/420586-450x450-BD-Hackfleisch-gemischt-auf-Teller-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Trauben hell",
+      "size": "500 g Schale",
+      "price": 1.29,
+      "oldPrice": 2.69,
+      "baseText": "2,58 €/kg",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 1,79 €. kernlos, Namibia oder Südafrika, Klasse I. Ohne App 3,58 €/kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/43103-450x450-Trauben-hell-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Rotkäppchen Sekt oder Fruchtsecco",
+      "size": "0,75 l",
+      "price": 2.49,
+      "oldPrice": 4.99,
+      "baseText": "3,32 €/l",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/13533-450x450-Rotkaeppchen-Sekt-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Absolut Vodka",
+      "size": "0,7 l",
+      "price": 9.49,
+      "oldPrice": 14.99,
+      "baseText": "13,56 €/l",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 9,99 €. 40 % Vol. Ohne App 14,27 €/l.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/422128-450x450-Absolut-Wodka-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Jägermeister Kräuterlikör",
+      "size": "0,7 l",
+      "price": 9.99,
+      "oldPrice": 14.99,
+      "baseText": "14,27 €/l",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "35 % Vol.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/5486-450x450-jaegermeister-original-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Milram Käsescheiben",
+      "size": "150 g",
+      "price": 1.29,
+      "oldPrice": 2.59,
+      "baseText": "8,60 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "gekühlt, verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/29618-450x450-Milram-Mueritzer-Kaese-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Pringles",
+      "size": "160–200 g",
+      "price": 0.88,
+      "oldPrice": null,
+      "baseText": "4,40–5,50 €/kg",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 1,29 €. Verschiedene Sorten. Höchstens 6 Dosen. Ohne App 6,45–8,06 €/kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/442338-450x450-Pringles-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Ritter Sport Bunte Vielfalt",
+      "size": "100 g",
+      "price": 0.88,
+      "oldPrice": 1.99,
+      "baseText": "8,80 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/432640-450x450-Rittersport_nugat-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Berliner/Krapfen",
+      "size": "420–450 g",
+      "price": 1.49,
+      "oldPrice": null,
+      "baseText": "3,31–3,55 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/867900-450x450-Berliner-6er-Pack-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Melitta Bella Crema",
+      "size": "1–1,1 kg",
+      "price": 9.88,
+      "oldPrice": 17.99,
+      "baseText": "8,98–9,88 €/kg",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 10,88 €. Ganze Bohnen, verschiedene Sorten. Höchstens 4 Packungen. Ohne App 9,89–10,88 €/kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/414365-450x450-Melitta-Bella-Crema-La-Crema-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Mönchshof Biere",
+      "size": "20 × 0,5 l",
+      "price": 12.99,
+      "oldPrice": 17.99,
+      "baseText": "1,30 €/l",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Verschiedene Sorten. Zzgl. 4,50 € Pfand.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/13447-450x450-Moenchshof-Lager-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Himbeeren",
+      "size": "125 g Schale",
+      "price": 1.69,
+      "oldPrice": 2.29,
+      "baseText": "13,52 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Marokko oder Portugal, Klasse I",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/43054-450x450-Himbeeren-haufen-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Wagner Piccolinis",
+      "size": "270 g",
+      "price": 1.66,
+      "oldPrice": 3.69,
+      "baseText": "6,15 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "tiefgekühlt, verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/7106-450x450-Wagner-Piccolinis-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Wagner Steinofen Pizza",
+      "size": "300–350 g",
+      "price": 1.49,
+      "oldPrice": 3.49,
+      "baseText": "4,26–4,97 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Ab 1,49 €. Tiefgekühlt, verschiedene Sorten.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/7119-450x450-Wagner-Steinofen-Pizza-Salami-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Ehrmann Almighurt",
+      "size": "150 g",
+      "price": 0.29,
+      "oldPrice": 0.89,
+      "baseText": "1,93 €/kg",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 0,35 €. Gekühlt, verschiedene Sorten. Ohne App 2,33 €/kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/6578-450x450-Ehrmann-Almigurt-Joghurt-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Kopfsalat",
+      "size": "Stück",
+      "price": 1.29,
+      "oldPrice": 1.49,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Italien, Klasse I",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/46200-450x450-Kopfsalat-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Speisekartoffeln „Pfälzer Grumbeere“",
+      "size": "2 kg Netz",
+      "price": 1.99,
+      "oldPrice": 2.69,
+      "baseText": "1,00 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Deutschland, vorwiegend festkochend",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/45103-450x450-Speisekartoffeln-Pfaelzer-Grumbeere-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Rispentomaten",
+      "size": "1 kg",
+      "price": 2.69,
+      "oldPrice": 3.29,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Italien oder Niederlande, Klasse I",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/46098-450x450-Rispentomaten-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Suppengemüse",
+      "size": "750 g",
+      "price": 1.49,
+      "oldPrice": 1.79,
+      "baseText": "1,99 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/46672-450x450-Suppengemuese-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Zwiebeln",
+      "size": "1,5 kg Netz",
+      "price": 1.49,
+      "oldPrice": 1.79,
+      "baseText": "0,99 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Deutschland, Klasse II",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/45301-450x450-Zwiebeln-im-Netz-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Möhren",
+      "size": "2 kg Beutel",
+      "price": 1.29,
+      "oldPrice": 1.69,
+      "baseText": "0,65 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Deutschland, Klasse I",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/45544-450x450-Heimat-Moehren-verpackt-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Snackradieschen",
+      "size": "200 g Beutel",
+      "price": 0.59,
+      "oldPrice": 0.79,
+      "baseText": "2,95 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Italien, Klasse I",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/45138-450x450-Snackradieschen-haufen-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Chiquita Avocado",
+      "size": "Stück",
+      "price": 0.99,
+      "oldPrice": 1.11,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Hass, Israel oder Marokko, Klasse I",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/40421-450x450-Chiquita-Avocado-Stueck-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Litschi",
+      "size": "je 100 g",
+      "price": 0.49,
+      "oldPrice": 0.89,
+      "baseText": "4,90 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Madagaskar",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/40089-450x450-Litschi-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Chiquita Limetten",
+      "size": "4 Stück",
+      "price": 1,
+      "oldPrice": 1.69,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Vietnam, Klasse I. Schale zum Verzehr geeignet.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/39162-450x450-Chiquita-Limetten-4-Stueck-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Orangen",
+      "size": "2 kg Netz",
+      "price": 2.49,
+      "oldPrice": 3.29,
+      "baseText": "1,25 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Griechenland oder Spanien, Klasse I",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/39020-450x450-Orangen-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Pink Lady Äpfel",
+      "size": "1 kg Schale",
+      "price": 2.69,
+      "oldPrice": 2.99,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Frankreich oder Italien, Klasse I, Cripps Pink",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/41518-450x450-Pink-Lady-Aepfel-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Clementinen",
+      "size": "1 kg Netz",
+      "price": 1.69,
+      "oldPrice": 1.99,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Griechenland oder Spanien, Klasse I",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/39046-450x450-Clementinen-lose-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Heidelbeeren",
+      "size": "300 g Schale",
+      "price": 3.99,
+      "oldPrice": 4.99,
+      "baseText": "13,30 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Chile oder Südafrika, Klasse I",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Obst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/43112-450x450-Heidelbeeren-in-der-Schale-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Spare Ribs Barbecue",
+      "size": "je 100 g",
+      "price": 0.8,
+      "oldPrice": 1.19,
+      "baseText": "7,99 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Vom Schwein, gegart, Packung ca. 750 g.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/450631-450x450-BD-Spare-Ribs-Barbecue-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Tafelspitz vom Jungbullen",
+      "size": "je 100 g",
+      "price": 1.29,
+      "oldPrice": 1.49,
+      "baseText": "12,90 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Vakuumverpackt, ca. 1,2 kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/430846-450x450-Tafelspitz-vom-Jungbullen-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Chicken Wings Box",
+      "size": "je kg",
+      "price": 3.99,
+      "oldPrice": 5.99,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Geteilte Hähnchenflügel, pikant gewürzt, Packung ca. 1,8 kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/437284-450x450-BD-Chicken-Wings-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Schweine-Minutensteaks",
+      "size": "400 g",
+      "price": 2.29,
+      "oldPrice": 2.99,
+      "baseText": "5,73 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "zart und mager",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/436389-450x450-BD-Schweine-Minutensteaks-auf-Teller-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Hähnchen-Brustfilet",
+      "size": "1 kg",
+      "price": 8.19,
+      "oldPrice": 9.99,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "mager",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/418894-450x450-BD-Haehnchen-Brustfilet-auf-Teller-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Chicken Nuggets",
+      "size": "1 kg",
+      "price": 5.99,
+      "oldPrice": 6.99,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "im Backteig",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/446993-450x450-BD-Chicken-Nuggets-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Frikadellen",
+      "size": "500 g",
+      "price": 2.49,
+      "oldPrice": 2.99,
+      "baseText": "4,98 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Verschiedene Sorten. Verpackung kann regional abweichen.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/429327-450x450-Hofmaier-Frikadellen-gustoland_neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Snack It Kabanossi to go",
+      "size": "50 g",
+      "price": 0.88,
+      "oldPrice": 0.99,
+      "baseText": "17,60 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/419599-450x450-Kabanossi_1500x1500-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Geflügelmortadella",
+      "size": "200 g",
+      "price": 1.11,
+      "oldPrice": 1.28,
+      "baseText": "5,55 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Verschiedene Sorten. Verpackung kann regional abweichen.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/437712-450x450-Hofmaier-Gefluegel-Mortadella-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Hähnchen- oder Putenbrustfilet",
+      "size": "100 g",
+      "price": 1.39,
+      "oldPrice": 1.59,
+      "baseText": "13,90 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Verschiedene Sorten. Verpackung kann regional abweichen.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/418649-450x450-hofmaier-Haehnchenbrust-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Schwarzwälder Schinken",
+      "size": "2 × 100 g",
+      "price": 1.99,
+      "oldPrice": 2.49,
+      "baseText": "9,95 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "handgesalzen und geräuchert",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/407127-450x450-verp-Schwarzwaelder-Schinken-einzeln-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Gelbwurst oder Bierschinken",
+      "size": "350 g",
+      "price": 2.49,
+      "oldPrice": 2.79,
+      "baseText": "7,11 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/420967-450x450-Gelbwurst-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Wiener Würstchen",
+      "size": "2 × 200 g",
+      "price": 2.49,
+      "oldPrice": 2.89,
+      "baseText": "6,23 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "über Buchenholz geräuchert",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/437569-450x450-Hofmaier-Wiener-Wuerstchen-Wolf-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Münchner Weißwurst",
+      "size": "300 g",
+      "price": 2.49,
+      "oldPrice": 2.99,
+      "baseText": "8,30 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "mit Petersilie",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/415347-450x450-Hofmaier-Muenchner-Weisswurst-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Berliner/Krapfen",
+      "size": "Stück",
+      "price": 0.79,
+      "oldPrice": null,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/454638-450x450-krapfen-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Apfeltasche",
+      "size": "Stück",
+      "price": 0.49,
+      "oldPrice": 0.69,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Nur in Filialen mit Backautomat.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/446101-450x450-Apfeltasche-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Geflügelrolle",
+      "size": "Stück",
+      "price": 0.99,
+      "oldPrice": 1.29,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Nur in Filialen mit Backautomat.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Brot & Backwaren",
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/439616-450x450-Gefluegelrolle-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Laugenbreze",
+      "size": "3 Stück",
+      "price": 1,
+      "oldPrice": 1.17,
+      "baseText": "0,33 €/Stück",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/447261-450x450-BO-Laugenbreze-4-Stueck-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Käse-Laugen Breze",
+      "size": "Stück",
+      "price": 0.89,
+      "oldPrice": 0.99,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Nur in Filialen mit Backautomat.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/432671-450x450-Kaese-Laugen-Breze-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Schnittbrötchen",
+      "size": "7 Stück",
+      "price": 1,
+      "oldPrice": 1.33,
+      "baseText": "0,14 €/Stück",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Nur in Filialen mit Backautomat.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/415768-450x450-BO-Schnittbroetchen-8-Stueck-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Laugenstange mit Saaten",
+      "size": "Stück",
+      "price": 0.49,
+      "oldPrice": 0.59,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Nur in Filialen mit Backautomat.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Brot & Backwaren"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/422882-450x450-Laugenstange-mit-Saaten-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Wagner Air Fryer Snacks",
+      "size": "195 g",
+      "price": 1.89,
+      "oldPrice": 2.19,
+      "baseText": "9,69 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "tiefgekühlt, verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/448693-450x450-Wagner-Air-Fryer-Snack-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "McCain Frites",
+      "size": "550–750 g",
+      "price": 1.69,
+      "oldPrice": 2.79,
+      "baseText": "2,25–3,07 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "tiefgekühlt, verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/7209-450x450-McCain-frites-original-123-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Rösti Ecken",
+      "size": "750 g",
+      "price": 1.49,
+      "oldPrice": null,
+      "baseText": "1,99 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "tiefgekühlt",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/453497-450x450-Botato-knusper-roesti-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Fingerfood",
+      "size": "250 g",
+      "price": 1.89,
+      "oldPrice": 2.19,
+      "baseText": "7,56 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "tiefgekühlt, verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fertiggerichte & Feinkost"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/18065-450x450-American-Style-Yumm-Mozzarella-Sticks-und-Chili-Cheese-Nuggets-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Rouladen vom Rind",
+      "size": "je 100 g",
+      "price": 1.49,
+      "oldPrice": 1.79,
+      "baseText": "14,90 €/kg",
+      "app": false,
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "description": "Küchenfertig, aus der Keule, Packung ca. 1 kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/437083-450x450-BD-Rinder-Roulade-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Gurken",
+      "size": "Stück",
+      "price": 0.89,
+      "oldPrice": 1.19,
+      "baseText": "",
+      "app": false,
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "description": "Spanien, Klasse I",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Gemüse"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/46150-450x450-Gurken-vier-Ganze-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Arla Finello Reibekäse",
+      "size": "150 g",
+      "price": 1.29,
+      "oldPrice": 2.59,
+      "baseText": "8,60 €/kg",
+      "app": false,
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "description": "gekühlt, verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/434304-450x450-Arla-Finello-Reibekaese-High-Protein-und-Gratinkaese-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Chicken Wings oder Drumsticks",
+      "size": "750 g",
+      "price": 3.33,
+      "oldPrice": 4.49,
+      "baseText": "4,44 €/kg",
+      "app": false,
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "description": "Tiefgekühlt, verschiedene Sorten. Verpackung kann regional abweichen.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/406646-450x450-American-Style-Chicken-Wings-Barbecue-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Thomy Reines Sonnenblumenöl",
+      "size": "750 ml",
+      "price": 1.99,
+      "oldPrice": 3.49,
+      "baseText": "2,65 €/l",
+      "app": true,
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 2,49 €. Ohne App 3,32 €/l.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Vorrat & Grundnahrungsmittel"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/4440-450x450-Thomy-Reines-Sonnenblumenoel-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Celebrations",
+      "size": "173 g",
+      "price": 2.79,
+      "oldPrice": 4.49,
+      "baseText": "16,13 €/kg",
+      "app": false,
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "description": "",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/455228-450x450-Celebrations-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Gorbatschow Wodka",
+      "size": "0,7 l",
+      "price": 5.99,
+      "oldPrice": 9.79,
+      "baseText": "8,56 €/l",
+      "app": false,
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "description": "37,5 % Vol.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/5667-450x450-Wodka-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Tassimo Kaffeekapseln",
+      "size": "128–268 g",
+      "price": 3.99,
+      "oldPrice": 6.99,
+      "baseText": "14,89–31,17 €/kg",
+      "app": false,
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "description": "verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/417631-450x450-Tassimo-Kaffeekapseln-Latte-Macchiato-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Dallmayr Classic",
+      "size": "500 g",
+      "price": 5.99,
+      "oldPrice": 8.99,
+      "baseText": "11,98 €/kg",
+      "app": false,
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "description": "Kaffee gemahlen. Höchstens 4 Packungen.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/405657-450x450-Dallmayr-Classic-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Ehrmann High Protein Pudding",
+      "size": "200 g",
+      "price": 1,
+      "oldPrice": 1.49,
+      "baseText": "5,00 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "gekühlt, verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte",
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/432511-450x450-ehrmann-high-protein-cholate-und-topping-mit-protein-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Ingwer Shots",
+      "size": "0,5 l",
+      "price": 3.49,
+      "oldPrice": null,
+      "baseText": "6,98 €/l",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 3,99 €. Verschiedene Sorten. Ohne App 7,98 €/l.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/868811-450x450-Hitchcock-Ingwer-Shots-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Bärenmarke Frische Milch",
+      "size": "1 l",
+      "price": 1,
+      "oldPrice": 1.59,
+      "baseText": "",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 1,11 €. Gekühlt, 1,8 % oder 3,8 % Fett.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/21217-450x450-Baerenmarke-frische-Milch-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Dr. Oetker Grütze oder Sahnepudding",
+      "size": "160–200 g",
+      "price": 0.79,
+      "oldPrice": 1.39,
+      "baseText": "3,95–4,94 €/kg",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 0,99 €. Gekühlt, verschiedene Sorten. Ohne App 4,95–6,19 €/kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte",
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/449612-450x450-Dr_-Oetker-Sahne-Pudding-Vanille-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Meggle Streichzart",
+      "size": "400 g",
+      "price": 1.99,
+      "oldPrice": 3.99,
+      "baseText": "4,98 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Gekühlt, ungesalzen oder gesalzen.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/871484-450x450-Meggle-streichzart-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Kinder Maxi King",
+      "size": "4 × 35 g",
+      "price": 1.99,
+      "oldPrice": 2.59,
+      "baseText": "14,21 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "gekühlt",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte",
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/731974-450x450-Kinder-Maxi-King-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Olympus Feta oder Schafskäse leicht",
+      "size": "150 g",
+      "price": 1.99,
+      "oldPrice": 3.19,
+      "baseText": "13,27 €/kg",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 2,22 €. Gekühlt, verschiedene Sorten. Ohne App 14,80 €/kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/435788-450x450-Feta_1500x1500-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Mini Babybel",
+      "size": "10 × 20 g",
+      "price": 2.89,
+      "oldPrice": 4.79,
+      "baseText": "14,45 €/kg",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 2,99 €. Gekühlt. Ohne App 14,95 €/kg.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/454604-450x450-Babybel_original-mini-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Like vegane Spezialitäten",
+      "size": "180 g",
+      "price": 2.49,
+      "oldPrice": 3.29,
+      "baseText": "13,83 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "gekühlt, verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Pflanzliche Alternativen"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/450608-450x450-Like-vegane-Spezial_-Tender-Paprika-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Galbani Mozzarella",
+      "size": "125 g",
+      "price": 1.19,
+      "oldPrice": 1.99,
+      "baseText": "9,52 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "gekühlt",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/624988-450x450-Galbani-Mozzarella-neu-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Puten-Fondue",
+      "size": "300 g",
+      "price": 2.99,
+      "oldPrice": 3.99,
+      "baseText": "9,97 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "aus dem Brustfilet",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/421068-450x450-BD-Puten-Fondue-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Hähnchen-Fondue",
+      "size": "300 g",
+      "price": 2.99,
+      "oldPrice": 3.99,
+      "baseText": "9,97 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "aus dem Brustfilet",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/421033-450x450-BD-Haehnchen-Fondue-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Hähnchen-Raclette",
+      "size": "400 g",
+      "price": 3.79,
+      "oldPrice": 4.99,
+      "baseText": "9,48 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Ministeaks aus dem Brustfilet",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Fleisch & Wurst"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/438022-450x450-haehnchen-raclette-auf-teller-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "King Prawns",
+      "size": "225–250 g",
+      "price": 2.69,
+      "oldPrice": 2.99,
+      "baseText": "10,76–11,96 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "tiefgekühlt, verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Tiefkühlprodukte",
+        "Fisch & Meeresfrüchte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/417914-450x450-Seagold-Garnelen-natur-Verpackung-neu-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Le Rustique Raclette Platte",
+      "size": "700 g",
+      "price": 9.99,
+      "oldPrice": 11.99,
+      "baseText": "14,27 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "gekühlt",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Milchprodukte"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/759250-450x450-Le-Rustique-Raclette-Kaese-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Doritos oder Lay’s Chips",
+      "size": "100–150 g",
+      "price": 1.11,
+      "oldPrice": 1.99,
+      "baseText": "7,40–11,10 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/875360-450x450-Doritos-Nacho-Cheese-und-Lays-Chips-Sour-Cream-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Maretti Brotchips",
+      "size": "150 g",
+      "price": 1.29,
+      "oldPrice": 1.99,
+      "baseText": "8,60 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Salzige Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/441838-450x450-Maretti-Brotchips-Vegetables-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Haribo Dose",
+      "size": "875 g",
+      "price": 3.79,
+      "oldPrice": 4.69,
+      "baseText": "4,33 €/kg",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "verschiedene Sorten",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Süße Snacks"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/875544-450x450-Haribo-Dose-Phantasia-und-Color-Rado-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Paulaner Spezi oder Cola",
+      "size": "0,33 l",
+      "price": 0.69,
+      "oldPrice": 0.95,
+      "baseText": "2,09 €/l",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Teilweise koffeinhaltig, verschiedene Sorten, auch Zero Zucker. Zzgl. 0,25 € Pfand.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/435905-450x450-Paulaner-Spezi-und-Cola-Dose-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Schweppes",
+      "size": "1,25 l",
+      "price": 1.49,
+      "oldPrice": 1.99,
+      "baseText": "1,19 €/l",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Verschiedene Sorten. Zzgl. 0,25 € Pfand.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/441494-450x450-Schweppes-Flasche-Tonic-Water-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Coca-Cola",
+      "size": "18 × 0,33 l",
+      "price": 8.49,
+      "oldPrice": 9.99,
+      "baseText": "1,43 €/l",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 8,88 €. Teilweise koffeinhaltig, verschiedene Sorten. Zzgl. 4,50 € Pfand. Ohne App 1,49 €/l.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/847272-450x450-Coca-Cola-18x033Dose-extra-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Baileys Original Irish Cream",
+      "size": "1 l",
+      "price": 12.99,
+      "oldPrice": 19.49,
+      "baseText": "",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 13,99 €. Likör, 17 % Vol.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/836547-450x450-Baileys-Original-Irish-Cream-n.webp",
+      "oldPriceKind": "uvp"
+    },
+    {
+      "store": "Netto",
+      "name": "Freixenet Carta Premium Sparkling Wine oder 0,0 % Alkoholfrei",
+      "size": "0,75 l",
+      "price": 3.59,
+      "oldPrice": 6.79,
+      "baseText": "4,79 €/l",
+      "app": true,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "Mit Netto plus App. Ohne App 3,99 €. Ohne App 5,32 €/l.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/425992-450x450-Freixenet-Carta-Premium-Sparkling-Wine-und-Alkoholfrei-Flasche-n.webp"
+    },
+    {
+      "store": "Netto",
+      "name": "Jim Beam Kentucky Straight Bourbon Whiskey",
+      "size": "0,7 l",
+      "price": 10.99,
+      "oldPrice": 15.99,
+      "baseText": "15,70 €/l",
+      "app": false,
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "description": "40 % Vol.",
+      "source": "https://wochenprospekt.netto-online.de/hz53_kisa/?storeid=8361",
+      "categories": [
+        "Getränke"
+      ],
+      "image": "https://www.netto-online.de/media_nfs/images/2026-53/405482-450x450-Jim-Beam-Bourbon-Whiskey-n.webp",
+      "oldPriceKind": "uvp"
+    }
+  ],
+  "removeIds": []
+}
