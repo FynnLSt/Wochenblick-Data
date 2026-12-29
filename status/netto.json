@@ -3,7 +3,7 @@
   "store": "Netto",
   "ok": true,
   "count": 49,
-  "updatedAt": "2026-12-28T18:02:34.024729+01:00",
+  "updatedAt": "2026-12-29T18:04:47.984894+01:00",
   "methods": [
     "structured/browser",
     "pdf-text/OCR"
