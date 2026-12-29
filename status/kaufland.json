@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "store": "Kaufland",
   "ok": true,
-  "count": 469,
-  "updatedAt": "2026-12-28T18:02:27.105435+01:00",
+  "count": 470,
+  "updatedAt": "2026-12-29T18:04:39.997083+01:00",
   "methods": [
     "structured/browser"
   ],
   "coverage": "partial",
-  "structuredCount": 469,
+  "structuredCount": 470,
   "pdfCount": 0
 }
